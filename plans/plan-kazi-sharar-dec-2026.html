@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazi Sharar 30 Day Plan</title>
+<style>
+:root{--navy:#0b1f36;--card:#12355b;--accent:#0f4c81;--gold:#c8a24a;--lgold:#e3c77f;--bg:#e9eff6;--white:#fff;--red:#b3261e;--green:#1f6f43;--text:#1a2433;--muted:#5a6778}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.hl{background:#f6ecd2;color:var(--navy);font-weight:700;padding:0 4px;border-radius:3px}
+b,strong{font-weight:700}
+.hero{background:var(--navy);color:#fff;border-bottom:6px solid var(--gold);padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b8c6d8;border-bottom:1px solid #22406a;padding-bottom:16px;margin-bottom:44px}
+.label{color:var(--lgold);text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:10px 0 16px}
+.hero .lead{font-size:20px;max-width:740px;color:#dbe4ef}
+.hero .lead span{color:var(--lgold);font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 36px}
+.meta span{border:1px solid #2a4c78;border-radius:999px;padding:5px 14px;font-size:13px;color:#c9d6e6}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:var(--card);border-radius:10px;padding:22px}
+.kpi .n{font-size:40px;font-weight:800;color:var(--lgold);line-height:1}
+.kpi .t{font-size:14px;color:#c9d6e6;margin-top:10px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.num{color:var(--accent);font-weight:800;font-size:15px;letter-spacing:.1em}
+h2{font-size:32px;line-height:1.2;color:var(--navy)}
+.intro{max-width:760px;color:var(--muted);font-size:17px;margin-bottom:32px}
+.dark h2{color:#fff}.dark .num{color:var(--lgold)}.dark .intro{color:#c9d6e6}
+.find{background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(11,31,54,.08);padding:28px;margin-bottom:22px;border-left:6px solid var(--accent)}
+.find.med{border-left-color:var(--gold)}
+.fhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.find h3{font-size:21px;color:var(--navy)}
+.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:4px;color:#fff;background:var(--accent);white-space:nowrap}
+.tag.m{background:var(--gold);color:var(--navy)}
+.find p{color:#3a4658;margin-bottom:18px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cmp div{border-radius:8px;padding:16px}
+.bad{background:#fbeceb;border:1px solid #efc6c3}
+.good{background:#e8f3ec;border:1px solid #bcdcc8}
+.cmp h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+.bad h4{color:var(--red)}.good h4{color:var(--green)}
+.cmp ul{list-style:none;font-size:15px}
+.cmp li{padding:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #dfe6ef;vertical-align:top}
+tr:nth-child(even) td{background:#f5f8fb}
+td.r{color:var(--red);font-weight:600}td.g{color:var(--green);font-weight:600}
+.tw{overflow-x:auto}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}
+.flow .st{flex:1;min-width:120px;background:#f5f8fb;border:1px solid #d6e0eb;border-radius:8px;padding:12px;text-align:center;font-size:14px}
+.flow .st b{display:block;color:var(--navy);font-size:15px}
+.flow .st.k{background:#fbf4e2;border-color:var(--gold)}
+.flow .ar{align-self:center;color:var(--accent);font-weight:800}
+.white{background:#fff}
+.tl{background:var(--navy);border-radius:12px;padding:26px;margin-bottom:34px;color:#fff}
+.tl h4{color:var(--lgold);font-size:14px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.tgrid{display:grid;grid-template-columns:200px repeat(4,1fr);gap:8px 6px;align-items:center;font-size:14px}
+.tgrid .wk{color:#9fb2c9;font-size:12px;text-align:center;text-transform:uppercase;letter-spacing:.08em}
+.tgrid .lb{color:#dbe4ef}
+.bar{height:16px;background:var(--gold);border-radius:4px}
+.gap{height:16px;background:#183a63;border-radius:4px}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:var(--bg);border-radius:10px;padding:22px}
+.step .sn{width:48px;height:48px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.step h3{font-size:19px;color:var(--navy);margin-bottom:4px}
+.step p{color:#3a4658;font-size:15px}
+.step .why{margin-top:8px;font-size:14px;color:var(--accent);font-weight:600}
+.dark{background:var(--navy);color:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:var(--card);border-radius:10px;padding:24px}
+.rc .lbl{font-size:12px;color:#9fb2c9;text-transform:uppercase;letter-spacing:.1em}
+.rc .big{font-size:38px;font-weight:800;color:var(--lgold);line-height:1.1;margin:8px 0 4px}
+.rc .sub{font-size:14px;color:#c9d6e6;margin-bottom:18px}
+.br{margin-bottom:12px}
+.br .bl{display:flex;justify-content:space-between;font-size:13px;color:#c9d6e6;margin-bottom:4px}
+.br .tr{height:12px;background:#0b2a4a;border-radius:4px}
+.br .fl{height:12px;background:var(--gold);border-radius:4px}
+.br .fl.dim{background:#5d7594}
+.rc .ctx{font-size:13px;color:#9fb2c9;border-top:1px solid #23466f;padding-top:12px;margin-top:6px}
+.ngrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-top:5px solid var(--gold);border-radius:10px;padding:24px;box-shadow:0 4px 18px rgba(11,31,54,.06)}
+.nc .s{font-size:12px;color:var(--accent);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.nc h3{font-size:19px;color:var(--navy);margin:6px 0 8px}
+.nc p{font-size:15px;color:#3a4658}
+.cta{background:var(--gold);color:var(--navy);padding:44px 0;text-align:center}
+.cta h2{color:var(--navy);font-size:30px;margin-bottom:6px}
+.cta p{font-size:17px;font-weight:600}
+footer{background:var(--navy);color:#b8c6d8;padding:28px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+@media (max-width:820px){
+ .kpis,.rgrid,.ngrid{grid-template-columns:1fr}
+ .hero h1{font-size:36px}
+ h2{font-size:26px}
+ .tgrid{grid-template-columns:120px repeat(4,1fr);font-size:12px}
+}
+@media (max-width:560px){
+ section{padding:44px 0}
+ .wrap{padding:0 16px}
+ .hero h1{font-size:30px}
+ .hero .lead{font-size:17px}
+ .cmp{grid-template-columns:1fr}
+ .step{grid-template-columns:1fr;gap:10px}
+ .flow{flex-direction:column}
+ .flow .ar{transform:rotate(90deg)}
+ .tgrid{grid-template-columns:88px repeat(4,1fr);gap:6px 3px}
+ .find{padding:20px}
+ table{font-size:13px}
+ th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Google Ads and YouTube Media Buying Plan</span><span>December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Kazi Sharar and team</h1>
+  <p class="lead">A hands on Google and YouTube buyer who takes your direct response creative to <span>purchases that scale on target CPA and ROAS</span>, and protects that spend through your coverage hours.</p>
+  <div class="meta"><span>DTC e-commerce and supplement brands</span><span>YouTube, Search, Shopping, Performance Max</span><span>Toronto and Houston hours</span></div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">$500 to $50K</div><div class="t">daily spend jump your team already runs in 48 hours</div></div>
+   <div class="kpi"><div class="n">5 a day</div><div class="t">direct response creative briefs, the pace you are hiring for</div></div>
+   <div class="kpi"><div class="n">12</div><div class="t">open roles, most of them feeding paid media and creative</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="sh"><span class="num">01</span><h2>What we found</h2></div>
+  <p class="intro">Your operation already has the hard parts: a direct response creative team, AI drama and cinematic video production, editors trained on DR, a tracking team and a support team on Shopify. The gap is <span class="hl">one Google and YouTube owner who turns that creative into purchase optimised spend and keeps it safe at high budgets</span>.</p>
+
+  <div class="find">
+   <div class="fhead"><h3>YouTube is where your drama ads belong, but it buys differently from Meta</h3><span class="tag">High impact</span></div>
+   <p>Story led, movie style ads are built for YouTube in stream viewing. But <strong>YouTube for purchases needs its own structure</strong>: fewer campaigns with enough conversions to learn, purchase value bidding, and audiences seeded from your buyers and from people already searching for the problem your product solves.</p>
+   <div class="cmp">
+    <div class="bad"><h4>Meta habits moved to YouTube</h4><ul><li>Many small campaigns, each short of conversions</li><li>Broad interest audiences only</li><li>One video per ad group</li><li>Judged on day one CPA</li></ul></div>
+    <div class="good"><h4>YouTube built for purchases</h4><ul><li>Consolidated Demand Gen and Video campaigns</li><li>Customer Match and custom search segments</li><li>3 to 5 hooks per concept in rotation</li><li>Judged on 7 day CPA and ROAS</li></ul></div>
+   </div>
+  </div>
+
+  <div class="find">
+   <div class="fhead"><h3>High spend needs written rules, not just watching</h3><span class="tag">High impact</span></div>
+   <p>When daily budgets move from hundreds to tens of thousands, <strong>a two hour delay on an overspending campaign costs real money</strong>. Coverage hours work best when every trigger has an agreed action, so problems are handled in minutes and nothing waits for a meeting.</p>
+   <div class="tw"><table>
+    <tr><th>Signal</th><th>Trigger</th><th>Action</th></tr>
+    <tr><td>Budget pacing</td><td class="r">25% over plan by midday</td><td class="g">Cap budget, check placements and search terms</td></tr>
+    <tr><td>CPA</td><td class="r">30% over target after 3x target spend</td><td class="g">Pause the ad, move budget back to the control</td></tr>
+    <tr><td>Purchases</td><td class="r">Zero sales for 2 hours while spend runs</td><td class="g">Check tracking, checkout and feed before touching bids</td></tr>
+    <tr><td>Merchant Center</td><td class="r">Product disapprovals or feed errors</td><td class="g">Fix the feed, protect Shopping and PMax delivery</td></tr>
+    <tr><td>Ad policy</td><td class="r">Ad or asset limited</td><td class="g">Rewrite the claim, keep the account in good standing</td></tr>
+   </table></div>
+  </div>
+
+  <div class="find med">
+   <div class="fhead"><h3>Google bids only on the purchases Google can see</h3><span class="tag m">Medium impact</span></div>
+   <p>Your tracker can attribute a sale correctly while Google Ads receives only part of it. When the two disagree, <strong>Smart Bidding optimises toward an incomplete picture</strong> and scaling decisions get harder. The fix is one purchase signal that flows from the order all the way into Google.</p>
+   <div class="flow">
+    <div class="st"><b>Shopify order</b>value and order ID</div><div class="ar">&rarr;</div>
+    <div class="st"><b>Tracker S2S</b>click ID matched</div><div class="ar">&rarr;</div>
+    <div class="st k"><b>Google Ads</b>enhanced conversions, purchase value</div><div class="ar">&rarr;</div>
+    <div class="st"><b>GA4 check</b>daily match to orders</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sh"><span class="num">02</span><h2>The 30 day plan</h2></div>
+  <p class="intro">Four weeks, sequenced so the purchase data is right before budget moves, and the rules are in place before spend scales.</p>
+
+  <div class="tl">
+   <h4>Timeline</h4>
+   <div class="tgrid">
+    <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+    <div class="lb">Account and tracking audit</div><div class="bar"></div><div class="bar"></div><div class="gap"></div><div class="gap"></div>
+    <div class="lb">Coverage rules and alerts</div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    <div class="lb">YouTube purchase campaigns</div><div class="gap"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    <div class="lb">Search, Shopping, PMax</div><div class="gap"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    <div class="lb">Creative briefs from data</div><div class="gap"></div><div class="gap"></div><div class="bar"></div><div class="bar"></div>
+    <div class="lb">90 day scaling roadmap</div><div class="gap"></div><div class="gap"></div><div class="gap"></div><div class="bar"></div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="sn">1</div><div><h3>Audit accounts, Merchant Center and purchase data</h3><p>Review every Google Ads account, the Merchant Center feed, GA4 and tracker setup. Match Google reported purchases to real Shopify orders and agree one number for CPA and ROAS per brand.</p><div class="why">Why: bidding and scaling are only as good as the purchase data behind them.</div></div></div>
+   <div class="step"><div class="sn">2</div><div><h3>Launch YouTube campaigns built for purchases</h3><p>Put your strongest drama and cinematic ads into consolidated Demand Gen and Video campaigns with purchase bidding, seeded with buyer lists and custom search segments. Test hooks, offers and landing pages in fixed cells.</p><div class="why">Why: your best creative runs where long form story ads hold attention and convert.</div></div></div>
+   <div class="step"><div class="sn">3</div><div><h3>Capture the demand YouTube creates</h3><p>Brand and product Search, a cleaned up Shopping feed, and Performance Max with brand terms excluded so it reaches new buyers instead of claiming credit for existing ones.</p><div class="why">Why: YouTube builds demand, Search and Shopping collect it at a lower CPA.</div></div></div>
+   <div class="step"><div class="sn">4</div><div><h3>Coverage rules and account safety</h3><p>Written triggers for pacing, CPA and conversion drops, automated alerts, and checks at set times through your coverage hours. Supplement claims and landing pages checked against Google policy before launch.</p><div class="why">Why: spend scales without overspend, and accounts stay in good standing.</div></div></div>
+   <div class="step"><div class="sn">5</div><div><h3>Creative briefs and reporting from the numbers</h3><p>Weekly scorecard of hook rate, view rate, completion and CPA by concept, turned into clear briefs for the creative team. Daily dashboard, a weekly review explaining what changed, and specific next actions.</p><div class="why">Why: your editors know what to make next, and you see every decision behind the spend.</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sh"><span class="num">03</span><h2>Comparable results</h2></div>
+  <p class="intro">Verified results from accounts I have personally managed.</p>
+  <div class="rgrid">
+   <div class="rc">
+    <div class="lbl">eCommerce scale</div>
+    <div class="big">$15.5M</div>
+    <div class="sub">ad spend managed across 12 years in eCommerce</div>
+    <div class="br"><div class="bl"><span>Total campaigns</span><span>977</span></div><div class="tr"><div class="fl" style="width:100%"></div></div></div>
+    <div class="br"><div class="bl"><span>Verified revenue, 2022</span><span>$5.6M</span></div><div class="tr"><div class="fl" style="width:72%"></div></div></div>
+    <div class="ctx">9.2x peak return on ad spend, medical aesthetics.</div>
+   </div>
+   <div class="rc">
+    <div class="lbl">Tracking rebuild, cost per conversion</div>
+    <div class="big">$46.15</div>
+    <div class="sub">down from $99.97, a 53.8% reduction</div>
+    <div class="br"><div class="bl"><span>Before</span><span>$99.97</span></div><div class="tr"><div class="fl dim" style="width:100%"></div></div></div>
+    <div class="br"><div class="bl"><span>After</span><span>$46.15</span></div><div class="tr"><div class="fl" style="width:46%"></div></div></div>
+    <div class="ctx">Cosmetic surgery clinic, bidding moved from micro conversions to confirmed bookings, on level ad spend.</div>
+   </div>
+   <div class="rc">
+    <div class="lbl">Return on ad spend</div>
+    <div class="big">7.42x</div>
+    <div class="sub">ROAS on one ad group, $18,973.20 conversion value</div>
+    <div class="br"><div class="bl"><span>Conversions before</span><span>30.50</span></div><div class="tr"><div class="fl dim" style="width:44%"></div></div></div>
+    <div class="br"><div class="bl"><span>Conversions after</span><span>69.48</span></div><div class="tr"><div class="fl" style="width:100%"></div></div></div>
+    <div class="ctx">Account conversions up 127.8% in one month, cosmetic surgery clinic.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sh"><span class="num">04</span><h2>What happens next</h2></div>
+  <div class="ngrid">
+   <div class="nc"><div class="s">Step 1</div><h3>A short call</h3><p>30 minutes on your brands, hero products, CPA and ROAS targets, coverage hours and how the creative and tracking teams work today.</p></div>
+   <div class="nc"><div class="s">Step 2</div><h3>Read only access</h3><p>View access to Google Ads, Merchant Center, GA4 and the tracker. Nothing changes in the accounts during the audit.</p></div>
+   <div class="nc"><div class="s">Step 3</div><h3>First week findings</h3><p>A written account and tracking audit within five working days, with the first budget moves and YouTube tests ranked by expected impact.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta"><div class="wrap"><h2>Let's have a quick call</h2><p>Reply to my message with a time that suits you.</p></div></div>
+
+<footer><div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div></footer>
+
+</body>
+</html>
