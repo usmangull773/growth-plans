@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CentFix: 30 Day Lead and Call Plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+b,strong{font-weight:700}
+.gold{color:#c8a24a}
+.hl{background:#f6ecd2;padding:1px 4px;border-radius:3px}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;border-bottom:1px solid #1d3b5f;padding-bottom:16px;margin-bottom:44px}
+.label{color:#e3c77f;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:10px 0 16px}
+.hero .lead{font-size:20px;max-width:760px;color:#dfe7f1}
+.hero .lead strong{color:#e3c77f}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:22px 0 34px;font-size:14px;color:#b9c6d6}
+.meta span strong{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dfe7f1;margin-top:6px}
+/* sections */
+section{padding:64px 0}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sechead{display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.num{font-size:15px;font-weight:800;color:#0f4c81;letter-spacing:.08em}
+.dark .num{color:#e3c77f}
+h2{font-size:32px;line-height:1.2}
+.intro{font-size:18px;max-width:820px;margin-bottom:30px;color:#2b415c}
+.dark .intro{color:#dfe7f1}
+/* finding cards */
+.cards{display:grid;gap:22px}
+.card{background:#fff;border-radius:10px;padding:26px;box-shadow:0 6px 22px rgba(11,31,54,.08);border-left:6px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:21px;margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:10px;color:#fff;background:#0f4c81}
+.tag.m{background:#c8a24a;color:#0b1f36}
+.card p{color:#2b415c;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #e3e9f1;vertical-align:top}
+.bad{color:#b3261e;font-weight:700}
+.good{color:#1f6f43;font-weight:700}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.cmp div{border-radius:8px;padding:14px 16px;font-size:14px}
+.cmp .r{background:#fbeceb;border:1px solid #efc6c3}
+.cmp .g{background:#e8f3ec;border:1px solid #bcdcc8}
+.cmp h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.cmp .r h4{color:#b3261e}.cmp .g h4{color:#1f6f43}
+.cmp ul{padding-left:18px}
+/* consolidation diagram */
+.consol{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:8px;margin-top:6px}
+.urls div{background:#fbeceb;border:1px solid #efc6c3;color:#7a1a15;border-radius:6px;padding:7px 10px;font-size:13px;margin-bottom:6px;font-family:Consolas,Menlo,monospace;word-break:break-all}
+.arrow{text-align:center;font-size:28px;color:#0f4c81;font-weight:800}
+.target{background:#e8f3ec;border:2px solid #1f6f43;color:#134a2c;border-radius:8px;padding:16px;font-size:14px}
+.target code{font-family:Consolas,Menlo,monospace;font-weight:700}
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:28px;color:#fff;margin-bottom:30px}
+.timeline h3{font-size:16px;color:#e3c77f;margin-bottom:18px;letter-spacing:.04em}
+.tl-row{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center;margin-bottom:12px;font-size:14px}
+.track{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#12355b;border-radius:6px;padding:4px}
+.bar{height:22px;border-radius:4px}
+.on{background:#c8a24a}.off{background:transparent}
+.weeks{display:grid;grid-template-columns:200px 1fr;gap:12px;font-size:12px;color:#b9c6d6;margin-bottom:8px}
+.weeks .w{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:22px}
+.step .sn{width:48px;height:48px;border-radius:50%;background:#0f4c81;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.step h3{font-size:19px;margin-bottom:4px}
+.step .wk{font-size:12px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.06em}
+.step p{color:#2b415c;font-size:15px}
+.step .why{margin-top:6px;font-size:14px;color:#0b1f36}
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:24px}
+.rc .niche{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#b9c6d6}
+.rc .big{font-size:36px;font-weight:800;color:#e3c77f;margin:8px 0 2px;line-height:1.1}
+.rc .cap{font-size:14px;color:#dfe7f1;margin-bottom:18px}
+.bars .bl{font-size:12px;color:#b9c6d6;margin:8px 0 4px;display:flex;justify-content:space-between}
+.bars .bt{background:#0b1f36;border-radius:4px;height:14px}
+.bars .bf{background:#c8a24a;height:14px;border-radius:4px}
+.bars .bf.dim{background:#6f6447}
+.rc .note{font-size:13px;color:#dfe7f1;margin-top:14px;border-top:1px solid #1d3b5f;padding-top:12px}
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nx{background:#fff;border-radius:10px;padding:24px;border-top:5px solid #c8a24a;box-shadow:0 6px 22px rgba(11,31,54,.06)}
+.nx .k{font-size:12px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.08em}
+.nx h3{font-size:19px;margin:6px 0}
+.nx p{font-size:15px;color:#2b415c}
+.cta{background:#c8a24a;color:#0b1f36;text-align:center;padding:48px 0}
+.cta h2{font-size:32px;margin-bottom:8px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#b9c6d6;text-align:center;padding:26px 0;font-size:14px}
+footer strong{color:#fff}
+@media (max-width:820px){
+ .hero h1{font-size:34px}.kpis,.res,.next{grid-template-columns:1fr}
+ .cmp{grid-template-columns:1fr}.consol{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}
+ .tl-row,.weeks{grid-template-columns:1fr}.weeks .w{display:none}
+ h2{font-size:26px}section{padding:48px 0}
+}
+@media (max-width:420px){
+ .wrap{padding:0 16px}.hero h1{font-size:29px}.hero .lead{font-size:17px}
+ .kpi .n{font-size:32px}.step{grid-template-columns:1fr}.card{padding:20px}
+ table{font-size:12px}th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Growth plan, Google Ads and Meta Ads</span><span>December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>CentFix</h1>
+  <p class="lead">Turning Google and Meta spend into <strong>posted projects and answered calls</strong>, in the cities where your pros can actually take the job.</p>
+  <div class="meta">
+   <span>Market: <strong>Canada, launch focus Ontario</strong></span>
+   <span>Channels: <strong>Google Search, Meta</strong></span>
+   <span>Goal: <strong>more leads and calls</strong></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">0</div><div class="t">phone numbers on the homepage, while the goal is calls</div></div>
+   <div class="kpi"><div class="n">13,749</div><div class="t">URLs in the sitemap, most built from one template</div></div>
+   <div class="kpi"><div class="n">20</div><div class="t">service categories competing for one ad budget</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="sechead"><span class="num">01</span><h2>What we found</h2></div>
+  <p class="intro">CentFix already has the hard parts in place: GA4, Google Tag Manager and the Meta pixel are installed, the post a project form is short, and the pro offer (first lead free, no subscription, no commission) is strong. The gap is between that setup and the brief. <span class="hl"><strong>You want calls, but the site gives a homeowner nowhere to call,</strong></span> and the budget has 20 trades and thousands of pages to spread across.</p>
+
+  <div class="cards">
+
+   <div class="card">
+    <span class="tag">Impact: High</span>
+    <h3>The brief asks for calls. The site only accepts forms.</h3>
+    <p>There is no tel: link anywhere on centfix.ca, and the post a project form asks for name, email, phone, address and a written description. Urgent jobs like a no heat furnace, a frozen pipe or a locksmith lockout are phone first searches. Those people click, see a form, and go back to the results page. <strong>A tracked call channel, answered by your receptionist team, captures the urgent half of demand that a form loses.</strong></p>
+    <div class="cmp">
+     <div class="r"><h4>Today</h4><ul><li>Form only, five fields plus a description</li><li>No call button on mobile</li><li>Call ads and call assets impossible to measure</li><li>Urgent searches leak to directories and local firms</li></ul></div>
+     <div class="g"><h4>After week 1</h4><ul><li>Tracked call number on every paid landing page</li><li>Call assets on Search, call ads on mobile</li><li>Calls over 60 seconds count as conversions</li><li>Calls routed to your bilingual reception desk</li></ul></div>
+    </div>
+   </div>
+
+   <div class="card">
+    <span class="tag">Impact: High</span>
+    <h3>A marketplace has two sides, and ad spend needs to know which side is short</h3>
+    <p>A homeowner request in a city with no matching pro is a wasted click and a bad first experience. A pro signup in a city with no homeowner demand churns before the first paid lead. <strong>Budget has to move by trade and city, based on where requests and pros are out of balance</strong>, not split evenly across 20 categories and six provinces.</p>
+    <table>
+     <tr><th>Trade, December demand</th><th>Search intent</th><th>Channel</th><th>Launch</th></tr>
+     <tr><td>HVAC, furnace repair</td><td>Urgent, high value</td><td>Search plus call ads</td><td class="good">Week 2</td></tr>
+     <tr><td>Plumbing, frozen pipes, leaks</td><td>Urgent</td><td>Search plus call ads</td><td class="good">Week 2</td></tr>
+     <tr><td>Chimney sweep, WETT inspection</td><td>Seasonal, planned</td><td>Search plus Meta</td><td class="good">Week 2</td></tr>
+     <tr><td>Renovations, kitchens, basements</td><td>Research, slow</td><td>Meta, retargeting</td><td>Week 3</td></tr>
+     <tr><td>Landscaping, tree services</td><td>Off season</td><td>Paused until spring</td><td class="bad">Hold</td></tr>
+    </table>
+   </div>
+
+   <div class="card med">
+    <span class="tag m">Impact: Medium</span>
+    <h3>Thousands of near identical pages split the same keyword</h3>
+    <p>The sitemap lists 2,735 service URLs and 10,930 location URLs. Several pages target the same search with only a word changed, each about 2,000 words and each marked as its own canonical. City pages reuse one template with the city name swapped. That spreads relevance thin, and it gives Google Ads weak, generic landing pages. <strong>Paid traffic should land on one strong page per trade and city.</strong></p>
+    <div class="consol">
+     <div class="urls">
+      <div>/services/appliance-repair/appliance-repair-near-me</div>
+      <div>/services/appliance-repair/appliance-repairs</div>
+      <div>/services/appliance-repair/appliance-repair-services</div>
+      <div>/services/appliance-repair/appliance-service</div>
+     </div>
+     <div class="arrow">&rarr;</div>
+     <div class="target"><code>/services/appliance-repair</code><br>One page that holds the ranking signal, plus a paid landing page per city with local proof, response time and a call button.</div>
+    </div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sechead"><span class="num">02</span><h2>The 30 day plan</h2></div>
+  <p class="intro">Measure first, launch narrow, then scale what produces <strong>posted projects that a pro actually quotes</strong>.</p>
+
+  <div class="timeline">
+   <h3>WEEK BY WEEK</h3>
+   <div class="weeks"><span></span><div class="w"><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div></div>
+   <div class="tl-row"><span>Tracking and call setup</span><div class="track"><div class="bar on"></div><div class="bar off"></div><div class="bar off"></div><div class="bar off"></div></div></div>
+   <div class="tl-row"><span>Google Search, 3 trades</span><div class="track"><div class="bar off"></div><div class="bar on"></div><div class="bar on"></div><div class="bar on"></div></div></div>
+   <div class="tl-row"><span>Meta, homeowners and pros</span><div class="track"><div class="bar off"></div><div class="bar off"></div><div class="bar on"></div><div class="bar on"></div></div></div>
+   <div class="tl-row"><span>Landing pages per city</span><div class="track"><div class="bar off"></div><div class="bar on"></div><div class="bar on"></div><div class="bar off"></div></div></div>
+   <div class="tl-row"><span>Optimise and reallocate</span><div class="track"><div class="bar off"></div><div class="bar off"></div><div class="bar on"></div><div class="bar on"></div></div></div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="sn">1</div><div><div class="wk">Week 1</div><h3>Build the measurement layer</h3><p>GTM events for project posted (tagged by trade and city), pro signup, and calls over 60 seconds from a tracked number. Meta Conversions API alongside the existing pixel. Import "quote sent" and "job booked" back into Google Ads so bidding chases real jobs, not form fills.</p><p class="why"><strong>Why:</strong> without this, every later decision is a guess.</p></div></div>
+   <div class="step"><div class="sn">2</div><div><div class="wk">Week 1 to 2</div><h3>Add the call channel</h3><p>One tracked number on paid landing pages and a sticky call button on mobile, routed to your reception desk during staffed hours. Call assets on Search and call only ads for urgent trades.</p><p class="why"><strong>Why:</strong> the brief is leads and calls, and calls need somewhere to land.</p></div></div>
+   <div class="step"><div class="sn">3</div><div><div class="wk">Week 2</div><h3>Launch Search on three winter trades</h3><p>HVAC, plumbing and chimney sweep, exact and phrase match, in Barrie, Simcoe County and Toronto first, where pro coverage is checked before launch. Negatives for jobs, salary, DIY and parts searches from day one.</p><p class="why"><strong>Why:</strong> high intent, high season, and the budget stays concentrated.</p></div></div>
+   <div class="step"><div class="sn">4</div><div><div class="wk">Week 3</div><h3>Meta on both sides of the marketplace</h3><p>Homeowners: retargeting of site visitors plus instant lead forms for planned work like renovations. Pros: a separate recruitment campaign only in the cities where requests outnumber pros, selling the free first lead.</p><p class="why"><strong>Why:</strong> supply and demand grow together, so no lead goes unanswered.</p></div></div>
+   <div class="step"><div class="sn">5</div><div><div class="wk">Week 4</div><h3>Reallocate by trade and city</h3><p>Search term cleanup, then budget moves to the trade and city pairs with the lowest cost per quoted project. A cost ceiling is set per trade, and anything above it is paused, not left running.</p><p class="why"><strong>Why:</strong> month two starts from proven winners, not an even split.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sechead"><span class="num">03</span><h2>Comparable results</h2></div>
+  <p class="intro">Live accounts I run now, using the same levers: tracked calls, tight trade level ad groups, and budget moved toward the cheapest leads.</p>
+  <div class="res">
+   <div class="rc">
+    <div class="niche">HVAC installer, UK, Search and PMax</div>
+    <div class="big">&pound;11.20</div>
+    <div class="cap">per installation lead in the top ad group</div>
+    <div class="bars">
+     <div class="bl"><span>CTR before</span><span>7.21%</span></div><div class="bt"><div class="bf dim" style="width:72%"></div></div>
+     <div class="bl"><span>CTR after</span><span>8.32%</span></div><div class="bt"><div class="bf" style="width:83%"></div></div>
+    </div>
+    <div class="note">Quote form captured 21 of 22 leads, 95.5%, after a broken conversion tag was fixed.</div>
+   </div>
+   <div class="rc">
+    <div class="niche">AC installer, UK, Google Ads</div>
+    <div class="big">91 leads</div>
+    <div class="cap">in one month at &pound;11.69 cost per lead</div>
+    <div class="bars">
+     <div class="bl"><span>Leads in the month</span><span>91</span></div><div class="bt"><div class="bf" style="width:91%"></div></div>
+     <div class="bl"><span>Cost per lead</span><span>&pound;11.69</span></div><div class="bt"><div class="bf dim" style="width:24%"></div></div>
+    </div>
+    <div class="note">Seasonal service demand captured with trade specific campaigns.</div>
+   </div>
+   <div class="rc">
+    <div class="niche">UK dental practice, call led</div>
+    <div class="big">254 calls</div>
+    <div class="cap">in one month, up from 175, +45.1%</div>
+    <div class="bars">
+     <div class="bl"><span>Calls before</span><span>175</span></div><div class="bt"><div class="bf dim" style="width:69%"></div></div>
+     <div class="bl"><span>Calls after</span><span>254</span></div><div class="bt"><div class="bf" style="width:100%"></div></div>
+    </div>
+    <div class="note">94.5% answer rate, 240 of 254 calls answered, with full call tracking reconciliation.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sechead"><span class="num">04</span><h2>What happens next</h2></div>
+  <div class="next">
+   <div class="nx"><div class="k">Step one</div><h3>A 15 minute call</h3><p>We confirm which cities and trades have pro coverage today, your monthly budget, and the receptionist hours calls can be routed to.</p></div>
+   <div class="nx"><div class="k">Step two</div><h3>Account access</h3><p>Read access to Google Ads, GA4, Tag Manager and Meta Business Manager. Nothing is changed before you approve the plan.</p></div>
+   <div class="nx"><div class="k">Step three</div><h3>First week actions</h3><p>Conversion events and call tracking live, a written audit of the current Google Ads account, and the first three campaigns built and ready for your sign off.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><strong>Usman Gull</strong>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
