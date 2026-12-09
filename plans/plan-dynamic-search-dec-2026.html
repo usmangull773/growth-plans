@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>30 Day Plan: Dynamic Search</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+strong{font-weight:700}
+.hl{background:#c8a24a33;padding:1px 4px;border-radius:3px;font-weight:700}
+.gold{color:#e3c77f}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:22px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;border-bottom:1px solid #12355b;padding-bottom:16px;margin-bottom:44px}
+.label{color:#c8a24a;text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
+.hero h1{font-size:44px;line-height:1.15;margin:10px 0 16px}
+.hero .lead{font-size:20px;max-width:760px;color:#dbe4ee}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin:26px 0 36px;font-size:14px;color:#b9c6d6}
+.meta b{color:#fff;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dbe4ee;margin-top:8px}
+/* sections */
+section{padding:64px 0}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.num{color:#0f4c81;font-weight:800;font-size:14px;letter-spacing:2px}
+.dark .num{color:#e3c77f}
+h2{font-size:32px;line-height:1.2;margin:6px 0 16px}
+.intro{font-size:18px;max-width:780px;margin-bottom:34px}
+.card{background:#fff;border-radius:10px;box-shadow:0 2px 14px rgba(11,31,54,.08);padding:26px;margin-bottom:22px}
+.find{border-left:6px solid #0f4c81}
+.find.med{border-left-color:#c8a24a}
+.find h3{font-size:21px;margin:8px 0 10px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:20px;color:#fff;background:#0f4c81}
+.tag.med{background:#c8a24a;color:#0b1f36}
+.find p{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+th,td{text-align:left;padding:10px 12px;vertical-align:top;border-bottom:1px solid #e1e8f0}
+.tbl-dark th{background:#0b1f36;color:#fff;font-weight:600}
+.cmp th.bad{background:#b3261e;color:#fff}
+.cmp th.good{background:#1f6f43;color:#fff}
+.cmp td.bad{color:#b3261e}
+.cmp td.good{color:#1f6f43;font-weight:600}
+.scroll{overflow-x:auto}
+/* flow diagram */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:6px}
+.step{flex:1 1 120px;background:#e9eff6;border:1px solid #c9d6e4;border-radius:8px;padding:12px;font-size:14px}
+.step b{display:block;color:#0f4c81;font-size:13px;margin-bottom:2px}
+.step.end{background:#1f6f43;color:#fff;border-color:#1f6f43}
+.step.end b{color:#e3c77f}
+.arrow{align-self:center;color:#0f4c81;font-weight:800}
+/* timeline */
+.timeline{background:#0b1f36;border-radius:10px;padding:26px;color:#fff;margin-bottom:30px}
+.trow{display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:center;margin-bottom:12px;font-size:14px}
+.track{position:relative;height:22px;background:#12355b;border-radius:4px}
+.bar{position:absolute;top:0;height:22px;background:#c8a24a;border-radius:4px}
+.weeks{display:grid;grid-template-columns:200px 1fr;gap:14px;font-size:12px;color:#b9c6d6;margin-bottom:12px}
+.weeks div:last-child{display:grid;grid-template-columns:repeat(4,1fr)}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.scard{background:#e9eff6;border-radius:10px;padding:22px}
+.scard:last-child{grid-column:1/-1}
+.scard .sn{display:inline-block;background:#0f4c81;color:#fff;font-weight:800;border-radius:6px;padding:2px 10px;font-size:14px}
+.scard h3{font-size:18px;margin:10px 0 6px}
+.scard .why{font-size:14px;color:#0f4c81;margin-top:8px;font-weight:600}
+.scard ul{padding-left:18px;font-size:15px}
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{background:#12355b;border-radius:10px;padding:24px}
+.rcard .head{font-size:36px;font-weight:800;color:#e3c77f;line-height:1.1}
+.rcard .sub{font-size:14px;color:#dbe4ee;margin:6px 0 18px;min-height:44px}
+.rbar{margin-bottom:10px;font-size:13px;color:#b9c6d6}
+.rbar .rt{height:16px;background:#0b1f36;border-radius:4px;margin-top:4px}
+.rbar .rf{height:16px;background:#c8a24a;border-radius:4px}
+.rbar .rf.before{background:#5d7a99}
+.rcard .ctx{font-size:13px;color:#b9c6d6;border-top:1px solid #0b1f36;padding-top:12px;margin-top:14px}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.strip div{background:#12355b;border-radius:10px;padding:20px;font-size:15px;color:#dbe4ee}
+.strip b{color:#e3c77f;font-size:24px;display:block}
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:24px;box-shadow:0 2px 14px rgba(11,31,54,.08)}
+.ncard h3{font-size:18px;margin:8px 0}
+.cta{background:#c8a24a;color:#0b1f36;padding:54px 0;text-align:center}
+.cta h2{font-size:34px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#b9c6d6;text-align:center;padding:28px 0;font-size:14px}
+footer b{color:#fff}
+@media(max-width:820px){
+ .hero h1{font-size:32px}.hero .lead{font-size:18px}
+ .kpis,.res,.next,.steps,.strip{grid-template-columns:1fr}
+ .trow,.weeks{grid-template-columns:1fr}
+ .weeks div:first-child{display:none}
+ h2{font-size:26px}
+ .arrow{transform:rotate(90deg);width:100%;text-align:center}
+ .step{flex:1 1 100%}
+}
+</style>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Growth plan, white label PPC account management</span><span>December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Dynamic Search</h1>
+  <p class="lead">A hands on account manager who runs your client accounts the way your site promises, so every account is judged on <span class="gold"><strong>signed cases and booked patients, not clicks</strong></span>.</p>
+  <div class="meta">
+   <span>Prepared by <b>Usman Gull</b></span>
+   <span>Role: <b>PPC account manager, 30+ hrs a week, long term</b></span>
+   <span>Accounts: <b>legal, medical, local services, eCommerce</b></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">&minus;25%</div><div class="t">Average cost per lead drop your site promises in the first 90 days. The account manager has to deliver it on every account.</div></div>
+   <div class="kpi"><div class="n">$10K+</div><div class="t">Minimum monthly ad spend per client, so each wasted click costs real money</div></div>
+   <div class="kpi"><div class="n">2 people</div><div class="t">Your model: an account manager plus a second person checking every change</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="num">01</div>
+  <h2>What we found</h2>
+  <p class="intro">Dynamic Search already sells the system: proprietary checks on the Google Ads API, adAlert monitoring, machine learning A/B tests and a real time dashboard. What the role needs is someone to turn those signals into decisions every day. <span class="hl">The gap is not tools. It is the hands that act on them, consistently, across every account.</span></p>
+
+  <div class="card find">
+   <span class="tag">High impact</span>
+   <h3>"Beyond basic KPIs" means optimizing to the outcome the client pays for</h3>
+   <p>Your homepage leads with CPC, CTR, CPL and CPA gains. Those are the numbers clients see first. A law firm keeps paying for signed cases, and a clinic keeps paying for booked patients. <strong>When bidding is pointed at a qualified call or a signed case, the front end KPIs follow.</strong></p>
+   <div class="scroll">
+   <table class="cmp">
+    <tr><th class="bad">Basic KPI view</th><th class="good">How this plan runs your accounts</th></tr>
+    <tr><td class="bad">Every call counts as a conversion</td><td class="good">CallRail calls scored by duration and case type, only qualified calls set as primary</td></tr>
+    <tr><td class="bad">Cost per lead is the headline number</td><td class="good">Cost per signed case or booked consult, imported back as offline conversions</td></tr>
+    <tr><td class="bad">Brand and non brand blended in one report</td><td class="good">Brand split out, so non brand performance is judged on its own</td></tr>
+    <tr><td class="bad">Micro actions (page views, clicks to chat) teach bidding</td><td class="good">Micro actions set to secondary, bidding learns from real leads</td></tr>
+   </table>
+   </div>
+  </div>
+
+  <div class="card find">
+   <span class="tag">High impact</span>
+   <h3>Buyer intent decides where a high cost click is worth it</h3>
+   <p>Legal clicks are some of the most expensive in Google Ads, and PPC.me puts law firms first. <strong>Spend goes where the searcher is ready to hire, and research or free advice traffic is filtered out early.</strong></p>
+   <div class="scroll">
+   <table class="tbl-dark">
+    <tr><th>Intent tier</th><th>Example search</th><th>How it is run</th></tr>
+    <tr><td>Ready to hire</td><td>car accident lawyer near me</td><td>Exact and phrase match, call assets, highest bids, call only ads at peak hours</td></tr>
+    <tr><td>Comparing</td><td>best DUI attorney phoenix</td><td>Reviews and results in ad copy, landing page with a short case qualifier</td></tr>
+    <tr><td>Researching</td><td>how much does a DUI lawyer cost</td><td>Low bids or remarketing only, answer led landing page</td></tr>
+    <tr><td>No buyer intent</td><td>free legal advice, lawyer jobs, pro bono</td><td>Shared negative lists per vertical, reviewed weekly</td></tr>
+   </table>
+   </div>
+  </div>
+
+  <div class="card find med">
+   <span class="tag med">Medium impact</span>
+   <h3>Alerts only help when someone acts on them the same day</h3>
+   <p>adAlert flags budget, performance and policy problems around the clock, and it already connects to Zapier. <strong>Wired into one task list, every alert becomes a logged fix your second reviewer can check.</strong></p>
+   <div class="flow">
+    <div class="step"><b>1. Alert</b>adAlert flags budget, policy or a drop</div><div class="arrow">&rarr;</div>
+    <div class="step"><b>2. Zapier</b>Task created with account and issue</div><div class="arrow">&rarr;</div>
+    <div class="step"><b>3. Fix</b>Same day action in the account</div><div class="arrow">&rarr;</div>
+    <div class="step"><b>4. Review</b>Second person checks the change</div><div class="arrow">&rarr;</div>
+    <div class="step"><b>5. Sheet</b>Change log feeds the weekly report</div><div class="arrow">&rarr;</div>
+    <div class="step end"><b>6. Client</b>Clear note on what changed and why</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="num">02</div>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Built to slot into your team and tools from day one, with <span class="hl">a written audit on the first account within 48 hours</span> and a weekly change log you can forward to clients.</p>
+
+  <div class="timeline">
+   <div class="weeks"><div></div><div><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div></div>
+   <div class="trow"><span>Account and stack onboarding</span><div class="track"><div class="bar" style="left:0;width:25%"></div></div></div>
+   <div class="trow"><span>Tracking and CallRail clean up</span><div class="track"><div class="bar" style="left:12%;width:30%"></div></div></div>
+   <div class="trow"><span>Intent restructure and negatives</span><div class="track"><div class="bar" style="left:25%;width:35%"></div></div></div>
+   <div class="trow"><span>Zapier and AI reporting live</span><div class="track"><div class="bar" style="left:40%;width:30%"></div></div></div>
+   <div class="trow"><span>Test, scale, weekly reviews</span><div class="track"><div class="bar" style="left:60%;width:40%"></div></div></div>
+  </div>
+
+  <div class="steps">
+   <div class="scard"><span class="sn">1</span><h3>Learn every account and set a baseline</h3>
+    <ul><li>Access to accounts, adAlert, CallRail and your dashboard</li><li>Baseline sheet per account: spend, qualified calls, cost per signed case or booked consult</li></ul>
+    <p class="why">Why: your 90 day promise needs a clean starting point to measure against.</p></div>
+   <div class="scard"><span class="sn">2</span><h3>Fix conversion tracking and attribution</h3>
+    <ul><li>CallRail minimum call duration and case type tags</li><li>Primary versus secondary conversion actions reset</li><li>Offline import of signed cases and booked consults where the client CRM allows it</li></ul>
+    <p class="why">Why: Smart Bidding can only find more of what it is told is a win.</p></div>
+   <div class="scard"><span class="sn">3</span><h3>Restructure by buyer intent</h3>
+    <ul><li>Practice area and treatment ad groups split by intent tier</li><li>Shared negative lists per vertical, search terms reviewed every week</li><li>Brand campaigns kept separate</li></ul>
+    <p class="why">Why: high cost clicks go to people ready to hire or book.</p></div>
+   <div class="scard"><span class="sn">4</span><h3>Wire Zapier and AI into reporting</h3>
+    <ul><li>adAlert alerts routed by Zapier into one task list</li><li>Google Sheets pull for weekly numbers, AI drafts the summary, I check every figure</li></ul>
+    <p class="why">Why: less time building reports, more time inside accounts.</p></div>
+   <div class="scard"><span class="sn">5</span><h3>Test, scale and review weekly</h3>
+    <ul><li>Ad copy and landing page tests with clear win rules</li><li>Budget moved toward the lowest cost per qualified call</li><li>Weekly review with you: what changed, what it did, what is next</li></ul>
+    <p class="why">Why: steady, logged gains are what keep clients on month to month terms.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="num">03</div>
+  <h2>Comparable results</h2>
+  <p class="intro" style="color:#dbe4ee">From live US healthcare and lead generation accounts where tracking, call quality and buyer intent were the levers.</p>
+  <div class="res">
+   <div class="rcard">
+    <div class="head">+140%</div>
+    <div class="sub">Confirmed bookings after micro conversions were reclassified and offline conversion uploads re-established</div>
+    <div class="rbar">Before: 5 bookings<div class="rt"><div class="rf before" style="width:42%"></div></div></div>
+    <div class="rbar">After: 12 bookings<div class="rt"><div class="rf" style="width:100%"></div></div></div>
+    <div class="ctx">Cost per conversion fell from $99.97 to $46.15. Cosmetic surgery clinic, Google Ads.</div>
+   </div>
+   <div class="rcard">
+    <div class="head">488</div>
+    <div class="sub">Conversions in 30 days on $2,684, with GTM and GA4 tracking built before spend went live</div>
+    <div class="rbar">Campaign group A: 413<div class="rt"><div class="rf" style="width:100%"></div></div></div>
+    <div class="rbar">Campaign group B: 44<div class="rt"><div class="rf before" style="width:11%"></div></div></div>
+    <div class="rbar">Campaign group C: 31<div class="rt"><div class="rf before" style="width:8%"></div></div></div>
+    <div class="ctx">$5.50 average cost per conversion. Behavioral health provider, USA.</div>
+   </div>
+   <div class="rcard">
+    <div class="head">37.5%</div>
+    <div class="sub">Conversion rate on a website form Search campaign, at $6.45 cost per lead</div>
+    <div class="rbar">Clicks: 16<div class="rt"><div class="rf before" style="width:100%"></div></div></div>
+    <div class="rbar">Leads: 6<div class="rt"><div class="rf" style="width:37.5%"></div></div></div>
+    <div class="ctx">Women's health practice, USA, HIPAA aware ad copy.</div>
+   </div>
+  </div>
+  <div class="strip">
+   <div><b>$15.5M ad spend managed</b>977 campaigns across 12 years in eCommerce, so high budget accounts are familiar ground</div>
+   <div><b>$23.20 per call</b>Dental practice, USA, 17 conversions on $2,375 spend</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="num">04</div>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="ncard"><div class="num">STEP 1</div><h3>Short call</h3><p>15 minutes on your current accounts, your tools and how you want changes reviewed and reported.</p></div>
+   <div class="ncard"><div class="num">STEP 2</div><h3>One account to start</h3><p>Access to one client account plus its CallRail and adAlert view. You get a written audit within 48 hours.</p></div>
+   <div class="ncard"><div class="num">STEP 3</div><h3>First week live</h3><p>Tracking fixed, negatives and intent split started, and the first weekly change log in your inbox.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
