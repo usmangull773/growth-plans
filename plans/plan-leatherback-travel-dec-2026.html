@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 Day Google Ads Test Plan: Leatherback Travel</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.25}
+.gold{color:#c8a24a}
+.lgold{color:#e3c77f}
+strong{font-weight:700}
+mark{background:#f3e6c2;color:#0b1f36;padding:0 4px;border-radius:3px}
+
+/* HERO */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;border-bottom:1px solid #1f456f;padding-bottom:14px;margin-bottom:44px}
+.label{display:inline-block;color:#e3c77f;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:46px;margin-bottom:16px}
+.hero .lead{font-size:20px;color:#dbe4ee;max-width:760px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 34px}
+.meta span{background:#12355b;border:1px solid #1f456f;border-radius:20px;padding:6px 14px;font-size:13px;color:#dbe4ee}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#c9d5e3;margin-top:8px}
+
+/* SECTION HEADS */
+.shead{margin-bottom:30px}
+.num{display:inline-block;color:#0f4c81;font-weight:800;font-size:14px;letter-spacing:.12em;margin-bottom:6px}
+.shead h2{font-size:32px}
+.intro{font-size:17px;max-width:820px;margin-top:12px;color:#2b4260}
+.dark .num{color:#e3c77f}
+.dark{background:#0b1f36;color:#fff}
+.dark .intro{color:#c9d5e3}
+.white{background:#fff}
+
+/* FINDINGS */
+.card{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(11,31,54,.08);padding:26px;margin-bottom:22px;border-left:5px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:21px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:4px;margin-bottom:10px}
+.tag.high{background:#0f4c81;color:#fff}
+.tag.medium{background:#c8a24a;color:#0b1f36}
+.card p{color:#2b4260;margin-bottom:10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.bad,.good{border-radius:8px;padding:16px;font-size:15px}
+.bad{background:#fbeceb;border:1px solid #e8b9b6}
+.good{background:#e8f3ec;border:1px solid #b5d6c1}
+.bad h4{color:#b3261e;margin-bottom:6px}
+.good h4{color:#1f6f43;margin-bottom:6px}
+.bad ul,.good ul{padding-left:18px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #dde5ee;vertical-align:top}
+tr:nth-child(even) td{background:#f5f8fb}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px}
+.p-red{background:#fbeceb;color:#b3261e}
+.p-green{background:#e8f3ec;color:#1f6f43}
+.p-blue{background:#e3edf7;color:#0f4c81}
+.tablewrap{overflow-x:auto}
+
+/* TIMELINE */
+.timeline{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:34px}
+.timeline h3{font-size:16px;color:#e3c77f;margin-bottom:18px;letter-spacing:.06em;text-transform:uppercase}
+.trow{display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:center;margin-bottom:12px;font-size:14px}
+.track{position:relative;height:26px;background:#12355b;border-radius:5px}
+.bar{position:absolute;top:0;height:26px;background:#c8a24a;border-radius:5px;color:#0b1f36;font-size:12px;font-weight:700;padding:4px 8px;white-space:nowrap;overflow:hidden}
+.weeks{display:grid;grid-template-columns:200px 1fr;gap:14px;font-size:12px;color:#9fb2c8;margin-bottom:10px}
+.weeks div:last-child{display:grid;grid-template-columns:repeat(4,1fr)}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:20px}
+.step .sn{width:44px;height:44px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.step h4{font-size:18px;margin-bottom:4px}
+.step p{color:#2b4260;font-size:15px}
+.step .why{font-size:14px;color:#0f4c81;margin-top:6px;font-weight:600}
+
+/* RESULTS */
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{background:#12355b;border-radius:10px;padding:22px}
+.rcard .ind{font-size:12px;color:#9fb2c8;text-transform:uppercase;letter-spacing:.08em}
+.rcard .big{font-size:34px;font-weight:800;color:#e3c77f;margin:8px 0 4px}
+.rcard .what{font-size:14px;color:#dbe4ee;margin-bottom:16px}
+.bl{font-size:12px;color:#9fb2c8;margin:8px 0 4px}
+.btrack{height:14px;background:#0b1f36;border-radius:4px}
+.bfill{height:14px;background:#c8a24a;border-radius:4px}
+.bfill.dim{background:#5d7594}
+.lever{font-size:13px;color:#c9d5e3;margin-top:14px;border-top:1px solid #1f456f;padding-top:12px}
+.note{font-size:13px;color:#9fb2c8;margin-top:22px}
+
+/* NEXT */
+.ngrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{background:#fff;border-radius:10px;border-top:5px solid #c8a24a;padding:24px;box-shadow:0 2px 10px rgba(11,31,54,.06)}
+.ncard .when{font-size:13px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.08em}
+.ncard h3{font-size:19px;margin:6px 0 8px}
+.ncard p{font-size:15px;color:#2b4260}
+
+/* CTA + FOOTER */
+.cta{background:#c8a24a;padding:44px 0;text-align:center;color:#0b1f36}
+.cta h2{font-size:30px;margin-bottom:8px}
+.cta p{font-size:17px}
+footer{background:#0b1f36;color:#c9d5e3;padding:28px 0;font-size:14px;text-align:center}
+footer strong{color:#fff}
+
+@media (max-width:820px){
+ .hero h1{font-size:34px}
+ .kpis,.rgrid,.ngrid,.split{grid-template-columns:1fr}
+ .trow,.weeks{grid-template-columns:1fr}
+ .weeks div:first-child{display:none}
+ section{padding:46px 0}
+ .shead h2{font-size:26px}
+}
+@media (max-width:400px){
+ .wrap{padding:0 16px}
+ .hero h1{font-size:29px}
+ .kpi .n{font-size:32px}
+ .step{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Google Ads test plan</span><span>9 December 2026</span></div>
+  <span class="label">30 day plan prepared for</span>
+  <h1>Leatherback Travel</h1>
+  <p class="lead">A controlled Google Ads test on 2 to 3 brands that shows you <span class="lgold"><strong>which searches create new bookings, not which ones claim them</strong></span>, with a stop-loss on every dollar of test budget.</p>
+  <div class="meta">
+   <span>Brands reviewed: Patch Adventures, Fencox Travel, Harriet Adventures, Club Garrigue</span>
+   <span>Markets: AU, NZ, USA</span>
+   <span>Channel: Google Search first</span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">12</div><div class="t">brands in the group, each with its own audience and search behaviour</div></div>
+   <div class="kpi"><div class="n">9 to 26</div><div class="t">days per trip across Patch and Fencox itineraries, so nobody books on the first click</div></div>
+   <div class="kpi"><div class="n">0</div><div class="t">instant book buttons on the Patch homepage: the conversion is an enquiry, the booking happens later</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="shead">
+   <span class="num">01</span>
+   <h2>What we found</h2>
+   <p class="intro">Your brands sell 9 to 26 day small group trips to clearly defined people: women in their 50s and 60s, solo travellers who refuse a single supplement, knitters, birders, rail lovers. Demand already comes from Meta and word of mouth. The risk with Google is not that it fails. The risk is that it <mark><strong>looks like it works because it captures bookings you were already getting</strong></mark>. Three things decide whether this test tells you the truth.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag high">High impact</span>
+   <h3>1. Brand search will flatter the numbers</h3>
+   <p>Your brands have a strong reputation, so people who saw a Meta ad or heard from a friend will search "Patch Adventures" or "Fencox". A brand campaign will show a very low cost per enquiry and a very high ROAS. Most of those people would have booked anyway. If brand and non-brand sit in one campaign, or Performance Max runs from day one, <strong>the account will report success while adding almost nothing new</strong>.</p>
+   <div class="split">
+    <div class="bad"><h4>What burns the test budget</h4>
+     <ul><li>Brand and non-brand mixed in one campaign</li><li>Performance Max at launch, which buys brand traffic by default</li><li>Judging Google on blended ROAS</li><li>Broad match with no negative lists</li></ul></div>
+    <div class="good"><h4>What the test does instead</h4>
+     <ul><li>Brand in its own small campaign, capped, used only to defend the name</li><li>Non-brand judged alone, on new enquiries and deposits</li><li>Brand terms added as negatives to every non-brand campaign</li><li>Performance Max held back until Search proves the demand</li></ul></div>
+   </div>
+  </div>
+
+  <div class="card">
+   <span class="tag high">High impact</span>
+   <h3>2. Google has no booking signal to learn from yet</h3>
+   <p>On patchadventures.com.au the actions are "Enquire", "Contact Us Now" and "Subscribe Now". Fencox adds "Join our Wait List". Club Garrigue takes a €1,000 deposit online. The real sale closes days or weeks later, usually with your team. If Google only sees page views or newsletter sign ups, it will hunt for cheap clicks from people who browse and never travel. <strong>The fix is a value ladder, with the paid deposit fed back to Google as the top signal.</strong></p>
+   <div class="tablewrap">
+   <table>
+    <tr><th>Signal</th><th>Where it comes from</th><th>Role in bidding</th></tr>
+    <tr><td>Trip page read, 2+ minutes or itinerary opened</td><td>GA4</td><td><span class="pill p-blue">Observe only</span></td></tr>
+    <tr><td>Newsletter or "Become a Patchie" sign up</td><td>Site form</td><td><span class="pill p-blue">Observe only</span></td></tr>
+    <tr><td>Wait list join</td><td>Site form</td><td><span class="pill p-green">Secondary, low value</span></td></tr>
+    <tr><td>Trip enquiry submitted</td><td>Site form plus enhanced conversions</td><td><span class="pill p-green">Primary, mid value</span></td></tr>
+    <tr><td>Qualified enquiry (sales call held)</td><td>CRM, imported with click ID</td><td><span class="pill p-green">Primary, higher value</span></td></tr>
+    <tr><td>Deposit paid</td><td>CRM or booking system, offline import</td><td><span class="pill p-green">Primary, highest value</span></td></tr>
+   </table>
+   </div>
+  </div>
+
+  <div class="card med">
+   <span class="tag medium">Medium impact</span>
+   <h3>3. Meta and Google will both claim the same traveller</h3>
+   <p>A woman sees a Patch ad on Facebook in March, searches "women only tour Uzbekistan" in April, enquires, and pays a deposit in May. Meta reports a booking. Google reports a booking. You paid for one. <strong>ROAS only means something when one system owns the booking</strong> and every channel is credited from it.</p>
+   <div class="tablewrap">
+   <table>
+    <tr><th>Question</th><th>How the test answers it</th></tr>
+    <tr><td>Did Google create this traveller?</td><td>Click ID, UTMs and first touch stored on the CRM record, so each deposit has one owner</td></tr>
+    <tr><td>Is Google adding bookings or moving them?</td><td>New versus returning traveller split, and past travellers excluded from non-brand bidding</td></tr>
+    <tr><td>Is total marketing getting more efficient?</td><td>Blended cost per new booking across Meta plus Google, read monthly, not platform ROAS</td></tr>
+   </table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="shead">
+   <span class="num">02</span>
+   <h2>The 30 day plan</h2>
+   <p class="intro">Suggested test brands: <strong>Patch Adventures</strong> (AU and NZ women, clear category searches such as "women only tours"), <strong>Fencox Travel</strong> (a strong search hook in "no single supplement") and <strong>Harriet Adventures</strong> (the US market, where brand awareness is still building, so non-brand does the heavy work). Final pick on our call.</p>
+  </div>
+
+  <div class="timeline">
+   <h3>Week by week</h3>
+   <div class="weeks"><div></div><div><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div></div>
+   <div class="trow"><span>Tracking and value ladder</span><div class="track"><div class="bar" style="left:0;width:37%">Build and test</div></div></div>
+   <div class="trow"><span>Keyword map and negatives</span><div class="track"><div class="bar" style="left:12%;width:30%">Pre-launch</div></div></div>
+   <div class="trow"><span>Non-brand Search live</span><div class="track"><div class="bar" style="left:25%;width:75%">Launch and run</div></div></div>
+   <div class="trow"><span>Brand defence campaign</span><div class="track"><div class="bar" style="left:25%;width:75%">Capped</div></div></div>
+   <div class="trow"><span>Search term cuts</span><div class="track"><div class="bar" style="left:30%;width:70%">Daily, then 3x a week</div></div></div>
+   <div class="trow"><span>Day 30 read and decision</span><div class="track"><div class="bar" style="left:80%;width:20%">Scale or stop</div></div></div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="sn">1</div><div>
+    <h4>Build the booking signal before spending a cent</h4>
+    <p>Audit GA4 and GTM on each test brand. Track the enquiry form with enhanced conversions. Capture the Google click ID into a hidden field so it lands on the CRM record. Set up offline import for qualified enquiry and deposit paid, with values per brand.</p>
+    <p class="why">Why: Google can only find future travellers if it is told who actually travelled.</p></div></div>
+   <div class="step"><div class="sn">2</div><div>
+    <h4>Map intent by brand, then block the waste up front</h4>
+    <p>Group keywords by destination and traveller type: "women only tour Morocco", "solo travel no single supplement", "small group tour Uzbekistan over 50". Exact and phrase match only at launch. Shared negative lists go live on day one: jobs, free, cheap, backpacker, budget, visa, flights, honeymoon, family, plus every brand name.</p>
+    <p class="why">Why: irrelevant visitors are cut before they cost you, not after a month of reports.</p></div></div>
+   <div class="step"><div class="sn">3</div><div>
+    <h4>Launch non-brand Search with one landing page per intent</h4>
+    <p>Ads point to the matching trip or destination page, not the homepage. Copy uses what makes each brand different: women only, your own room every time, groups capped at 12 or 14. Geo set to AU and NZ for Patch and Fencox, USA and Canada for Harriet. Past travellers uploaded and excluded from non-brand.</p>
+    <p class="why">Why: the closer the ad is to the search, the cheaper and more qualified the enquiry.</p></div></div>
+   <div class="step"><div class="sn">4</div><div>
+    <h4>Keep brand small, separate and honest</h4>
+    <p>A capped brand campaign protects your name from competitors bidding on it. It reports on its own line and is never used to justify the non-brand budget.</p>
+    <p class="why">Why: you see the true cost of a new traveller, not a number padded with people who already knew you.</p></div></div>
+   <div class="step"><div class="sn">5</div><div>
+    <h4>Stop-loss rules agreed before launch</h4>
+    <p>Each brand gets a test budget and a ceiling cost per qualified enquiry, set from your average booking value and enquiry to deposit rate. Ad groups that pass the ceiling with no qualified enquiries are paused. Winners get budget moved to them weekly. Day 30: scale, refine, or stop, based on deposits and qualified enquiries.</p>
+    <p class="why">Why: your main concern is burning the investment. This puts a hard limit on it.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="shead">
+   <span class="num">03</span>
+   <h2>Comparable results</h2>
+   <p class="intro">Different industries, same three mechanics this test depends on: separating brand traffic, teaching bidding the real conversion, and cutting irrelevant searches.</p>
+  </div>
+  <div class="rgrid">
+   <div class="rcard">
+    <div class="ind">Brand separation, plastic surgery clinic, UK</div>
+    <div class="big">87.37%</div>
+    <div class="what">Brand campaign impression share, up from 19.95%, with cost per conversion at £54.64 on half the prior spend</div>
+    <div class="bl">Before: 19.95%</div><div class="btrack"><div class="bfill dim" style="width:19.95%"></div></div>
+    <div class="bl">After: 87.37%</div><div class="btrack"><div class="bfill" style="width:87.37%"></div></div>
+    <div class="lever">Lever: rebuilt the Brand campaign with tighter targeting, cutting wasted spend in half.</div>
+   </div>
+   <div class="rcard">
+    <div class="ind">Bidding toward real bookings, cosmetic clinic, USD</div>
+    <div class="big">+140%</div>
+    <div class="what">Confirmed bookings, 5 to 12, with cost per conversion down from $99.97 to $46.15</div>
+    <div class="bl">Before: 5 bookings</div><div class="btrack"><div class="bfill dim" style="width:41.6%"></div></div>
+    <div class="bl">After: 12 bookings</div><div class="btrack"><div class="bfill" style="width:100%"></div></div>
+    <div class="lever">Lever: reclassified micro conversions so bidding optimised toward confirmed bookings, and re-established offline conversion uploads.</div>
+   </div>
+   <div class="rcard">
+    <div class="ind">Cutting irrelevant searches, sleep clinic, UK</div>
+    <div class="big">33%</div>
+    <div class="what">Lower cost per lead, £54.71 to £36.67, while conversions rose 50% on flat ad spend</div>
+    <div class="bl">Before: £54.71</div><div class="btrack"><div class="bfill dim" style="width:100%"></div></div>
+    <div class="bl">After: £36.67</div><div class="btrack"><div class="bfill" style="width:67%"></div></div>
+    <div class="lever">Lever: tightened search terms to cut unqualified queries and moved budget to the strongest ad groups.</div>
+   </div>
+  </div>
+  <p class="note">Background: $15.5M in ad spend managed across 977 campaigns.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="shead">
+   <span class="num">04</span>
+   <h2>What happens next</h2>
+  </div>
+  <div class="ngrid">
+   <div class="ncard"><div class="when">Step 1</div><h3>A 15 minute call</h3><p>Confirm the 2 to 3 test brands, average booking value, enquiry to deposit rate, and the monthly test budget you are comfortable risking.</p></div>
+   <div class="ncard"><div class="when">Step 2</div><h3>Read access</h3><p>Google Ads (or a new account under your manager account), GA4, GTM and a view of the CRM fields where enquiries and deposits are stored.</p></div>
+   <div class="ncard"><div class="when">Step 3</div><h3>First week output</h3><p>Tracking map with conversion values, negative keyword lists, keyword and ad build for each brand, and the stop-loss rules, all signed off before any spend.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><strong>Usman Gull</strong>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
