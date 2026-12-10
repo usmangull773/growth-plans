@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinity Hoop: 30 Day Meta Plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.25}
+.gold{color:#e3c77f}
+.hl{background:#f6ecd0;padding:0 4px;border-radius:3px;font-weight:600}
+strong{font-weight:700}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c7d8;border-bottom:1px solid #12355b;padding-bottom:16px;margin-bottom:40px}
+.label{display:inline-block;color:#e3c77f;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+.hero h1{font-size:44px;margin-bottom:14px}
+.hero p.lead{font-size:20px;max-width:760px;color:#dbe4ef}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:22px 0 34px;font-size:14px;color:#b9c7d8}
+.meta b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:34px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dbe4ef;margin-top:6px}
+
+/* section heads */
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+.num{color:#0f4c81;font-weight:800;font-size:15px;letter-spacing:.1em}
+.sh h2{font-size:30px}
+.intro{max-width:800px;margin-bottom:32px;font-size:17px}
+
+/* finding cards */
+.cards{display:grid;gap:22px}
+.card{background:#fff;border-radius:10px;padding:26px;min-width:0;overflow-x:auto;box-shadow:0 4px 16px rgba(11,31,54,.08);border-left:6px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:20px;margin-bottom:8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;color:#fff;background:#0f4c81;white-space:nowrap;align-self:flex-start}
+.tag.med{background:#c8a24a;color:#0b1f36}
+.card p{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px;font-weight:600}
+td{padding:10px;border-bottom:1px solid #e3e9f1;vertical-align:top}
+.bad{color:#b3261e;font-weight:600}
+.good{color:#1f6f43;font-weight:600}
+.cmp th.bad{background:#b3261e;color:#fff}
+.cmp th.good{background:#1f6f43;color:#fff}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-top:8px}
+.box{border:2px solid #0f4c81;border-radius:8px;padding:12px;text-align:center;font-size:14px}
+.box b{display:block;font-size:15px}
+.box.end{border-color:#c8a24a;background:#fbf5e6}
+.arrow{font-weight:800;color:#0f4c81;font-size:20px;text-align:center}
+
+/* plan */
+.white{background:#fff}
+.timeline{background:#0b1f36;border-radius:12px;padding:26px;margin-bottom:30px;color:#fff}
+.tl-row{display:grid;grid-template-columns:170px 1fr;gap:14px;align-items:center;margin:10px 0}
+.tl-row span{font-size:14px;color:#dbe4ef}
+.track{position:relative;height:28px;background:#12355b;border-radius:6px}
+.bar{position:absolute;top:0;height:28px;background:#c8a24a;border-radius:6px;color:#0b1f36;font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;overflow:hidden}
+.weeks{display:grid;grid-template-columns:170px repeat(4,1fr);font-size:12px;color:#b9c7d8;margin-bottom:6px}
+.steps{display:grid;gap:18px}
+.step{display:grid;grid-template-columns:54px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:22px}
+.step .n{width:44px;height:44px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step ul{padding-left:18px;margin:6px 0}
+.why{font-size:14px;color:#0f4c81;font-weight:600;margin-top:6px}
+
+/* results */
+.dark{background:#0b1f36;color:#fff}
+.dark .num{color:#e3c77f}
+.dark .intro{color:#dbe4ef}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:24px}
+.rc .big{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.rc .cap{font-size:14px;color:#dbe4ef;margin:6px 0 16px}
+.rc .lbl{font-size:12px;color:#b9c7d8;margin-top:8px}
+.rbar{height:14px;background:#0b1f36;border-radius:4px;margin-top:4px}
+.rbar i{display:block;height:14px;background:#c8a24a;border-radius:4px}
+.note{font-size:13px;color:#b9c7d8;margin-top:22px}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-radius:10px;padding:24px;border-top:5px solid #c8a24a;box-shadow:0 4px 16px rgba(11,31,54,.06)}
+.nc h3{font-size:18px;margin-bottom:6px}
+.cta{background:#c8a24a;color:#0b1f36;text-align:center;padding:48px 0}
+.cta h2{font-size:30px;margin-bottom:8px}
+footer{background:#0b1f36;color:#b9c7d8;text-align:center;padding:26px 0;font-size:14px}
+footer b{color:#fff}
+
+@media(max-width:760px){
+ .hero h1{font-size:32px}.hero p.lead{font-size:17px}
+ .kpis,.res,.next{grid-template-columns:1fr}
+ .sh h2{font-size:24px}
+ .flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}
+ .tl-row{grid-template-columns:1fr}.weeks{display:none}
+ .step{grid-template-columns:1fr}
+ .card{padding:18px}
+ table{table-layout:fixed;word-wrap:break-word}
+ section{padding:48px 0}
+ table{font-size:13px}th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Meta media buying plan</span><span>Prepared 10 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Infinity Hoop</h1>
+  <p class="lead">A Meta account that spends <span class="gold">$40K to $100K a day</span> needs one owner who protects MER, keeps the account healthy, and turns creator content into <span class="gold">a steady supply of winning ads before the January peak.</span></p>
+  <div class="meta"><span>For: <b>Leonardo Iciano</b></span><span>Brand: <b>Infinity Hoop, Tampa FL</b></span><span>Channel: <b>Meta (Facebook and Instagram)</b></span><span>Audience: <b>Women 35 to 50</b></span></div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">$40K to $100K</div><div class="t">Daily Meta spend to own, pace and defend</div></div>
+   <div class="kpi"><div class="n">25+</div><div class="t">Products on the shop grid, from hoops to supplements</div></div>
+   <div class="kpi"><div class="n">70% off</div><div class="t">Holiday hero offer, led by Infinity Flow at $29.99</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="sh"><span class="num">01</span><h2>What we found</h2></div>
+  <p class="intro">Infinity Hoop has what most fitness brands never get: a proven hero product, 500,000+ customers, and a creator bench with follower counts from 167K to 1.9M. The job post asks for one thing underneath the title: <span class="hl">a senior buyer who keeps spend profitable at scale while the creative engine keeps up.</span> From the outside, three areas decide whether the next $1M of spend works.</p>
+
+  <div class="cards">
+   <div class="card">
+    <h3>1. The offer is spread across too many products <span class="tag">High impact</span></h3>
+    <p>The holiday hero sends traffic to <strong>Infinity Flow at $29.99</strong>, while the hoop itself, the product with the deepest proof, sits at $59.99 further down. The grid now holds 25+ items. At this spend level, every extra product splits learning, lowers average order value, and makes Meta's results harder to read.</p>
+    <table>
+     <tr><th>Product on infinityhoop.com</th><th>Sale price</th><th>Reviews shown</th><th>Role in the account</th></tr>
+     <tr><td>Infinity Hoop</td><td>$59.99</td><td>496</td><td class="good">Hero, deepest proof</td></tr>
+     <tr><td>Infinity Vibration Plate</td><td>$199.99</td><td>492</td><td class="good">AOV lifter</td></tr>
+     <tr><td>Infinity Arm Hoop</td><td>$39.99</td><td>150</td><td>Bundle add on</td></tr>
+     <tr><td>Infinity Flow</td><td>$29.99</td><td>98</td><td>Current sale lead</td></tr>
+     <tr><td>Supplements, patches, teas</td><td>$29.99 to $39.99</td><td>0 to 101</td><td>Post purchase, not cold traffic</td></tr>
+    </table>
+   </div>
+
+   <div class="card">
+    <h3>2. Weight loss claims put account health at risk <span class="tag">High impact</span></h3>
+    <p>Meta limits before and after imagery and claims that target body image, and it watches customer feedback closely. <strong>At $50K+ a day, one rejected wave of ads or a low feedback score can raise CPMs across the whole account.</strong> The site leans on inch loss, detox and GLP-1 language. The ads need a compliant version of the same promise.</p>
+    <table class="cmp">
+     <tr><th class="bad">Angles that get flagged</th><th class="good">Angles that still convert</th></tr>
+     <tr><td>"Lose 2 inches in 30 days" over a before and after split</td><td>"30 minutes while you watch your show", creator doing the routine</td></tr>
+     <tr><td>GLP-1, berberine and detox claims in cold ads</td><td>Fun cardio, low impact, easy on knees, made for women 35 to 50</td></tr>
+     <tr><td>Body shaming hooks aimed at the viewer</td><td>Community proof: challenge check ins, real routines, coaching</td></tr>
+    </table>
+   </div>
+
+   <div class="card med">
+    <h3>3. Meta and Shopify tell two different stories <span class="tag med">Medium impact</span></h3>
+    <p>The post asks for CPA, ROAS and MER on target, with Meta checked against Shopify. That gap widens as spend climbs and sales lean on discounts. <strong>The account should be steered by blended MER and new customer revenue,</strong> with Meta's own ROAS used for ad level decisions only.</p>
+    <div class="flow">
+     <div class="box"><b>Meta reported</b>Purchases, ROAS by ad and ad set</div>
+     <div class="arrow">&rarr;</div>
+     <div class="box"><b>Shopify actual</b>Orders, new vs returning, AOV</div>
+     <div class="arrow">&rarr;</div>
+     <div class="box end"><b>Daily MER target</b>One number that sets budget up or down</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sh"><span class="num">02</span><h2>The 30 day plan</h2></div>
+  <p class="intro">Built to land before the New Year window, the biggest buying season in fitness. <span class="hl">Nothing gets rebuilt for the sake of it.</span> Winners stay live, and changes go in with guardrails.</p>
+
+  <div class="timeline">
+   <div class="weeks"><span></span><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div>
+   <div class="tl-row"><span>Audit and guardrails</span><div class="track"><div class="bar" style="left:0;width:30%">Read only first</div></div></div>
+   <div class="tl-row"><span>Structure and pacing</span><div class="track"><div class="bar" style="left:18%;width:40%">Consolidate</div></div></div>
+   <div class="tl-row"><span>Creative testing lane</span><div class="track"><div class="bar" style="left:25%;width:75%">Weekly launches</div></div></div>
+   <div class="tl-row"><span>Creator feedback loop</span><div class="track"><div class="bar" style="left:25%;width:75%">Tuesday calls</div></div></div>
+   <div class="tl-row"><span>New Year scale</span><div class="track"><div class="bar" style="left:70%;width:30%">Scale</div></div></div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="n">1</div><div><h3>Days 1 to 5: Audit without touching what works</h3>
+    <ul><li>Map spend, CPA and MER by campaign for the last 30, 60 and 90 days, then match against Shopify orders.</li><li>Check pixel and Conversions API event match quality, duplicate purchase events, and attribution settings.</li><li>Run a policy sweep on every live ad, and check the account's customer feedback score.</li></ul>
+    <p class="why">Why: at this spend, one wrong change costs more than a week of learning.</p></div></div>
+   <div class="step"><div class="n">2</div><div><h3>Days 5 to 12: One clear structure, with budget rules</h3>
+    <ul><li>Scale lane (Advantage+ sales and proven broad ad sets) holding most of the budget, plus a separate testing lane with a fixed daily cap.</li><li>Written pacing rules: budget moves up 15 to 20% when MER holds above target for 2 days, and down when it misses for 2 days.</li><li>The hoop as the cold traffic hero; Flow, Arm Hoop and the vibration plate used as bundles and upsells.</li></ul>
+    <p class="why">Why: fewer, bigger ad sets give Meta cleaner signal and steadier CPA.</p></div></div>
+   <div class="step"><div class="n">3</div><div><h3>Days 8 to 30: A creative testing lane that never runs dry</h3>
+    <ul><li>A weekly batch of new concepts, each a different angle, persona and format, so Meta has real variety to work with.</li><li>Every ad tagged by angle, creator, hook and format, so winners are read by pattern, not by luck.</li><li>Winners graduate to the scale lane on a set rule, such as CPA under target after a set spend.</li></ul>
+    <p class="why">Why: at $50K+ a day, creative fatigue is the main limit on scale.</p></div></div>
+   <div class="step"><div class="n">4</div><div><h3>Every Tuesday: Creators get their numbers, in plain words</h3>
+    <ul><li>A one page scorecard per creator: hook rate, hold rate, click rate and CPA for each video.</li><li>Three takeaways per call: which opening worked, where viewers dropped off, and what to film next.</li><li>A brief back to the creative strategist the same day, so the next batch builds on the data.</li></ul>
+    <p class="why">Why: creators who know what works make the next winner faster.</p></div></div>
+   <div class="step"><div class="n">5</div><div><h3>Days 22 to 30: Scale into the New Year window</h3>
+    <ul><li>Budget raised in steps against the MER ceiling, with daily pacing checks.</li><li>A compliant "New Year, 30 day challenge" offer built around the hoop and the community.</li><li>A short weekly report on what worked, what did not, and what changes next.</li></ul>
+    <p class="why">Why: January demand is highest for exactly this buyer, women 35 to 50 restarting their routine.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sh"><span class="num">03</span><h2>Comparable results</h2></div>
+  <p class="intro">eCommerce ad accounts managed by Usman Gull, from his verified track record.</p>
+  <div class="res">
+   <div class="rc"><div class="big">$15.5M</div><div class="cap">Ad spend managed across 12 years in eCommerce</div>
+    <div class="lbl">977 campaigns</div><div class="rbar"><i style="width:100%"></i></div></div>
+   <div class="rc"><div class="big">$5.6M</div><div class="cap">Verified revenue in 2022 on Shopify</div>
+    <div class="lbl">Full account management and revenue attribution</div><div class="rbar"><i style="width:36%"></i></div></div>
+   <div class="rc"><div class="big">9.2x</div><div class="cap">Peak return on ad spend</div>
+    <div class="lbl">Medical aesthetics, $20,897 conversion value</div><div class="rbar"><i style="width:92%"></i></div></div>
+  </div>
+  <p class="note">Meta Ads Blueprint certified. Conversions API backed tracking on every account.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sh"><span class="num">04</span><h2>What happens next</h2></div>
+  <div class="next">
+   <div class="nc"><h3>1. A short call</h3><p>We walk through this plan, your MER targets and the January calendar.</p></div>
+   <div class="nc"><h3>2. Read only access</h3><p>Meta Business Manager and Shopify reports. Nothing changes in week one without your sign off.</p></div>
+   <div class="nc"><h3>3. First week actions</h3><p>The audit, pacing rules, and the first creator scorecard ready for Tuesday's call.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta"><div class="wrap"><h2>Let's have a quick call</h2><p>Reply to my message with a time that suits you.</p></div></div>
+
+<footer><div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div></footer>
+
+</body>
+</html>
