@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>helloCash: 30 day growth marketing plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#1a2533;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+b,strong{font-weight:700}
+.hl{background:#c8a24a33;padding:0 4px;border-radius:3px;font-weight:700;color:#0b1f36}
+.gold{color:#e3c77f;font-weight:700}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 48px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#a9b8cc;padding-bottom:36px;border-bottom:1px solid #1d3a5c;margin-bottom:36px}
+.label{color:#e3c77f;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:44px;line-height:1.15;margin:10px 0 14px}
+.hero .lead{font-size:20px;max-width:760px;color:#dbe4ef}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin:22px 0 30px;font-size:14px;color:#a9b8cc}
+.meta span b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:34px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#c9d5e3;margin-top:6px}
+
+/* sections */
+section{padding:64px 0}
+.light{background:#e9eff6}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sn{color:#0f4c81;font-weight:800;font-size:14px;letter-spacing:.12em}
+.dark .sn{color:#e3c77f}
+h2{font-size:32px;line-height:1.2;margin:6px 0 16px;color:#0b1f36}
+.dark h2{color:#fff}
+.intro{max-width:780px;font-size:18px;margin-bottom:32px}
+.dark .intro{color:#dbe4ef}
+
+/* findings */
+.find{background:#fff;border-radius:10px;box-shadow:0 2px 14px #0b1f3614;padding:26px;margin-bottom:22px;border-left:6px solid #0f4c81}
+.find.med{border-left-color:#c8a24a}
+.find h3{font-size:21px;color:#0b1f36;margin-bottom:8px;line-height:1.3}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.tag.high{background:#0f4c81;color:#fff}
+.tag.medium{background:#c8a24a;color:#0b1f36}
+.find p{margin-bottom:14px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:8px;overflow:hidden;border:1px solid #dfe6ee;font-size:15px}
+.cmp div{padding:12px 14px;border-bottom:1px solid #dfe6ee}
+.cmp .hr{background:#b3261e;color:#fff;font-weight:700}
+.cmp .hg{background:#1f6f43;color:#fff;font-weight:700}
+.cmp .r{background:#fbeceb}
+.cmp .g{background:#e8f3ec}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tblwrap{overflow-x:auto;border-radius:8px;border:1px solid #dfe6ee}
+th{background:#0b1f36;color:#fff;text-align:left;padding:11px 12px;font-size:14px}
+td{padding:11px 12px;border-top:1px solid #dfe6ee;vertical-align:top}
+tr:nth-child(even) td{background:#f5f8fb}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+.step{flex:1 1 140px;background:#f5f8fb;border:1px solid #dfe6ee;border-radius:8px;padding:12px;font-size:14px}
+.step b{display:block;color:#0b1f36;font-size:15px}
+.step.leak{background:#fbeceb;border-color:#e6b9b6}
+.step.leak b{color:#b3261e}
+.step.win{background:#e8f3ec;border-color:#b5d6c2}
+.step.win b{color:#1f6f43}
+.arrow{align-self:center;color:#0f4c81;font-weight:800}
+
+/* timeline */
+.tl{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:34px}
+.tl h3{color:#e3c77f;font-size:16px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.tlg{display:grid;grid-template-columns:170px repeat(4,1fr);gap:8px 6px;align-items:center;font-size:14px}
+.tlg .wk{color:#a9b8cc;font-weight:700;text-align:center;font-size:13px}
+.tlg .nm{color:#dbe4ef}
+.bar{background:#c8a24a;height:22px;border-radius:5px;color:#0b1f36;font-size:12px;font-weight:700;padding:2px 8px;white-space:nowrap;overflow:hidden}
+.steps{display:grid;gap:18px}
+.sc{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#f5f8fb;border-radius:10px;padding:22px;border:1px solid #dfe6ee}
+.num{width:48px;height:48px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.sc h3{font-size:19px;color:#0b1f36;margin-bottom:6px}
+.sc ul{margin:8px 0 8px 18px}
+.sc li{margin-bottom:4px}
+.why{font-size:14px;color:#0f4c81;font-weight:700}
+
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:12px;padding:24px}
+.rc .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#a9b8cc;font-weight:700}
+.rc .big{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1;margin:10px 0 4px}
+.rc .cap{font-size:14px;color:#dbe4ef;margin-bottom:18px}
+.brow{margin-bottom:12px;font-size:13px;color:#c9d5e3}
+.track{background:#0b1f36;border-radius:5px;height:18px;margin-top:4px}
+.fill{background:#c8a24a;height:18px;border-radius:5px}
+.fill.dim{background:#5b6f86}
+.rc .note{font-size:13px;color:#a9b8cc;border-top:1px solid #1d4a75;padding-top:12px;margin-top:6px}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-radius:10px;border-top:5px solid #c8a24a;padding:24px;box-shadow:0 2px 14px #0b1f3614}
+.nc .sn{display:block;margin-bottom:6px}
+.nc h3{font-size:19px;color:#0b1f36;margin-bottom:8px}
+
+.cta{background:#c8a24a;padding:48px 0;text-align:center;color:#0b1f36}
+.cta h2{color:#0b1f36;margin-bottom:8px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#a9b8cc;padding:28px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+
+@media (max-width:820px){
+ .kpis,.res,.next{grid-template-columns:1fr}
+ .hero h1{font-size:34px}
+ h2{font-size:26px}
+ .tlg{grid-template-columns:110px repeat(4,1fr);font-size:12px}
+ .bar{font-size:10px;padding:3px 4px}
+}
+@media (max-width:480px){
+ .wrap{padding:0 16px}
+ .hero h1{font-size:28px}
+ .hero .lead{font-size:17px}
+ .cmp{grid-template-columns:1fr}
+ .sc{grid-template-columns:1fr}
+ .arrow{display:none}
+ .tlg{grid-template-columns:86px repeat(4,1fr);gap:6px 3px}
+ .bar{font-size:0}
+ section{padding:46px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Growth marketing plan: email, Google Ads and Meta Ads</span><span>Prepared 11 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>helloCash</h1>
+  <p class="lead">Turn paid traffic and email into <span class="gold">paying helloCash subscribers, not just free trials</span>, across every market you sell in, with cover on the weekends your customers are busiest.</p>
+  <div class="meta">
+   <span><b>Company:</b> mRaP GmbH, Wieselburg, Austria</span>
+   <span><b>Product:</b> cloud cash register (POS) SaaS</span>
+   <span><b>Scope:</b> email marketing, Google Ads, Meta Ads</span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">30,000+</div><div class="t">SMB customers already on helloCash</div></div>
+   <div class="kpi"><div class="n">7</div><div class="t">European countries served</div></div>
+   <div class="kpi"><div class="n">30 days</div><div class="t">free trial: the window where a customer is won or lost</div></div>
+  </div>
+ </div>
+</header>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sn">01</div>
+  <h2>What we found</h2>
+  <p class="intro">helloCash sells a low price monthly subscription to hairdressers, nail studios, retailers and other small businesses in several countries. At this price point the business is won or lost on one number: <span class="hl">what it costs to get one paying subscriber</span>. Ads and email both have to be pointed at that number, not at clicks or trial sign ups.</p>
+
+  <div class="find">
+   <span class="tag high">High impact</span>
+   <h3>Finding 1: the ads must optimise for paid upgrades, not free trials</h3>
+   <p>Every plan can be tested free and cancelled monthly. That is great for sign ups, but if Google and Meta are told that a trial is the conversion, the algorithms will happily buy cheap trials from people who never take a payment. <strong>The fix is to send the paid upgrade back to both platforms</strong> so bidding learns who actually becomes a customer.</p>
+   <div class="cmp">
+    <div class="hr">Optimising for trial sign ups</div><div class="hg">Optimising for paid upgrades</div>
+    <div class="r">Cheap cost per trial, unclear cost per customer</div><div class="g">Cost per paying subscriber reported per country</div>
+    <div class="r">Algorithm finds people who like free things</div><div class="g">Algorithm finds businesses that look like paying users</div>
+    <div class="r">Budget split by gut feel</div><div class="g">Budget moves to the market and campaign with the lowest cost per subscriber</div>
+    <div class="r">Meta audiences built on website visitors</div><div class="g">Lookalikes built on paying customers</div>
+   </div>
+  </div>
+
+  <div class="find">
+   <span class="tag high">High impact</span>
+   <h3>Finding 2: every market has its own legal reason to buy a cash register</h3>
+   <p>Your past hiring shows Spanish and German speaking marketing work, and the product already covers each country's rules. People search for those rules, not for "POS software". <strong>One campaign structure per market, written around its own legal trigger</strong>, catches buyers at the moment they are forced to act.</p>
+   <div class="tblwrap">
+   <table>
+    <tr><th>Market</th><th>Buying trigger</th><th>Search angle to own</th><th>Language</th></tr>
+    <tr><td>Austria</td><td>Registrierkassenpflicht, RKSV</td><td>Registrierkasse, Registrierkasse Friseur, RKSV Kasse</td><td>German</td></tr>
+    <tr><td>Germany</td><td>KassenSichV, TSE requirement</td><td>Kassensystem mit TSE, Kasse Nagelstudio, Kassensystem Einzelhandel</td><td>German</td></tr>
+    <tr><td>Switzerland</td><td>Switching from paper and legacy tills</td><td>Kassensystem Schweiz, Online Kasse Coiffeur</td><td>German</td></tr>
+    <tr><td>Spain</td><td>VeriFactu and TicketBAI</td><td>TPV VeriFactu, TPV peluqueria, factura electronica autonomos</td><td>Spanish</td></tr>
+   </table>
+   </div>
+  </div>
+
+  <div class="find med">
+   <span class="tag medium">Medium impact</span>
+   <h3>Finding 3: the 30 day trial is where email earns its money</h3>
+   <p>A trial user who prints a first receipt and connects a card terminal is far more likely to pay. <strong>An onboarding and upgrade email sequence in each language</strong> moves people through those steps, and a weekend send window matches when salons and shops are actually open.</p>
+   <div class="flow">
+    <div class="step"><b>Ad click</b>Google or Meta, per market</div>
+    <div class="arrow">&gt;</div>
+    <div class="step"><b>Trial sign up</b>on myhellocash.com</div>
+    <div class="arrow">&gt;</div>
+    <div class="step leak"><b>Leak point</b>no first receipt in week 1</div>
+    <div class="arrow">&gt;</div>
+    <div class="step leak"><b>Leak point</b>trial ends with no upgrade prompt</div>
+    <div class="arrow">&gt;</div>
+    <div class="step win"><b>Paid plan</b>upgrade sent back to the ad platforms</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sn">02</div>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Four workstreams run in parallel, with weekend cover from the first Saturday. Everything is reported as <span class="hl">cost per paying subscriber, by country</span>.</p>
+
+  <div class="tl">
+   <h3>Week by week</h3>
+   <div class="tlg">
+    <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+    <div class="nm">Tracking and audit</div><div class="bar" style="grid-column:2 / span 2">GA4, GTM, CAPI, paid upgrade import</div>
+    <div class="nm">Google Ads</div><div class="bar" style="grid-column:2 / span 4">Clean up, then rebuild by market and intent</div>
+    <div class="nm">Meta Ads</div><div class="bar" style="grid-column:3 / span 3">Industry creatives, retargeting, lookalikes</div>
+    <div class="nm">Email lifecycle</div><div class="bar" style="grid-column:3 / span 3">Onboarding, upgrade, win back</div>
+    <div class="nm">Weekend cover</div><div class="bar" style="grid-column:2 / span 4">Saturday and Sunday checks and sends</div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="sc"><div class="num">1</div><div>
+    <h3>Fix the measurement first (days 1 to 7)</h3>
+    <ul>
+     <li>Map the journey from hellocash.at to the trial sign up on myhellocash.com with cross domain GA4 and GTM.</li>
+     <li>Define three conversions: trial start, first receipt (activation) and paid upgrade.</li>
+     <li>Send paid upgrades back to Google Ads (offline conversion import) and to Meta (Conversions API).</li>
+     <li>Audit current Google and Meta accounts per country: search terms, wasted spend, disapproved ads.</li>
+    </ul>
+    <p class="why">Why: bidding can only find paying customers once it can see them.</p>
+   </div></div>
+
+   <div class="sc"><div class="num">2</div><div>
+    <h3>Rebuild Google Ads by market and buying intent (week 1 to 4)</h3>
+    <ul>
+     <li>Separate campaigns per country and language, each with its own budget and cost per subscriber ceiling.</li>
+     <li>Ad groups by intent: legal trigger (RKSV, TSE, VeriFactu), industry (hairdresser, nail studio, retail), competitor alternatives, and brand.</li>
+     <li>Negative keyword lists for job seekers, used hardware and free template searches.</li>
+     <li>Ad copy that leads with the 30 day free trial and "no extra hardware needed".</li>
+    </ul>
+    <p class="why">Why: high intent searches convert to paid plans at the lowest cost.</p>
+   </div></div>
+
+   <div class="sc"><div class="num">3</div><div>
+    <h3>Use Meta Ads for industries and for retargeting (week 2 to 4)</h3>
+    <ul>
+     <li>Short creatives per industry: a salon owner taking payment on a phone, a shop printing a receipt.</li>
+     <li>Retarget site visitors who did not start a trial, and trial users who have not activated.</li>
+     <li>Build lookalike audiences from paying customers once CAPI data is flowing.</li>
+    </ul>
+    <p class="why">Why: Meta reaches owners before they search, and brings back trials that stalled.</p>
+   </div></div>
+
+   <div class="sc"><div class="num">4</div><div>
+    <h3>Launch the trial email lifecycle in German and Spanish (week 2 to 4)</h3>
+    <ul>
+     <li>Onboarding sequence across the 30 days: welcome, first receipt, connect the card terminal, set up articles, upgrade reminder before day 30.</li>
+     <li>Industry versions for beauty, retail and services.</li>
+     <li>Win back emails for expired trials, and upsell emails from Basic to Medium and Premium.</li>
+    </ul>
+    <p class="why">Why: every extra trial that converts lowers the real cost of each ad euro.</p>
+   </div></div>
+
+   <div class="sc"><div class="num">5</div><div>
+    <h3>Weekend cover and weekly reporting (from the first Saturday)</h3>
+    <ul>
+     <li>Saturday and Sunday checks on spend pacing, disapprovals, search terms and scheduled email sends.</li>
+     <li>One weekly report per market: spend, trials, activations, paid upgrades, cost per paying subscriber.</li>
+    </ul>
+    <p class="why">Why: small business owners sign up when their shop is quiet, often at the weekend.</p>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sn">03</div>
+  <h2>Comparable results</h2>
+  <p class="intro">The same levers, used on other accounts: optimising toward real outcomes, tracking built before spend, and paid media run at scale.</p>
+  <div class="res">
+   <div class="rc">
+    <div class="k">Tracking rebuild, clinic (USD)</div>
+    <div class="big">$99.97 to $46.15</div>
+    <div class="cap">Cost per conversion after bidding was pointed at confirmed bookings and offline conversion uploads were re-established</div>
+    <div class="brow">Cost per conversion before: $99.97<div class="track"><div class="fill dim" style="width:100%"></div></div></div>
+    <div class="brow">Cost per conversion after: $46.15<div class="track"><div class="fill" style="width:46%"></div></div></div>
+    <div class="note">Confirmed bookings: 5 to 12, +140%</div>
+   </div>
+   <div class="rc">
+    <div class="k">Behavioural health, Google Ads</div>
+    <div class="big">488</div>
+    <div class="cap">Conversions in 30 days on $2,684, with GTM and GA4 tracking built before any spend went live</div>
+    <div class="brow">Conversions, first 30 days<div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="note">Lowest average CPC: $0.77</div>
+   </div>
+   <div class="rc">
+    <div class="k">eCommerce, Google Ads at scale</div>
+    <div class="big">$15.5M</div>
+    <div class="cap">Ad spend managed across 977 campaigns</div>
+    <div class="brow">Verified revenue in 2022: $5.6M<div class="track"><div class="fill" style="width:36%"></div></div></div>
+    <div class="brow">Total ad spend managed: $15.5M<div class="track"><div class="fill dim" style="width:100%"></div></div></div>
+    <div class="note">Search, Display, Video, Shopping and Performance Max</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sn">04</div>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="nc"><span class="sn">Step 1</span><h3>A short call</h3><p>We agree the priority markets, the current monthly budgets and a target cost per paying subscriber for each country.</p></div>
+   <div class="nc"><span class="sn">Step 2</span><h3>Account access</h3><p>Google Ads, Meta Business Manager, GA4 and GTM, and the email tool. Read access is enough for the first audit.</p></div>
+   <div class="nc"><span class="sn">Step 3</span><h3>First week delivered</h3><p>Tracking map, account audit with quick wins, and the first weekend check, all inside the first seven days.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
