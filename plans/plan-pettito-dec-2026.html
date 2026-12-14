@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pettito: 30 day Google Ads plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#14202e;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+b,strong{font-weight:700}
+.gold{color:#c8a24a}
+.lgold{color:#e3c77f}
+.hl{background:#f6ecd2;padding:0 4px;border-radius:3px}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:22px 0 48px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b8c6d8;border-bottom:1px solid #1d3a5c;padding-bottom:14px;margin-bottom:38px}
+.label{color:#e3c77f;text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:10px 0 16px}
+.hero .lead{font-size:20px;max-width:760px;color:#dbe4ef}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.meta span{border:1px solid #2a4a70;border-radius:20px;padding:5px 14px;font-size:13px;color:#cfdaea}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#cfdaea;margin-top:6px}
+/* sections */
+section{padding:64px 0}
+.white{background:#fff}
+.num{color:#0f4c81;font-weight:800;font-size:14px;letter-spacing:2px}
+h2{font-size:32px;margin:6px 0 14px;line-height:1.2}
+.intro{max-width:780px;font-size:17px;margin-bottom:30px;color:#33445a}
+.card{background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(11,31,54,.08);padding:24px;margin-bottom:22px;border-left:5px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:20px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;color:#fff;background:#0f4c81;white-space:nowrap}
+.tag.m{background:#c8a24a;color:#0b1f36}
+.card p{color:#33445a;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px}
+td{padding:10px;border-bottom:1px solid #e1e7ef}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.cmp div{border-radius:8px;padding:16px;font-size:14px}
+.bad{background:#fbeceb;border:1px solid #e6b8b5}
+.good{background:#e8f3ec;border:1px solid #b5d6c1}
+.bad h4{color:#b3261e;margin-bottom:6px}.good h4{color:#1f6f43;margin-bottom:6px}
+.cmp ul{padding-left:18px}
+.diagram{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;gap:10px;margin-top:8px;font-size:14px}
+.box{border-radius:8px;padding:14px;text-align:center}
+.box.one{background:#fbeceb;border:1px solid #e6b8b5}
+.arrow{text-align:center;font-size:26px;color:#0f4c81;font-weight:800}
+.stack{display:grid;gap:8px}
+.stack .box{background:#e8f3ec;border:1px solid #b5d6c1;text-align:left}
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:30px}
+.timeline h3{color:#e3c77f;font-size:16px;margin-bottom:16px}
+.tl{display:grid;grid-template-columns:150px repeat(4,1fr);gap:8px 6px;align-items:center;font-size:13px}
+.tl .wk{color:#b8c6d8;text-align:center;font-weight:700}
+.tl .lab{grid-column:1;color:#dbe4ef}
+.bar{background:#c8a24a;height:22px;border-radius:4px}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:54px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:20px}
+.step .sn{background:#0f4c81;color:#fff;font-weight:800;font-size:20px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:18px;margin-bottom:4px}
+.step p{color:#33445a;font-size:15px}
+.why{font-size:14px;color:#0f4c81;margin-top:6px}
+/* results */
+.results{background:#0b1f36;color:#fff}
+.results h2{color:#fff}
+.results .intro{color:#cfdaea}
+.results .num{color:#e3c77f}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:22px}
+.rc .k{font-size:13px;color:#b8c6d8;text-transform:uppercase;letter-spacing:1px}
+.rc .big{font-size:36px;font-weight:800;color:#e3c77f;margin:6px 0}
+.rc .d{font-size:14px;color:#dbe4ef;margin-bottom:14px}
+.br{font-size:12px;color:#b8c6d8;margin-top:8px}
+.track{background:#0b1f36;border-radius:4px;height:16px;margin-top:3px}
+.fill{background:#c8a24a;height:16px;border-radius:4px}
+.fill.dim{background:#6c7f96}
+/* next */
+.ngrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:22px;box-shadow:0 4px 18px rgba(11,31,54,.08)}
+.nc h3{font-size:18px;margin-bottom:6px}
+.nc p{font-size:15px;color:#33445a}
+.cta{background:#c8a24a;color:#0b1f36;text-align:center;padding:46px 20px}
+.cta h2{font-size:30px}
+.cta p{font-size:17px}
+footer{background:#0b1f36;color:#cfdaea;text-align:center;padding:26px 20px;font-size:14px}
+footer b{color:#fff}
+@media(max-width:780px){
+.hero h1{font-size:32px}.hero .lead{font-size:17px}
+.kpis,.rgrid,.ngrid,.cmp{grid-template-columns:1fr}
+.diagram{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}
+.tl{grid-template-columns:96px repeat(4,1fr);font-size:11px}
+h2{font-size:26px}section{padding:46px 0}
+.step{grid-template-columns:1fr}
+table{font-size:12px}th,td{padding:7px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Google Ads plan</span><span>14 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Pettito</h1>
+  <p class="lead">Six stores, three markets, one goal: <span class="lgold"><b>make Google bid toward puppies that go home, not toward clicks</b></span>, so cost per sale falls while weekend traffic grows.</p>
+  <div class="meta"><span>Dallas Fort Worth: Plano, Rowlett, Bedford, Arlington</span><span>Houston north: Conroe</span><span>Oklahoma City</span><span>Search, Performance Max, Demand Gen, Remarketing</span></div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">1</div><div class="t">shared phone number for all four DFW stores, so calls cannot be credited to a store or a campaign</div></div>
+   <div class="kpi"><div class="n">4</div><div class="t">different phone numbers across one website, none of them dynamic per ad click</div></div>
+   <div class="kpi"><div class="n">0</div><div class="t">click IDs captured in the puppy page forms, so in-store sales cannot be sent back to Google Ads</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="num">01</div>
+  <h2>What we found</h2>
+  <p class="intro">Pettito sells in the store, often the same day, and weekends are the biggest days. Google Ads only sees what happens online. Right now <span class="hl"><b>the account can count clicks and page views, but it cannot see which ad produced a store visit or a sale</b></span>. That is the gap behind a high customer acquisition cost, and it is fixable inside the first two weeks.</p>
+
+  <div class="card">
+   <h3>Calls cannot be tied to a store or a campaign <span class="tag">High impact</span></h3>
+   <p>For a puppy store, the phone call is the strongest buying signal. On pettitodallas.com every DFW store shows the same number, and the header, contact page and puppy pages use different numbers again. With static numbers, a call from a French Bulldog ad in Arlington looks the same as a call from a Plano Google Business Profile listing.</p>
+   <table>
+    <tr><th>Where on the site</th><th>Number shown</th><th>What Google Ads learns</th></tr>
+    <tr><td>Our Stores page: Plano, Rowlett, Bedford, Arlington</td><td>(469) 750-38xx, same for all 4</td><td>Nothing per store</td></tr>
+    <tr><td>Header and puppy pages</td><td>(469) 210-79xx</td><td>Nothing per campaign</td></tr>
+    <tr><td>Contact page</td><td>(469) 296-59xx</td><td>Nothing per keyword</td></tr>
+    <tr><td>Puppy pages, Houston line</td><td>(832) 742-71xx</td><td>Nothing per market</td></tr>
+   </table>
+  </div>
+
+  <div class="card">
+   <h3>Bidding is aimed at the wrong finish line <span class="tag">High impact</span></h3>
+   <p>The site runs Google Tag Manager, GA4, a Google Ads tag and the Meta pixel, which is a good base. But the "Get price and details" and "Schedule a playdate" forms collect name, email and phone with no hidden click ID field. Without it, <b>an in-store sale cannot be matched back to the ad that started it</b>, so Smart Bidding treats a quiz click and a puppy sale as similar wins.</p>
+   <div class="cmp">
+    <div class="bad"><h4>What Google optimizes toward now</h4><ul><li>Clicks and page views</li><li>Form fills of mixed quality</li><li>Calls with no store or duration filter</li><li>No sale value, so no real ROAS</li></ul></div>
+    <div class="good"><h4>What it should optimize toward</h4><ul><li>Booked playdates and calls over 60 seconds</li><li>Store visits, counted per store</li><li>Offline sales uploaded with real sale value</li><li>Target CPA and Target ROAS on actual sales</li></ul></div>
+   </div>
+  </div>
+
+  <div class="card med">
+   <h3>One Dallas site serving three markets <span class="tag m">Medium impact</span></h3>
+   <p>The homepage headline and title say "Puppies For Sale In Dallas", and the Our Stores page lists the four DFW stores. Shoppers searching from Conroe or Oklahoma City land on a Dallas message, which lowers Quality Score and conversion rate in those markets.</p>
+   <div class="diagram">
+    <div class="box one"><b>pettitodallas.com</b><br>One Dallas message for every search</div>
+    <div class="arrow">&gt;</div>
+    <div class="stack">
+     <div class="box"><b>DFW</b>: store picker for 4 stores, same day take home</div>
+     <div class="box"><b>Houston north</b>: Conroe store page, local breeds in stock</div>
+     <div class="box"><b>Oklahoma City</b>: OKC store page, local reviews and directions</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="num">02</div>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Tracking first, then structure, then testing. Every change is logged with its hypothesis and result, and campaigns are checked every day, <b>weekends included</b>.</p>
+
+  <div class="timeline">
+   <h3>Week by week</h3>
+   <div class="tl">
+    <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+    <div class="lab">Call and form tracking</div><div class="bar" style="grid-column:2 / 4"></div>
+    <div class="lab">Offline sales upload</div><div class="bar" style="grid-column:3 / 5"></div>
+    <div class="lab">Market and breed structure</div><div class="bar" style="grid-column:3 / 6"></div>
+    <div class="lab">Search terms and negatives</div><div class="bar" style="grid-column:2 / 6"></div>
+    <div class="lab">A/B tests</div><div class="bar" style="grid-column:4 / 6"></div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="sn">1</div><div><h3>Rebuild call and form tracking per store</h3><p>Dynamic call tracking numbers per store and per source, calls counted only after 60 seconds, a hidden click ID field on every lead form, and one clean set of primary conversions in Google Ads.</p><div class="why">Why: you see which campaign, keyword and store produced each call, before any budget moves.</div></div></div>
+   <div class="step"><div class="sn">2</div><div><h3>Send in-store sales back to Google Ads</h3><p>Match sales from the store or financing records to the original click and upload them as offline conversions with the real sale value, daily or weekly.</p><div class="why">Why: Target CPA and Target ROAS can only lower cost per sale when they can see the sale.</div></div></div>
+   <div class="step"><div class="sn">3</div><div><h3>Split the account by market and by breed intent</h3><p>Separate budgets for DFW, Houston north and Oklahoma City. Inside each, Search ad groups by breed ("French Bulldog puppies near me", "Cavapoo puppies for sale") sent to the matching breed page, tight store radius targeting, and ad schedules set to store hours.</p><div class="why">Why: each market gets its own cost per sale target, and the best breeds get the budget.</div></div></div>
+   <div class="step"><div class="sn">4</div><div><h3>Daily search term review and negative keywords</h3><p>Remove searches that will not buy from a store, such as free, rescue, shelter, adoption fee and jobs, and add shared negative lists per market.</p><div class="why">Why: the fastest cut in wasted spend usually comes from this step.</div></div></div>
+   <div class="step"><div class="sn">5</div><div><h3>Structured A/B tests</h3><p>Headline tests on same day take home versus flexible financing versus health guarantee, landing page tests on breed page versus store page, and a weekend budget pacing test.</p><div class="why">Why: one variable at a time, with a written hypothesis, so every win can be repeated across markets.</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="results">
+ <div class="wrap">
+  <div class="num">03</div>
+  <h2>Comparable results</h2>
+  <p class="intro">Different industry, same problem: the sale or booking happens offline, so the fix is tracking the real outcome and bidding toward it.</p>
+  <div class="rgrid">
+   <div class="rc"><div class="k">Confirmed bookings, offline conversion uploads</div><div class="big">+140%</div><div class="d">Confirmed bookings rose from 5 to 12, and cost per conversion fell from $99.97 to $46.15.</div>
+    <div class="br">Before: 5</div><div class="track"><div class="fill dim" style="width:42%"></div></div>
+    <div class="br">After: 12</div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+   <div class="rc"><div class="k">Booking flow tracking launched</div><div class="big">0 to 18</div><div class="d">Book Appointment conversions went from 0.00 in July to 18.00 in August, on nearly flat spend.</div>
+    <div class="br">Before: 0</div><div class="track"><div class="fill dim" style="width:1%"></div></div>
+    <div class="br">After: 18</div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+   <div class="rc"><div class="k">Phone calls, full call tracking</div><div class="big">254</div><div class="d">Phone calls rose from 175 to 254, up 45.1%, with a 94.5% answer rate.</div>
+    <div class="br">Before: 175</div><div class="track"><div class="fill dim" style="width:69%"></div></div>
+    <div class="br">After: 254</div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="num">04</div>
+  <h2>What happens next</h2>
+  <div class="ngrid">
+   <div class="nc"><h3>1. A short call</h3><p>15 minutes on your markets, your best selling breeds and your cost per sale target.</p></div>
+   <div class="nc"><h3>2. Access</h3><p>Read access to Google Ads, GA4 and Tag Manager, plus a sample of store sales data for matching.</p></div>
+   <div class="nc"><h3>3. First week</h3><p>Tracking audit, call tracking per store, click ID on forms, first negative keyword lists, and a written baseline you can measure me against.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <h2>Let's have a quick call</h2>
+ <p>Reply to my message with a time that suits you.</p>
+</div>
+
+<footer><b>Usman Gull</b> · Google Ads and SEO Specialist</footer>
+</body>
+</html>
