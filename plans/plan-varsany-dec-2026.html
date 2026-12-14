@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Varsany: 30 day Meta pilot plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#1a2433;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+b,strong{font-weight:700}
+.hl{background:#c8a24a;color:#0b1f36;padding:0 4px;border-radius:3px}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 44px}
+.topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#b9c7d8;border-bottom:1px solid #12355b;padding-bottom:14px;margin-bottom:34px}
+.label{color:#e3c77f;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:8px 0 14px}
+.hero .lead{font-size:20px;max-width:760px;color:#dbe4ef}
+.hero .lead span{color:#e3c77f;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 30px;font-size:14px;color:#b9c7d8}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dbe4ef;margin-top:6px}
+/* sections */
+section{padding:64px 0}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.num{color:#0f4c81;font-weight:800;font-size:15px;letter-spacing:.1em}
+.dark .num{color:#e3c77f}
+h2{font-size:32px;line-height:1.2;margin:4px 0 16px}
+.intro{font-size:18px;max-width:780px;margin-bottom:30px}
+.dark .intro{color:#dbe4ef}
+.card{background:#fff;border-radius:10px;box-shadow:0 2px 14px rgba(11,31,54,.08);padding:26px;margin-bottom:22px}
+.find{border-left:6px solid #0f4c81}
+.find.med{border-left-color:#c8a24a}
+.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:20px;background:#0f4c81;color:#fff;margin-bottom:10px}
+.tag.med{background:#c8a24a;color:#0b1f36}
+.card h3{font-size:21px;line-height:1.3;margin-bottom:8px}
+.card p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #e1e8f0;vertical-align:top}
+thead th{background:#0b1f36;color:#fff;font-weight:600}
+.cmp td.bad{color:#b3261e;font-weight:600}
+.cmp td.good{color:#1f6f43;font-weight:600}
+.cmp th.bad{background:#b3261e}
+.cmp th.good{background:#1f6f43}
+.tblwrap{overflow-x:auto}
+/* timeline */
+.tl{background:#0b1f36;border-radius:12px;padding:24px;color:#fff;margin-bottom:34px}
+.tl h3{color:#e3c77f;font-size:16px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:190px repeat(4,1fr);gap:10px 8px;align-items:center}
+.grid .wk{font-size:13px;color:#b9c7d8;text-align:center;font-weight:600}
+.grid .lbl{grid-column:1;font-size:14px;color:#dbe4ef}
+.bar{height:22px;background:#c8a24a;border-radius:4px}
+.bar.soft{background:#e3c77f;opacity:.55}
+/* steps */
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:22px;margin-bottom:16px}
+.step .s{width:48px;height:48px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:19px;margin-bottom:4px}
+.step .why{font-size:14px;color:#0f4c81;font-weight:600;margin-top:6px}
+.step ul{margin:6px 0 0 18px}
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:12px;padding:22px}
+.rc .k{font-size:13px;color:#b9c7d8;text-transform:uppercase;letter-spacing:.08em}
+.rc .big{font-size:34px;font-weight:800;color:#e3c77f;line-height:1.15;margin:6px 0 4px}
+.rc .sub{font-size:14px;color:#dbe4ef;margin-bottom:16px}
+.rb{margin-bottom:10px}
+.rb .l{font-size:13px;color:#dbe4ef;display:flex;justify-content:space-between}
+.rb .t{height:14px;background:#0b1f36;border-radius:4px;margin-top:4px}
+.rb .f{height:14px;background:#c8a24a;border-radius:4px}
+.rb .f.dim{background:#5b7290}
+.rc .note{font-size:13px;color:#b9c7d8;margin-top:12px}
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:22px;box-shadow:0 2px 14px rgba(11,31,54,.08)}
+.nc .when{font-size:13px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.08em}
+.nc h3{font-size:19px;margin:4px 0 8px}
+/* cta + footer */
+.cta{background:#c8a24a;color:#0b1f36;padding:46px 0;text-align:center}
+.cta h2{margin-bottom:8px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#b9c7d8;padding:26px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+@media (max-width:820px){
+ .kpis,.res,.next{grid-template-columns:1fr}
+ .hero h1{font-size:34px}
+ h2{font-size:26px}
+ .grid{grid-template-columns:110px repeat(4,1fr)}
+ .grid .lbl{font-size:12px}
+}
+@media (max-width:420px){
+ .wrap{padding:0 14px}
+ .hero h1{font-size:29px}
+ .hero .lead{font-size:17px}
+ .kpi .n{font-size:30px}
+ .step{grid-template-columns:1fr}
+ th,td{padding:8px;font-size:13px}
+ .grid{grid-template-columns:86px repeat(4,1fr);gap:8px 4px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Meta Ads pilot plan</span><span>14 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Varsany</h1>
+  <p class="lead">Four weeks to find out <span>which buyer Meta can win at a profit</span>, the single gift at £10.99 or the team order at £54.95, and to put spend behind that buyer only.</p>
+  <div class="meta"><span>Personalised clothing and gifts, printed in your own Wembley workshop</span><span>Shopify store: varsany.com</span><span>Market: UK, GBP</span></div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">5x</div><div class="t">basket gap between one £10.99 tee and a five-shirt £54.95 team order. The two buyers can carry very different acquisition costs.</div></div>
+   <div class="kpi"><div class="n">0 of 123</div><div class="t">products live on varsany.com today belong to the Any Text tee or workwear range that sells under the Varsany brand on Amazon.</div></div>
+   <div class="kpi"><div class="n">Feb 2023</div><div class="t">date of the newest product on the Shopify store. Paid traffic needs pages built for the Any Text offer first.</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <div class="num">01</div>
+  <h2>What we found</h2>
+  <p class="intro">You already know how to sell this on Amazon. The gap is that <span class="hl">the Shopify store is still built for a different business</span>, so Meta traffic for Any Text tees would land on pages that do not sell them. Three findings from a review of your store on 14 December 2026.</p>
+
+  <div class="card find">
+   <span class="tag">Impact: High</span>
+   <h3>The store sells gymnastics and bridal. The ads need to sell Any Text tees and team orders.</h3>
+   <p>varsany.com has 123 live products. Its menu is Gymnastics, Bridal, Kids Clothing, Swimwear and Accessories. <strong>The Any Text tee and the printed workwear polo, both live under the Varsany brand on Amazon, are not on the store.</strong> A team buyer from a Meta ad has no size grid, no quantity price and no page that speaks to trades, clubs or events.</p>
+   <div class="tblwrap"><table class="cmp">
+    <thead><tr><th>What the buyer needs</th><th class="bad">varsany.com today</th><th class="good">After week 2</th></tr></thead>
+    <tbody>
+     <tr><td>Single Any Text tee, front print</td><td class="bad">Not listed</td><td class="good">Own page at £10.99, live preview</td></tr>
+     <tr><td>Five shirts, mixed sizes, same text</td><td class="bad">No team order option</td><td class="good">Size grid on one page, £54.95 shown</td></tr>
+     <tr><td>Trade or club logo plus text</td><td class="bad">No team or logo product</td><td class="good">Logo upload plus proof step</td></tr>
+     <tr><td>Reason to trust the print</td><td class="bad">Bridal and kids imagery</td><td class="good">Workshop footage, real team photos, customer reviews</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+
+  <div class="card find">
+   <span class="tag">Impact: High</span>
+   <h3>Tracking is installed. It has not yet been checked against Shopify orders.</h3>
+   <p>The store runs the Facebook and Instagram app with a Meta pixel and the Conversions API flag switched on, plus Google Ads and Klaviyo. That is a good base. <strong>Before any budget goes in, Meta purchases have to match Shopify orders</strong>, with duplicates removed and new customers split from returning ones. Without that, ROAS in Ads Manager can look healthy while contribution is negative.</p>
+   <div class="tblwrap"><table>
+    <thead><tr><th>Found on varsany.com</th><th>Status</th><th>Week 1 check</th></tr></thead>
+    <tbody>
+     <tr><td>Meta pixel 1078864302228023</td><td>Live via Shopify app</td><td>Purchase count vs Shopify orders, 14 days</td></tr>
+     <tr><td>Conversions API</td><td>Flag enabled</td><td>Event ID deduplication, match quality score</td></tr>
+     <tr><td>Google Ads tag and Merchant Center</td><td>Live</td><td>Keep separate from Meta reporting</td></tr>
+     <tr><td>Klaviyo</td><td>Installed</td><td>Tag first order vs repeat order for new customer reporting</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+
+  <div class="card find med">
+   <span class="tag med">Impact: Medium</span>
+   <h3>The two baskets need two cost ceilings, set before the first ad runs.</h3>
+   <p>VAT alone moves the numbers a lot. After 20% VAT, the single tee leaves £9.16 and the team order £45.79 before any other cost. <strong>The maximum cost per new customer is whatever contribution is left after production, delivery, payment fees and refunds</strong>, so I need your figures for those four lines. Your own estimate of repeat orders can then lift the ceiling.</p>
+   <div class="tblwrap"><table>
+    <thead><tr><th>Per order</th><th>Single gift</th><th>Team order (5)</th></tr></thead>
+    <tbody>
+     <tr><td>Price paid, inc VAT</td><td>£10.99</td><td>£54.95</td></tr>
+     <tr><td>Less VAT at 20%</td><td>£1.83</td><td>£9.16</td></tr>
+     <tr><td>Net revenue</td><td><strong>£9.16</strong></td><td><strong>£45.79</strong></td></tr>
+     <tr><td>Less production, delivery, payment fees, refunds</td><td>Your figures</td><td>Your figures</td></tr>
+     <tr><td>Break-even cost per new customer</td><td>What is left</td><td>What is left</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="num">02</div>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Tracking first, pages second, spend third. Every week ends with one decision: <span class="hl">stop, change or increase</span>.</p>
+
+  <div class="tl">
+   <h3>Pilot timeline</h3>
+   <div class="grid">
+    <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+    <div class="lbl">Tracking and cost sheet</div><div class="bar" style="grid-column:2 / 3"></div>
+    <div class="lbl">Any Text and team pages</div><div class="bar soft" style="grid-column:2 / 3"></div><div class="bar" style="grid-column:3 / 4"></div>
+    <div class="lbl">Creative with your designers</div><div class="bar" style="grid-column:3 / 5"></div>
+    <div class="lbl">Gift vs team test</div><div class="bar" style="grid-column:4 / 6"></div>
+    <div class="lbl">Weekly profit report</div><div class="bar soft" style="grid-column:2 / 4"></div><div class="bar" style="grid-column:4 / 6"></div>
+   </div>
+  </div>
+
+  <div class="step"><div class="s">1</div><div>
+   <h3>Reconcile Meta purchases with Shopify orders</h3>
+   <p>Match 14 days of Meta purchase events against Shopify orders, fix any double counting between pixel and Conversions API, and set up new versus returning customer reporting.</p>
+   <div class="why">Why: every later decision depends on counting new customers correctly.</div>
+  </div></div>
+
+  <div class="step"><div class="s">2</div><div>
+   <h3>Set a cost ceiling and a stop rule for each basket</h3>
+   <p>Build a one page contribution sheet from your production, delivery, fee and refund costs. Each test cell gets a maximum cost per new customer and a stop rule, for example: no purchase once spend passes twice that ceiling.</p>
+   <div class="why">Why: you decide in advance what a loss looks like, so spend never drifts.</div>
+  </div></div>
+
+  <div class="step"><div class="s">3</div><div>
+   <h3>Build two landing pages and find where personalisation drops off</h3>
+   <ul>
+    <li>Gift page: one tee, live text preview, delivery date shown above the button.</li>
+    <li>Team page: one design, a mixed size grid, quantity pricing from five shirts.</li>
+    <li>Track each step: page view, personaliser opened, text added, add to cart, checkout.</li>
+   </ul>
+   <div class="why">Why: the step where shoppers leave tells you whether to fix the offer or the page.</div>
+  </div></div>
+
+  <div class="step"><div class="s">4</div><div>
+   <h3>Run the gift test against the team test</h3>
+   <p>Two campaigns with separate budgets. Gift: birthdays, stag and hen, Christmas. Team: trades, clubs and events. Briefs for your designers cover three hooks per audience, mock-ups on real workwear, and a short video of a shirt being printed in your workshop.</p>
+   <div class="why">Why: the comparison tells you which buyer is profitable outside seasonal peaks.</div>
+  </div></div>
+
+  <div class="step"><div class="s">5</div><div>
+   <h3>Weekly report and a scale decision in week 4</h3>
+   <p>Each week: spend, cost per new customer, basket size, units per order and contribution after VAT, production, delivery, fees, refunds, ads and my fee. Week 4 ends with a clear call on which cell gets more budget and which one stops.</p>
+   <div class="why">Why: you see total profit after every cost, including the cost of hiring me.</div>
+  </div></div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="num">03</div>
+  <h2>Comparable results</h2>
+  <p class="intro">eCommerce scale, plus accounts where fixing what gets counted changed what the budget bought.</p>
+  <div class="res">
+   <div class="rc">
+    <div class="k">eCommerce, 12 years</div>
+    <div class="big">$15.5M</div>
+    <div class="sub">ad spend managed across 977 campaigns</div>
+    <div class="rb"><div class="l"><span>Verified revenue, 2022</span><span>$5.6M</span></div><div class="t"><div class="f" style="width:100%"></div></div></div>
+    <div class="note">eCommerce accounts, 2011 to 2023.</div>
+   </div>
+   <div class="rc">
+    <div class="k">Clinic, conversion tracking rebuild</div>
+    <div class="big">+140%</div>
+    <div class="sub">confirmed bookings, 5 to 12, on level ad spend</div>
+    <div class="rb"><div class="l"><span>Cost per conversion before</span><span>$99.97</span></div><div class="t"><div class="f dim" style="width:100%"></div></div></div>
+    <div class="rb"><div class="l"><span>After</span><span>$46.15</span></div><div class="t"><div class="f" style="width:46%"></div></div></div>
+    <div class="note">Bidding moved from micro conversions to confirmed bookings.</div>
+   </div>
+   <div class="rc">
+    <div class="k">London clinic, one month</div>
+    <div class="big">70% lower</div>
+    <div class="sub">cost per conversion, on nearly flat spend</div>
+    <div class="rb"><div class="l"><span>Before</span><span>£256.84</span></div><div class="t"><div class="f dim" style="width:100%"></div></div></div>
+    <div class="rb"><div class="l"><span>After</span><span>£77.87</span></div><div class="t"><div class="f" style="width:30%"></div></div></div>
+    <div class="note">Conversions rose from 5 to over 17 once enquiries were counted correctly.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="num">04</div>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="nc"><div class="when">Day 0</div><h3>A short call</h3><p>We agree the pilot scope, the two test audiences and which cost figures you can share for the contribution sheet.</p></div>
+   <div class="nc"><div class="when">Day 1</div><h3>Access</h3><p>Partner access to your Meta Business Manager and Events Manager, plus a Shopify staff account with reports and orders.</p></div>
+   <div class="nc"><div class="when">Day 7</div><h3>First report</h3><p>A tracking match report, the cost ceiling for each basket and creative briefs for your designers. Ads go live after you approve these.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
