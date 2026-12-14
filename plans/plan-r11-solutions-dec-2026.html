@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R11 Solutions: 30 day SEO and media buying plan</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#13202f;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+b,strong{font-weight:700}
+.gold{color:#e3c77f}
+.hl{background:#f6ecd2;color:#13202f;padding:0 4px;border-radius:3px;font-weight:700}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;border-bottom:1px solid #1d3a5c;padding-bottom:14px;margin-bottom:44px}
+.label{color:#c8a24a;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:10px 0 16px}
+.hero .lead{font-size:21px;max-width:800px;color:#dde6f1}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:22px 0 36px;font-size:14px;color:#b9c6d6}
+.meta span b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1}
+.kpi .t{font-size:14px;color:#dde6f1;margin-top:10px}
+
+/* sections */
+section{padding:64px 0}
+.light{background:#e9eff6}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sn{color:#0f4c81;font-weight:800;font-size:14px;letter-spacing:.14em}
+.dark .sn{color:#e3c77f}
+h2{font-size:32px;line-height:1.2;margin:6px 0 16px}
+.intro{font-size:18px;max-width:820px;margin-bottom:32px}
+.dark .intro{color:#dde6f1}
+
+/* finding cards */
+.cards{display:grid;gap:22px}
+.fcard{background:#fff;border-radius:10px;padding:26px;box-shadow:0 2px 12px rgba(11,31,54,.08);border-left:6px solid #0f4c81}
+.fcard.med{border-left-color:#c8a24a}
+.fhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.fcard h3{font-size:20px;line-height:1.3}
+.tag{font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;white-space:nowrap;color:#fff;background:#0f4c81}
+.tag.med{background:#c8a24a;color:#0b1f36}
+.fcard p{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{padding:10px 12px;border-bottom:1px solid #e3e9f1;vertical-align:top}
+.tablewrap{overflow-x:auto}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.cmp div{border-radius:8px;padding:16px;font-size:14px}
+.cmp .bad{background:#fbeceb;border-top:4px solid #b3261e}
+.cmp .good{background:#e8f3ec;border-top:4px solid #1f6f43}
+.cmp h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.cmp .bad h4{color:#b3261e}
+.cmp .good h4{color:#1f6f43}
+.cmp ul{padding-left:18px}
+.cmp li{margin-bottom:6px}
+.ok{color:#1f6f43;font-weight:700}
+.no{color:#b3261e;font-weight:700}
+
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:34px}
+.timeline h3{font-size:18px;margin-bottom:16px;color:#e3c77f}
+.tl{display:grid;grid-template-columns:210px repeat(4,1fr);gap:8px 6px;align-items:center;font-size:13px}
+.tl .wk{color:#b9c6d6;font-weight:700;text-align:center;padding-bottom:4px}
+.tl .row{grid-column:1;color:#dde6f1}
+.bar{background:#c8a24a;height:18px;border-radius:4px}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:20px}
+.step .num{font-size:28px;font-weight:800;color:#0f4c81}
+.step h4{font-size:18px;margin-bottom:4px}
+.step .why{font-size:14px;color:#425466;margin-top:6px}
+
+/* results */
+.rcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{background:#12355b;border-radius:10px;padding:24px}
+.rcard .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#b9c6d6;font-weight:700}
+.rcard .big{font-size:40px;font-weight:800;color:#e3c77f;line-height:1.1;margin:10px 0 4px}
+.rcard .sub{font-size:14px;color:#dde6f1;margin-bottom:18px}
+.bl{font-size:13px;color:#dde6f1;margin-bottom:4px;display:flex;justify-content:space-between}
+.track{background:#0b1f36;border-radius:4px;height:14px;margin-bottom:12px}
+.fill{background:#c8a24a;height:14px;border-radius:4px}
+.fill.dim{background:#6b7f96}
+.note{font-size:13px;color:#b9c6d6;margin-top:22px}
+
+/* next */
+.ncards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{background:#fff;border-radius:10px;padding:24px;border-top:5px solid #c8a24a;box-shadow:0 2px 12px rgba(11,31,54,.08)}
+.ncard .s{color:#0f4c81;font-weight:800;font-size:13px;letter-spacing:.1em}
+.ncard h4{font-size:19px;margin:6px 0 8px}
+
+.cta{background:#c8a24a;color:#0b1f36;padding:48px 0;text-align:center}
+.cta h2{margin:0 0 8px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#b9c6d6;padding:28px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+
+@media (max-width:820px){
+ .kpis,.rcards,.ncards{grid-template-columns:1fr}
+ .cmp{grid-template-columns:1fr}
+ .hero h1{font-size:34px}
+ .hero .lead{font-size:18px}
+ h2{font-size:26px}
+ .tl{grid-template-columns:110px repeat(4,1fr);font-size:12px}
+}
+@media (max-width:420px){
+ .wrap{padding:0 16px}
+ .hero h1{font-size:30px}
+ .kpi .n{font-size:32px}
+ .step{grid-template-columns:40px 1fr;padding:16px}
+ .tl{grid-template-columns:92px repeat(4,1fr);gap:6px 3px;font-size:11px}
+ .fhead{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>SEO and media buying plan</span><span>Prepared 14 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>R11 Solutions</h1>
+  <p class="lead">One operator who owns <span class="gold"><b>search and paid growth across your client accounts</b></span>, so the websites you build also bring in traffic, leads and sales you can report on.</p>
+  <div class="meta">
+   <span>Business: <b>branding, web and marketing agency</b></span>
+   <span>Base: <b>Montreal, Canada</b></span>
+   <span>Scope: <b>SEO + Google Ads + Meta Ads</b></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">0 of 46</div><div class="t">pages on r11.solutions built around a service you sell (all 15 services sit as anchors on the homepage)</div></div>
+   <div class="kpi"><div class="n">27 months</div><div class="t">since the last blog post went live (11 September 2024)</div></div>
+   <div class="kpi"><div class="n">35+</div><div class="t">client builds in your portfolio across coaching, clinics, local services and products, each a possible SEO and ads account</div></div>
+  </div>
+ </div>
+</header>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sn">01</div>
+  <h2>What we found</h2>
+  <p class="intro">Your brief asks for one person who can grow traffic and conversions with both organic and paid work. Reading the brief next to your site and portfolio, the real gap is clear: <span class="hl">R11 sells complete marketing partnerships, but search and paid media need a dedicated owner and visible proof</span>. The build side is strong. The growth side is where clients and new leads will judge you next.</p>
+
+  <div class="cards">
+   <div class="fcard">
+    <div class="fhead"><h3>Your client base spans five very different niches, and each one needs a different channel mix</h3><span class="tag">High impact</span></div>
+    <p>Your clients range from coaches and info product brands to clinics, Montreal local businesses and online stores. One generic ads approach will not work across all of them. The hire needs to pick the right channel per client and <b>fix stuck campaigns and tired creatives quickly</b>, which is what a long-running paid search role covered for you until mid 2025.</p>
+    <div class="tablewrap">
+    <table>
+     <tr><th>Client group (from your portfolio)</th><th>Examples</th><th>Best first channel</th></tr>
+     <tr><td>Coaching, courses, info products</td><td>Taylor Welch, Tim Kilroy, Clever Profits, Closers.io, Online Academy</td><td>Meta lead ads + Google brand and webinar search</td></tr>
+     <tr><td>Clinics, fertility, wellness</td><td>Niva MD, Embryon Clinic, Gaia Fertility, Pure Image Canada, Humanli Wellness</td><td>Google Search + Google Business Profile + call tracking</td></tr>
+     <tr><td>Montreal and Canada local services</td><td>Pro Wheel Repair, Terrasses Bonsecours</td><td>Local SEO, map pack, local search ads</td></tr>
+     <tr><td>Products and eCommerce</td><td>JAM Pedals, Is It Leather</td><td>Shopping / Performance Max + Meta retargeting</td></tr>
+     <tr><td>Finance and trading</td><td>FX Globe</td><td>Policy-safe Search + SEO content</td></tr>
+    </table>
+    </div>
+   </div>
+
+   <div class="fcard">
+    <div class="fhead"><h3>R11's own site does not rank for the services R11 sells</h3><span class="tag">High impact</span></div>
+    <p>The sitemap lists 46 pages. Nearly all are portfolio entries plus one strategy form. <b>No page targets "SEO agency Montreal", "Google Ads management" or "web design Montreal"</b>, so Google has nothing to rank for the work you want to win. The portfolio shows 35+ builds, but none with a traffic, lead or revenue number.</p>
+    <div class="cmp">
+     <div class="bad"><h4>Now</h4><ul><li>15 services as short blocks on one homepage</li><li>Portfolio pages show design only, no results</li><li>Organization schema with a generic description</li><li>"Porfolio" spelling in the main menu</li></ul></div>
+     <div class="good"><h4>After 30 days</h4><ul><li>5 service pages, each built for one buying keyword</li><li>2 portfolio entries turned into case studies with numbers</li><li>LocalBusiness and Service schema for Montreal</li><li>Clean menu and internal links to every service page</li></ul></div>
+    </div>
+   </div>
+
+   <div class="fcard med">
+    <div class="fhead"><h3>Tracking is already in place, so paid growth can start fast</h3><span class="tag med">Medium impact</span></div>
+    <p>The good news: the core tags are installed. That means week one can go into fixing what each tag counts and building reports, not starting from zero. Two on-page gaps are quick wins.</p>
+    <div class="tablewrap">
+    <table>
+     <tr><th>Check on r11.solutions</th><th>Status</th></tr>
+     <tr><td>Google Tag Manager (GTM-M754N3B)</td><td class="ok">Installed</td></tr>
+     <tr><td>GA4 (G-0CQZSME000)</td><td class="ok">Installed</td></tr>
+     <tr><td>Meta pixel</td><td class="ok">Installed</td></tr>
+     <tr><td>Meta title and description</td><td class="ok">Present</td></tr>
+     <tr><td>Homepage images with alt text</td><td class="no">1 of 24</td></tr>
+     <tr><td>Blog posts published since September 2024</td><td class="no">0 (27 posts in total)</td></tr>
+    </table>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sn">02</div>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Client accounts first, because that is where revenue is at risk. R11's own search presence runs alongside it, because that is where new clients come from.</p>
+
+  <div class="timeline">
+   <h3>Week by week</h3>
+   <div class="tl">
+    <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+    <div class="row">Account audits and tracking</div><div class="bar" style="grid-column:2 / 4"></div>
+    <div class="row">Fix and refresh priority campaigns</div><div class="bar" style="grid-column:3 / 5"></div>
+    <div class="row">R11 service pages and on-page SEO</div><div class="bar" style="grid-column:3 / 6"></div>
+    <div class="row">Client SEO and local quick wins</div><div class="bar" style="grid-column:4 / 6"></div>
+    <div class="row">Reporting and budget shifts</div><div class="bar" style="grid-column:5 / 6"></div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="num">1</div><div><h4>Audit every live client account in week one</h4>Google Ads, Meta, GA4 and GTM for each client, with a one page score: what is tracked, what is wasting spend, what to fix first.<div class="why">Why: you get one clear view of which accounts need attention before anything changes.</div></div></div>
+   <div class="step"><div class="num">2</div><div><h4>Point bidding at real leads, not clicks</h4>Check that each conversion action counts a booked call, form or sale, then cut wasted search terms and refresh tired ads and creatives on the top 2 to 3 accounts.<div class="why">Why: correct conversion signals are the fastest way to lower cost per lead on the same budget.</div></div></div>
+   <div class="step"><div class="num">3</div><div><h4>Build 5 service pages on r11.solutions</h4>SEO Montreal, Google Ads management, Meta ads, web design Montreal and conversion optimization, each with an answer-first intro, FAQ schema and links from the homepage.<div class="why">Why: these pages give R11 something to rank for in front of businesses that are ready to hire.</div></div></div>
+   <div class="step"><div class="num">4</div><div><h4>Local and on-page quick wins for clients</h4>Google Business Profile clean-up for the clinic and Montreal clients, titles and metas from Search Console data, alt text and internal links.<div class="why">Why: local visibility moves fastest and brings calls without extra ad spend.</div></div></div>
+   <div class="step"><div class="num">5</div><div><h4>One report per client, and 2 new case studies for R11</h4>A Looker Studio dashboard per client showing spend, leads and cost per lead, plus the first measured wins written up as R11 case studies.<div class="why">Why: clients stay when they see numbers, and case studies help you win the next account.</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sn">03</div>
+  <h2>Comparable results</h2>
+  <p class="intro">The same mix of paid and organic work, run on clinic and eCommerce accounts.</p>
+  <div class="rcards">
+   <div class="rcard">
+    <div class="k">Cosmetic surgery clinic, Google Ads</div>
+    <div class="big">+140%</div>
+    <div class="sub">confirmed bookings, with cost per conversion cut nearly in half on level ad spend</div>
+    <div class="bl"><span>Cost per conversion before</span><span>$99.97</span></div>
+    <div class="track"><div class="fill dim" style="width:100%"></div></div>
+    <div class="bl"><span>After</span><span>$46.15</span></div>
+    <div class="track"><div class="fill" style="width:46%"></div></div>
+    <div class="bl"><span>Confirmed bookings</span><span>5 to 12</span></div>
+    <div class="track"><div class="fill" style="width:100%"></div></div>
+   </div>
+   <div class="rcard">
+    <div class="k">Clinic SEO</div>
+    <div class="big">+240%</div>
+    <div class="sub">form enquiry growth, with organic traffic up 108%</div>
+    <div class="bl"><span>Organic traffic growth</span><span>+108%</span></div>
+    <div class="track"><div class="fill" style="width:45%"></div></div>
+    <div class="bl"><span>Form enquiry growth</span><span>+240%</span></div>
+    <div class="track"><div class="fill" style="width:100%"></div></div>
+    <div class="bl"><span>Average ranking, sleep clinic</span><span>13.7 to 9.5</span></div>
+    <div class="track"><div class="fill" style="width:69%"></div></div>
+   </div>
+   <div class="rcard">
+    <div class="k">eCommerce and aesthetics, paid media</div>
+    <div class="big">$15.5M</div>
+    <div class="sub">ad spend managed across 977 campaigns</div>
+    <div class="bl"><span>Peak return on ad spend, medical aesthetics</span><span>9.2x</span></div>
+    <div class="track"><div class="fill" style="width:100%"></div></div>
+    <div class="bl"><span>Conversion value generated, medical aesthetics</span><span>$20,897</span></div>
+    <div class="track"><div class="fill" style="width:80%"></div></div>
+   </div>
+  </div>
+  <p class="note">Client names are kept private. Figures are taken directly from live account reports and portfolio records.</p>
+ </div>
+</section>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sn">04</div>
+  <h2>What happens next</h2>
+  <div class="ncards">
+   <div class="ncard"><div class="s">STEP 1</div><h4>15 minute call</h4>We agree which 2 to 3 client accounts matter most and which services R11 wants to rank for first.</div>
+   <div class="ncard"><div class="s">STEP 2</div><h4>Access</h4>Google Ads, Meta Business, GA4, GTM and Search Console access for the priority accounts and for r11.solutions.</div>
+   <div class="ncard"><div class="s">STEP 3</div><h4>First week</h4>Audit scores for every account, the first round of waste cuts, and a short list of fixes ranked by impact.</div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
