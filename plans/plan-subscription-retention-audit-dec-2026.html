@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>30 Day Plan: Subscription Acquisition Quality Audit</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+b,strong{font-weight:700}
+.gold{color:#e3c77f}
+.hl{background:#f6ecd0;padding:0 4px;border-radius:3px}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#b9c6d6;letter-spacing:.04em;padding-bottom:40px;border-bottom:1px solid #12355b;margin-bottom:40px;flex-wrap:wrap;gap:8px}
+.label{color:#e3c77f;text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:700}
+.hero h1{font-size:44px;line-height:1.15;margin:12px 0 16px;max-width:880px}
+.hero .outcome{font-size:20px;color:#d6dfea;max-width:820px}
+.meta{display:flex;gap:28px;flex-wrap:wrap;margin:24px 0 36px;font-size:14px;color:#b9c6d6}
+.meta span b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:36px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#d6dfea;margin-top:6px}
+
+/* sections */
+section{padding:72px 0}
+.alt{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:12px}
+.num{font-size:15px;font-weight:800;color:#0f4c81;letter-spacing:.1em}
+.dark .num{color:#e3c77f}
+h2{font-size:32px;line-height:1.2}
+.intro{font-size:18px;max-width:820px;margin-bottom:36px;color:#2b3f57}
+.dark .intro{color:#d6dfea}
+
+/* finding cards */
+.finding{background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(11,31,54,.08);padding:28px;margin-bottom:24px;border-left:6px solid #0f4c81}
+.finding.med{border-left-color:#c8a24a}
+.finding h3{font-size:21px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:20px;margin-bottom:12px}
+.tag.high{background:#0f4c81;color:#fff}
+.tag.medium{background:#c8a24a;color:#0b1f36}
+.finding p{color:#2b3f57;margin-bottom:16px}
+
+/* compare table */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:8px;overflow:hidden;border:1px solid #d6dfea}
+.compare div{padding:12px 16px;font-size:15px;border-bottom:1px solid #e9eff6}
+.compare .h{font-weight:800;color:#fff;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.compare .h.r{background:#b3261e}
+.compare .h.g{background:#1f6f43}
+.compare .r{background:#fbeeed;color:#6d1712}
+.compare .g{background:#eaf4ee;color:#124228}
+
+/* flow diagram */
+.flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin-top:4px}
+.step{flex:1 1 150px;background:#e9eff6;border-radius:8px;padding:14px;font-size:14px;text-align:center;position:relative;margin:6px}
+.step b{display:block;font-size:15px;margin-bottom:4px}
+.step.bad{background:#fbeeed;border:2px solid #b3261e}
+.step.good{background:#eaf4ee;border:2px solid #1f6f43}
+.flow-note{font-size:14px;color:#2b3f57;margin-top:12px}
+.flow-note .r{color:#b3261e;font-weight:700}
+.flow-note .g{color:#1f6f43;font-weight:700}
+
+/* data table */
+table{width:100%;border-collapse:collapse;font-size:14px}
+thead th{background:#0b1f36;color:#fff;text-align:left;padding:12px;font-weight:700}
+tbody td{padding:11px 12px;border-bottom:1px solid #e9eff6}
+tbody tr:nth-child(even) td{background:#f6f9fc}
+.tablewrap{overflow-x:auto;border-radius:8px;border:1px solid #d6dfea}
+
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:28px;color:#fff;margin-bottom:36px}
+.timeline h3{font-size:16px;color:#e3c77f;margin-bottom:18px;text-transform:uppercase;letter-spacing:.1em}
+.tl-grid{display:grid;grid-template-columns:200px repeat(4,1fr);gap:10px 8px;align-items:center}
+.tl-grid .wk{font-size:13px;color:#b9c6d6;text-align:center;font-weight:700}
+.tl-grid .lbl{grid-column:1;font-size:14px;color:#d6dfea}
+.bar{height:22px;background:#c8a24a;border-radius:4px}
+.bar.lt{background:#e3c77f;opacity:.55}
+
+/* step cards */
+.steps{display:grid;gap:18px}
+.scard{display:grid;grid-template-columns:56px 1fr;gap:18px;background:#e9eff6;border-radius:10px;padding:24px}
+.scard .no{width:56px;height:56px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.scard h3{font-size:19px;margin-bottom:4px}
+.scard p{color:#2b3f57;font-size:15px}
+.scard .why{font-size:14px;color:#0f4c81;margin-top:6px;font-weight:600}
+
+/* results */
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{background:#12355b;border-radius:10px;padding:24px}
+.rcard .ctx{font-size:13px;color:#b9c6d6;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+.rcard .big{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.rcard .what{font-size:15px;color:#fff;margin:6px 0 18px}
+.rbar{margin-bottom:10px}
+.rbar .rl{display:flex;justify-content:space-between;font-size:13px;color:#d6dfea;margin-bottom:4px}
+.rbar .track{background:#0b1f36;border-radius:4px;height:14px;overflow:hidden}
+.rbar .fill{height:14px;background:#c8a24a;border-radius:4px}
+.rbar .fill.before{background:#5f7690}
+.rcard .lever{font-size:13px;color:#b9c6d6;margin-top:14px;border-top:1px solid #0b1f36;padding-top:12px}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:24px;box-shadow:0 4px 18px rgba(11,31,54,.06)}
+.ncard .when{font-size:13px;font-weight:800;color:#0f4c81;text-transform:uppercase;letter-spacing:.1em}
+.ncard h3{font-size:19px;margin:6px 0}
+.ncard p{font-size:15px;color:#2b3f57}
+
+/* cta */
+.cta{background:#c8a24a;padding:56px 0;text-align:center;color:#0b1f36}
+.cta h2{font-size:34px;margin-bottom:8px}
+.cta p{font-size:18px}
+
+footer{background:#0b1f36;color:#b9c6d6;padding:28px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+
+@media(max-width:820px){
+  .hero h1{font-size:32px}
+  .kpis,.results,.next{grid-template-columns:1fr}
+  h2{font-size:26px}
+  .tl-grid{grid-template-columns:120px repeat(4,1fr)}
+  .tl-grid .lbl{font-size:12px}
+}
+@media(max-width:480px){
+  .wrap{padding:0 16px}
+  .hero h1{font-size:27px}
+  .hero .outcome{font-size:17px}
+  .compare div{font-size:13px;padding:10px}
+  .scard{grid-template-columns:1fr}
+  .tl-grid{grid-template-columns:88px repeat(4,1fr);gap:8px 4px}
+  .tl-grid .lbl{font-size:11px}
+  .kpi .n{font-size:30px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar"><span>Usman Gull, Google Ads and SEO Specialist</span><span>December 2026</span></div>
+    <div class="label">30 day plan prepared for</div>
+    <h1>Your subscription brand: Meta and Google acquisition quality audit</h1>
+    <p class="outcome">Move both ad accounts from paying for cheap sign-ups to paying for <span class="gold"><b>subscribers who stay and keep paying</b></span>.</p>
+    <div class="meta">
+      <span>Channels: <b>Meta Ads, Google Ads</b></span>
+      <span>Scope: <b>independent audit, then account management</b></span>
+      <span>Time frame: <b>first 30 days</b></span>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="n">1 signal</div><div class="t">Bidding moves from "sign-up" to a qualified, paying subscriber event</div></div>
+      <div class="kpi"><div class="n">90 day LTV</div><div class="t">Every campaign judged on cohort revenue, not first-week CPA</div></div>
+      <div class="kpi"><div class="n">30 days</div><div class="t">From data access to both platforms bidding on retained revenue</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>What we found</h2></div>
+    <p class="intro">Your post describes a common pattern in subscription acquisition: <span class="hl"><b>the ad platforms are being rewarded for the cheapest first action, so they keep finding people who sign up and leave.</b></span> Below is what that usually looks like inside the accounts, and what the audit will confirm or rule out.</p>
+
+    <div class="finding">
+      <span class="tag high">High impact</span>
+      <h3>The platforms optimise for the event you feed them, not for retention</h3>
+      <p>Meta and Google only see what happens inside their conversion window, usually the first click to 7 days. If the primary conversion is a trial start, a sign-up or a discounted first order, the algorithm learns to buy that action as cheaply as possible. <b>Cheap first actions and durable subscribers are often different people.</b></p>
+      <div class="compare">
+        <div class="h r">What the accounts reward today</div>
+        <div class="h g">What the business needs</div>
+        <div class="r">Trial start or sign-up as the primary conversion</div>
+        <div class="g">First paid renewal (or paid month 2) as the primary conversion</div>
+        <div class="r">Lowest cost per sign-up wins the budget</div>
+        <div class="g">Highest 90 day revenue per $1 spent wins the budget</div>
+        <div class="r">Platform-reported ROAS from the first week</div>
+        <div class="g">Cohort LTV to CAC, read from the subscription billing system</div>
+        <div class="r">Discount-heavy creative scaled because it converts fast</div>
+        <div class="g">Offers scaled only when their cohorts retain</div>
+        <div class="r">Cancels and refunds never reported back to the ad platforms</div>
+        <div class="g">Cancels and refunds sent back as conversion adjustments</div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <span class="tag high">High impact</span>
+      <h3>The retention data and the ad data probably never meet</h3>
+      <p>To say which campaign produces retained revenue, every subscriber in the billing system (Stripe, Recharge, Chargebee or similar) needs the click ID and UTM that brought them in. When that link is missing, <b>retention can only be judged at account level, never at campaign, ad set or creative level</b>, so budget decisions fall back on CPA.</p>
+      <div class="flow">
+        <div class="step"><b>Ad click</b>gclid / fbclid, UTMs</div>
+        <div class="step"><b>Sign-up</b>reported to Meta and Google today</div>
+        <div class="step bad"><b>First payment</b>often not linked to the click</div>
+        <div class="step bad"><b>Renewal / churn</b>never sent back</div>
+        <div class="step good"><b>Qualified signal</b>sent back via CAPI and offline import</div>
+      </div>
+      <p class="flow-note"><span class="r">Red</span>: where the chain usually breaks. <span class="g">Green</span>: what the plan builds, so bidding learns from paying, retained subscribers.</p>
+    </div>
+
+    <div class="finding med">
+      <span class="tag medium">Medium impact</span>
+      <h3>Campaign decisions need a cohort view, not a CPA view</h3>
+      <p>The first deliverable of the audit is one table that answers your question directly: <b>which campaigns, offers and creatives bring subscribers who stay.</b> The columns below are what the audit fills in from your billing and ad data.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Cut</th><th>Platform CPA</th><th>Paid month 2</th><th>Month 3 retention</th><th>90 day revenue</th><th>LTV : CAC</th></tr></thead>
+          <tbody>
+            <tr><td>Meta, prospecting (Advantage+ / broad)</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+            <tr><td>Meta, retargeting</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+            <tr><td>Google, Brand Search</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+            <tr><td>Google, Non-brand Search</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+            <tr><td>Google, Performance Max</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+            <tr><td>By offer: discounted vs full price first month</td><td>from account</td><td>from billing</td><td>from billing</td><td>from billing</td><td>calculated</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>The 30 day plan</h2></div>
+    <p class="intro">Audit first, then change the signal, then move the budget. Nothing is switched off before the data says so.</p>
+
+    <div class="timeline">
+      <h3>Week by week</h3>
+      <div class="tl-grid">
+        <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+        <div class="lbl">Data access and cohort build</div><div class="bar" style="grid-column:2 / 3"></div>
+        <div class="lbl">Audit report and verdict</div><div class="bar" style="grid-column:3 / 4"></div>
+        <div class="lbl">Qualified signal rebuild</div><div class="bar lt" style="grid-column:3 / 4"></div><div class="bar" style="grid-column:4 / 5"></div>
+        <div class="lbl">Bidding and budget shift</div><div class="bar" style="grid-column:5 / 6"></div>
+        <div class="lbl">Weekly LTV reporting</div><div class="bar lt" style="grid-column:3 / 6"></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="scard"><div class="no">1</div><div><h3>Join ad data to billing data</h3><p>Pull 6 to 12 months of subscribers from the billing system, match them to click IDs and UTMs, and build retention cohorts by channel, campaign, ad set, creative and offer.</p><p class="why">Why: this is the only way to see which spend buys durable customers.</p></div></div>
+      <div class="scard"><div class="no">2</div><div><h3>Deliver the independent verdict</h3><p>A written audit: are budget decisions driven by cheap first actions, which campaigns and offers carry churn, how much spend sits in low-retention cohorts, and what to change first.</p><p class="why">Why: you asked for an honest answer before anything is managed.</p></div></div>
+      <div class="scard"><div class="no">3</div><div><h3>Define and send a qualified subscriber event</h3><p>Agree the event that predicts retention (for example first paid renewal, or paid month 2), then send it with a value to Meta through the Conversions API and to Google through offline or enhanced conversion import. Sign-ups stay as secondary, for reporting only.</p><p class="why">Why: the algorithms find more of whoever you reward.</p></div></div>
+      <div class="scard"><div class="no">4</div><div><h3>Report cancels and refunds back</h3><p>Upload conversion adjustments for refunds and early cancels so neither platform keeps credit for customers who did not stay.</p><p class="why">Why: removes the false wins that make low-quality campaigns look efficient.</p></div></div>
+      <div class="scard"><div class="no">5</div><div><h3>Shift bidding and budget to retained revenue</h3><p>Move campaigns to value-based bidding on the qualified event, cap spend on offers and audiences with weak cohorts, keep brand and non-brand separate, and stage changes so learning is not reset all at once.</p><p class="why">Why: protects volume while the quality signal takes over.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>Comparable results</h2></div>
+    <p class="intro">Same principle, different verticals: stop bidding on shallow actions, track the outcome that pays, and let the platforms optimise toward it.</p>
+    <div class="results">
+      <div class="rcard">
+        <div class="ctx">Cosmetic surgery clinic, USD, Google Search</div>
+        <div class="big">+140%</div>
+        <div class="what">confirmed bookings, 5 to 12, on level ad spend</div>
+        <div class="rbar"><div class="rl"><span>Before</span><span>5</span></div><div class="track"><div class="fill before" style="width:41.7%"></div></div></div>
+        <div class="rbar"><div class="rl"><span>After</span><span>12</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+        <div class="lever">Lever: reclassified micro conversions so bidding optimised toward confirmed bookings, plus offline conversion uploads.</div>
+      </div>
+      <div class="rcard">
+        <div class="ctx">Same account, cost per conversion</div>
+        <div class="big">$46.15</div>
+        <div class="what">down from $99.97, a 53.8% reduction</div>
+        <div class="rbar"><div class="rl"><span>Before</span><span>$99.97</span></div><div class="track"><div class="fill before" style="width:100%"></div></div></div>
+        <div class="rbar"><div class="rl"><span>After</span><span>$46.15</span></div><div class="track"><div class="fill" style="width:46.2%"></div></div></div>
+        <div class="lever">Conversions rose from 30.50 to 69.48 at the same time.</div>
+      </div>
+      <div class="rcard">
+        <div class="ctx">Paid media at scale, eCommerce</div>
+        <div class="big">$15.5M</div>
+        <div class="what">ad spend managed across 977 campaigns</div>
+        <div class="rbar"><div class="rl"><span>Peak return on ad spend</span><span>9.2x</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+        <div class="lever">Revenue attribution built on billing and store data, not platform-reported numbers alone.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>What happens next</h2></div>
+    <p class="intro">Three simple steps to start.</p>
+    <div class="next">
+      <div class="ncard"><div class="when">Day 1</div><h3>Short call</h3><p>15 minutes on the offer, the trial or first-month model, the billing platform and what "durable customer" means for you.</p></div>
+      <div class="ncard"><div class="when">Days 1 to 2</div><h3>Read-only access</h3><p>Meta Ads Manager, Google Ads, GA4 and a billing export. Nothing is edited during the audit.</p></div>
+      <div class="ncard"><div class="when">Week 1</div><h3>First cohort table</h3><p>Retention and 90 day revenue by channel and campaign, with the first clear answer to your question.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>Let's have a quick call</h2>
+    <p>Reply to my message with a time that suits you.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
