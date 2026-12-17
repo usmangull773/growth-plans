@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 day plan: Meta purchase tracking for GTE Brands</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#14202e;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.gold{color:#c8a24a}
+.lgold{color:#e3c77f}
+b,strong{font-weight:700}
+.hl{background:#f4e7c3;padding:0 4px;border-radius:3px;font-weight:700}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:5px solid #c8a24a;padding:22px 0 46px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;border-bottom:1px solid #1d3a5c;padding-bottom:14px;margin-bottom:34px}
+.label{color:#e3c77f;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700}
+.hero h1{font-size:40px;line-height:1.15;margin:8px 0 14px}
+.hero .lead{font-size:19px;color:#dbe4ee;max-width:780px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 24px;margin:20px 0 30px;font-size:14px;color:#b9c6d6}
+.meta span b{color:#fff;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:34px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dbe4ee;margin-top:8px}
+/* sections */
+section{padding:56px 0}
+.light{background:#e9eff6}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sn{display:inline-block;background:#0f4c81;color:#fff;font-weight:800;font-size:14px;border-radius:6px;padding:4px 10px;margin-bottom:10px;letter-spacing:.05em}
+h2{font-size:30px;line-height:1.2;margin-bottom:14px}
+.intro{font-size:17px;max-width:820px;margin-bottom:28px;color:#2b3a4b}
+.dark .intro{color:#dbe4ee}
+.card{background:#fff;border-radius:10px;box-shadow:0 4px 16px rgba(11,31,54,.08);padding:24px;margin-bottom:20px;border-left:5px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:20px;margin-bottom:8px;line-height:1.3}
+.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 9px;border-radius:20px;margin-bottom:10px}
+.tag.high{background:#0f4c81;color:#fff}
+.tag.medium{background:#c8a24a;color:#0b1f36}
+.card p{color:#2b3a4b;margin-bottom:12px}
+.why{font-size:15px;color:#2b3a4b}
+.why b{color:#b3261e}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 12px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px;font-weight:600}
+td{padding:10px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+.tblwrap{overflow-x:auto}
+.bad{color:#b3261e;font-weight:700}
+.good{color:#1f6f43;font-weight:700}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 12px}
+.cmp div{border-radius:8px;padding:14px;font-size:14px}
+.cmp .r{background:#fbecea;border:1px solid #e8b8b3}
+.cmp .g{background:#e7f3ec;border:1px solid #b5d8c3}
+.cmp h4{font-size:14px;margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.cmp .r h4{color:#b3261e}.cmp .g h4{color:#1f6f43}
+.cmp ul{padding-left:18px}
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:24px;color:#fff;margin-bottom:28px}
+.timeline h3{font-size:16px;color:#e3c77f;margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em}
+.tl{display:grid;grid-template-columns:180px repeat(4,1fr);gap:8px 6px;align-items:center;font-size:13px}
+.tl .hd{color:#b9c6d6;text-align:center;font-weight:600}
+.tl .rl{grid-column:1;color:#dbe4ee}
+.bar{background:#c8a24a;height:16px;border-radius:4px}
+.bar.soft{background:#e3c77f;opacity:.55}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.step{background:#fff;border:1px solid #dde5ee;border-radius:10px;padding:22px;position:relative}
+.step .num{font-size:28px;font-weight:800;color:#0f4c81;line-height:1}
+.step h3{font-size:18px;margin:8px 0 6px}
+.step p{font-size:15px;color:#2b3a4b}
+.step .wk{font-size:12px;font-weight:700;color:#c8a24a;text-transform:uppercase;letter-spacing:.08em}
+.done{background:#e9eff6;border-radius:10px;padding:20px;margin-top:22px}
+.done h3{font-size:17px;margin-bottom:8px}
+.done ul{padding-left:20px;font-size:15px}
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:22px}
+.rc .big{font-size:32px;font-weight:800;color:#e3c77f;line-height:1.1}
+.rc .ctx{font-size:14px;color:#dbe4ee;margin:6px 0 16px}
+.rb{font-size:13px;color:#b9c6d6;margin-bottom:4px}
+.track{background:#0b1f36;border-radius:4px;height:14px;margin-bottom:10px}
+.fill{background:#c8a24a;height:14px;border-radius:4px}
+.fill.dim{background:#5f7a99}
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:22px;box-shadow:0 4px 16px rgba(11,31,54,.06)}
+.nc .k{font-size:12px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.08em}
+.nc h3{font-size:18px;margin:6px 0}
+.nc p{font-size:15px;color:#2b3a4b}
+.cta{background:#c8a24a;color:#0b1f36;padding:40px 0;text-align:center}
+.cta h2{font-size:28px;margin-bottom:6px}
+.cta p{font-size:17px}
+footer{background:#0b1f36;color:#b9c6d6;padding:26px 0;text-align:center;font-size:14px}
+footer b{color:#fff}
+.note{font-size:13px;color:#5b6b7d;margin-top:10px}
+.dark .note{color:#9fb0c3}
+@media (max-width:820px){
+ .kpis,.res,.next,.steps{grid-template-columns:1fr}
+ .hero h1{font-size:30px}
+ h2{font-size:25px}
+ .cmp{grid-template-columns:1fr}
+ .tl{grid-template-columns:110px repeat(4,1fr);font-size:12px}
+}
+@media (max-width:400px){
+ .wrap{padding:0 14px}
+ .hero h1{font-size:26px}
+ .kpi .n,.rc .big{font-size:28px}
+ .tl{grid-template-columns:86px repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Meta purchase tracking review</span><span>Prepared 17 December 2026</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>GTE Brands</h1>
+  <p class="lead">Meta purchases and revenue that <span class="lgold"><b>match your Shopify orders within 10%, per store, per day</b></span>, so budget decisions on Meta rest on numbers you can trust. Your Google setup stays exactly as it is.</p>
+  <div class="meta">
+   <span>Stores reviewed: <b>kalmm.de, kalmm.co.uk, sovae.de</b></span>
+   <span>Scope: <b>Meta Pixel, Conversions API, Events Manager</b></span>
+   <span>Out of scope: <b>Google tracking</b></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">1 of 3</div><div class="t">stores reviewed load no native Facebook and Instagram channel pixel (sovae.de)</div></div>
+   <div class="kpi"><div class="n">10</div><div class="t">app tracking pixels firing on kalmm.de, each a possible extra source of purchase events</div></div>
+   <div class="kpi"><div class="n">7 days</div><div class="t">in a row within 10% of Shopify orders per store: the finish line we work to</div></div>
+  </div>
+ </div>
+</header>
+
+<section class="light">
+ <div class="wrap">
+  <span class="sn">01</span>
+  <h2>What we found</h2>
+  <p class="intro">We checked the public storefront of three of your stores before writing this. The gap between Meta and Shopify is rarely one bug. It is usually <span class="hl">a mix of setup differences between stores and a different counting rule inside Meta</span>. Both can be closed, and the Google side never needs to be touched to do it.</p>
+
+  <div class="card">
+   <span class="tag high">High impact</span>
+   <h3>The three stores do not send purchases to Meta the same way</h3>
+   <p>kalmm.de and kalmm.co.uk each run the native Facebook and Instagram channel pixel, each with its own pixel ID and the Conversions API flag switched on. <b>sovae.de loads no native channel pixel at all.</b> What it does load is a third-party custom pixel. So one store reports to Meta through a different route than the other two, and a per-store comparison starts on uneven ground.</p>
+   <div class="tblwrap"><table>
+    <tr><th>Store</th><th>Native Meta channel pixel</th><th>Conversions API flag</th><th>Separate pixel ID</th></tr>
+    <tr><td>kalmm.de</td><td class="good">Yes</td><td class="good">On</td><td class="good">Yes</td></tr>
+    <tr><td>kalmm.co.uk</td><td class="good">Yes</td><td class="good">On</td><td class="good">Yes</td></tr>
+    <tr><td>sovae.de</td><td class="bad">Not loading</td><td>Unclear</td><td class="bad">Not visible</td></tr>
+   </table></div>
+   <p class="why"><b>Why it matters:</b> a store without a clean browser plus server pair cannot de-duplicate, so Meta either misses sales or counts the same sale from two sources.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag high">High impact</span>
+   <h3>Meta and Shopify use different rules to count a purchase</h3>
+   <p>Even with perfect tracking, Ads Manager will not equal your Shopify orders by default. Meta credits a sale to the day of the ad click or view, includes view-through sales, and counts orders that Shopify later cancels or refunds. Shopify counts the order on the day it is placed.</p>
+   <div class="cmp">
+    <div class="r"><h4>Why Meta reports more</h4><ul><li>View-through sales inside the attribution window</li><li>The same order sent twice without a shared event ID</li><li>Cancelled, refunded and test orders still counted</li></ul></div>
+    <div class="g"><h4>What makes them match</h4><ul><li>One purchase source per store, browser and server de-duplicated</li><li>Comparison on Events Manager purchases, by order date</li><li>The same order filter on both sides, every day</li></ul></div>
+   </div>
+   <p class="why"><b>Why it matters:</b> if the comparison rule is not fixed first, a correct setup can still look 30% off, and the budget call goes the wrong way.</p>
+  </div>
+
+  <div class="card med">
+   <span class="tag medium">Medium impact</span>
+   <h3>A crowded tracking stack raises the risk of a second purchase sender</h3>
+   <p>kalmm.de runs 10 app pixels (Meta, TikTok, Pinterest, email, analytics, order tracking and more). Most are harmless to Meta. The risk is any app that also forwards purchases to Meta with its own event ID, which Events Manager then counts as a separate sale.</p>
+   <div class="tblwrap"><table>
+    <tr><th>What we check in Events Manager</th><th>What it tells us</th></tr>
+    <tr><td>Purchase event sources per pixel</td><td>How many apps send Purchase</td></tr>
+    <tr><td>De-duplication rate, browser vs server</td><td>Whether the same order is counted once</td></tr>
+    <tr><td>Event match quality and order ID on events</td><td>Whether each event ties back to a Shopify order</td></tr>
+   </table></div>
+   <p class="note">Based on what the public storefront shows. Events Manager access confirms the full picture in week 1.</p>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <span class="sn">02</span>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Four weeks, one store at a time where needed, with <span class="hl">a daily Meta vs Shopify comparison from week 1</span> so you can watch the gap close.</p>
+
+  <div class="timeline">
+   <h3>Week by week</h3>
+   <div class="tl">
+    <div></div><div class="hd">Wk 1</div><div class="hd">Wk 2</div><div class="hd">Wk 3</div><div class="hd">Wk 4</div>
+    <div class="rl">Audit and baseline</div><div class="bar"></div><div class="bar soft"></div><div></div><div></div>
+    <div class="rl">Fix purchase sources</div><div></div><div class="bar"></div><div class="bar soft"></div><div></div>
+    <div class="rl">Daily comparison</div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    <div class="rl">7 day proof run</div><div></div><div></div><div class="bar soft"></div><div class="bar"></div>
+    <div class="rl">Write-up</div><div></div><div></div><div></div><div class="bar"></div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="wk">Week 1</div><div class="num">1</div><h3>Audit every store and set the baseline</h3><p>Map each pixel, every app that sends Purchase, and the de-duplication rate. Pull Shopify orders for the same days. Why: we fix causes, not symptoms.</p></div>
+   <div class="step"><div class="wk">Week 1</div><div class="num">2</div><h3>Agree one comparison rule</h3><p>Same date basis, same order filter, Events Manager purchases against Shopify orders. Why: the 10% target only means something on a fixed rule.</p></div>
+   <div class="step"><div class="wk">Week 2</div><div class="num">3</div><h3>One clean purchase source per store</h3><p>Browser and server events share one event ID, extra senders stop sending Purchase, and sovae.de moves to the same setup as the other stores. Why: one sale, one count.</p></div>
+   <div class="step"><div class="wk">Weeks 1 to 4</div><div class="num">4</div><h3>Daily Meta vs Shopify sheet per store</h3><p>Purchases, revenue and the gap in % for every store, every day. Why: you see proof, not promises.</p></div>
+   <div class="step"><div class="wk">Weeks 3 to 4</div><div class="num">5</div><h3>Seven day proof run and write-up</h3><p>Seven consecutive days inside 10% per store, zero duplicates in Events Manager, and a short note on what was wrong and what changed.</p></div>
+  </div>
+
+  <div class="done">
+   <h3>Done means</h3>
+   <ul>
+    <li>Meta purchases within 10% of Shopify orders, per store, per day, for 7 consecutive days</li>
+    <li>No duplicate purchase events in Events Manager</li>
+    <li>Google tracking unchanged. Anything that could touch it is raised with you first</li>
+    <li>Written summary delivered</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <span class="sn">03</span>
+  <h2>Comparable results</h2>
+  <p class="intro">Tracking fixes and eCommerce accounts we have run. Numbers are as measured.</p>
+  <div class="res">
+   <div class="rc">
+    <div class="big">$15.5M</div>
+    <div class="ctx">eCommerce ad spend managed across 977 campaigns, with $5.6M verified revenue in 2022</div>
+    <div class="rb">Campaigns managed: 977</div>
+    <div class="track"><div class="fill" style="width:100%"></div></div>
+    <div class="rb">Verified revenue, 2022: $5.6M</div>
+    <div class="track"><div class="fill" style="width:36%"></div></div>
+   </div>
+   <div class="rc">
+    <div class="big">0 to 18</div>
+    <div class="ctx">Book Appointment conversions in one month after booking flow tracking captured enquiries that were previously uncounted</div>
+    <div class="rb">Before: 0.00</div>
+    <div class="track"><div class="fill dim" style="width:2%"></div></div>
+    <div class="rb">After: 18.00</div>
+    <div class="track"><div class="fill" style="width:100%"></div></div>
+   </div>
+   <div class="rc">
+    <div class="big">$99.97 to $46.15</div>
+    <div class="ctx">cost per conversion after conversions were reclassified so bidding optimised toward confirmed bookings</div>
+    <div class="rb">Before: $99.97</div>
+    <div class="track"><div class="fill dim" style="width:100%"></div></div>
+    <div class="rb">After: $46.15</div>
+    <div class="track"><div class="fill" style="width:46%"></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="light">
+ <div class="wrap">
+  <span class="sn">04</span>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="nc"><div class="k">Step 1</div><h3>Short call</h3><p>15 minutes on which stores run Meta today, how you read the numbers now, and which store to fix first.</p></div>
+   <div class="nc"><div class="k">Step 2</div><h3>Access</h3><p>Partner access to Events Manager and the ad account, plus a Shopify staff account with only the permissions the work needs.</p></div>
+   <div class="nc"><div class="k">Step 3</div><h3>First week</h3><p>Full audit per store, the baseline gap per day, and the agreed comparison rule in your hands.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer><b>Usman Gull</b>, Google Ads and SEO Specialist</footer>
+
+</body>
+</html>
