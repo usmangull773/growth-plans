@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hirescoot: 30 day plan to turn cheap clicks into paying subscribers</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#13202f;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.gold{color:#c8a24a}
+.lgold{color:#e3c77f}
+strong{font-weight:700}
+.hl{background:#f4e7c2;padding:0 4px;border-radius:3px}
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:5px solid #c8a24a;padding:22px 0 46px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#9fb3c8;border-bottom:1px solid #1d3a5c;padding-bottom:14px;margin-bottom:38px}
+.label{color:#c8a24a;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:46px;line-height:1.1;margin:10px 0 14px}
+.hero .lead{font-size:20px;max-width:760px;color:#dfe8f2}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin:22px 0 30px;font-size:14px;color:#9fb3c8}
+.meta b{color:#fff;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#cfdbe8;margin-top:6px}
+/* sections */
+section{padding:62px 0}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sec-num{display:inline-block;background:#0f4c81;color:#fff;font-weight:700;font-size:13px;border-radius:4px;padding:3px 9px;margin-bottom:10px}
+.dark .sec-num{background:#c8a24a;color:#0b1f36}
+h2{font-size:31px;line-height:1.2;margin-bottom:12px}
+.intro{font-size:18px;max-width:800px;margin-bottom:30px;color:#33465c}
+.dark .intro{color:#cfdbe8}
+/* findings */
+.card{background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(11,31,54,.09);padding:26px;margin-bottom:22px;border-left:6px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:21px;margin-bottom:6px;line-height:1.3}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 9px;margin-bottom:10px;color:#fff;background:#0f4c81}
+.tag.m{background:#c8a24a;color:#0b1f36}
+.card p{margin-bottom:12px;color:#2c3e52}
+.card .why{font-size:15px;color:#4b5e73}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 12px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #dbe4ee;vertical-align:top}
+.tbl{overflow-x:auto}
+.red{color:#b3261e;font-weight:700}
+.green{color:#1f6f43;font-weight:700}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 12px}
+.cmp div{border-radius:8px;padding:16px}
+.cmp .bad{background:#fbeceb;border:1px solid #efc6c3}
+.cmp .good{background:#e8f3ec;border:1px solid #bfdcc9}
+.cmp h4{font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.cmp ol{padding-left:20px;font-size:15px}
+.cmp li{margin-bottom:4px}
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:34px}
+.tl-head,.tl-row{display:grid;grid-template-columns:190px repeat(4,1fr);gap:6px;align-items:center}
+.tl-head{font-size:12px;color:#9fb3c8;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.tl-head span:first-child{grid-column:1}
+.tl-row{margin-bottom:10px}
+.tl-row .lbl{grid-column:1;font-size:14px;color:#dfe8f2}
+.bar{height:22px;background:#c8a24a;border-radius:4px}
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:54px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:22px}
+.step .num{width:46px;height:46px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:19px;margin-bottom:4px}
+.step p{color:#2c3e52;font-size:15px}
+.step .r{font-size:14px;color:#1f6f43;margin-top:6px;font-weight:600}
+.week{font-size:12px;font-weight:700;color:#0f4c81;text-transform:uppercase;letter-spacing:.08em}
+/* flow spec */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0 4px}
+.scr{background:#fff;border:1px solid #c9d6e4;border-top:4px solid #0f4c81;border-radius:8px;padding:12px;font-size:13px}
+.scr b{display:block;font-size:13px;color:#0f4c81;margin-bottom:4px}
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:22px}
+.rc .k{font-size:13px;color:#9fb3c8;text-transform:uppercase;letter-spacing:.06em}
+.rc .big{font-size:36px;font-weight:800;color:#e3c77f;margin:6px 0 2px;line-height:1.1}
+.rc .sub{font-size:14px;color:#cfdbe8;margin-bottom:16px}
+.cb{margin-bottom:10px}
+.cb .cl{display:flex;justify-content:space-between;font-size:13px;color:#cfdbe8;margin-bottom:4px}
+.track{background:#1d3a5c;border-radius:4px;height:16px}
+.fill{background:#c8a24a;height:16px;border-radius:4px}
+.fill.before{background:#6d84a0}
+.rc .lever{font-size:13px;color:#9fb3c8;margin-top:12px;border-top:1px solid #1d3a5c;padding-top:10px}
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:24px;box-shadow:0 4px 18px rgba(11,31,54,.07)}
+.nc .w{font-size:13px;color:#0f4c81;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.nc h3{font-size:19px;margin:6px 0}
+.nc p{font-size:15px;color:#2c3e52}
+.cta{background:#c8a24a;color:#0b1f36;padding:46px 0;text-align:center}
+.cta h2{font-size:30px;margin-bottom:6px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#9fb3c8;padding:26px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+@media(max-width:820px){
+.hero h1{font-size:34px}.kpis,.res,.next{grid-template-columns:1fr}
+.cmp{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}
+.tl-head,.tl-row{grid-template-columns:110px repeat(4,1fr)}
+h2{font-size:26px}
+}
+@media(max-width:420px){
+.wrap{padding:0 16px}.hero h1{font-size:29px}.hero .lead{font-size:17px}
+.kpi .n{font-size:32px}.flow{grid-template-columns:1fr}
+.step{grid-template-columns:1fr}.card{padding:20px}
+.tl-head,.tl-row{grid-template-columns:86px repeat(4,1fr);gap:4px}.tl-row .lbl{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Growth plan, prepared 21 December 2026</span><span>Paid social funnel audit</span></div>
+  <div class="label">30 day plan prepared for</div>
+  <h1>Hirescoot</h1>
+  <p class="lead">Cheap clicks on Meta, X and TikTok are not the problem. <span class="lgold"><strong>What happens after the click is.</strong></span> This plan shows where paying customers are lost and the order to fix it in, measured by <span class="lgold"><strong>cost per paying customer</strong></span>.</p>
+  <div class="meta"><span>Product: <b>AI job applier, weekly subscription</b></span><span>Market: <b>US job seekers</b></span><span>Channels: <b>Meta, X, TikTok, Google</b></span><span>Scope: <b>under 30 hours, 1 to 2 weeks of audit work</b></span></div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">0 of 3</div><div class="t">social ad pixels (Meta, TikTok, X) that loaded during a visit to the home and sign-up pages</div></div>
+   <div class="kpi"><div class="n">4 plans</div><div class="t">and a countdown are the first thing a new visitor sees on the sign-up page, before any job match or resume</div></div>
+   <div class="kpi"><div class="n">3 offers</div><div class="t">in circulation for the same first step: $0.99 for 5 applications, half off week one, and 5 free applications</div></div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <span class="sec-num">01</span>
+  <h2>What we found</h2>
+  <p class="intro">We walked the path a paid visitor takes on hirescoot.com, from the homepage to the sign-up page and the account step. The product story is strong. The leak is that <span class="hl"><strong>the visitor is asked to pay before they see the product work for them</strong></span>, and the ad platforms most likely never learn who paid.</p>
+
+  <div class="card">
+   <span class="tag">High impact</span>
+   <h3>The ad platforms are probably optimizing for clicks, not for payers</h3>
+   <p>In a normal browser visit to the homepage and the sign-up page, <strong>no Meta, TikTok or X pixel loaded</strong> and no request went to any of those platforms. The page source carries a Google Ads tag ID, but the Google tag did not run during the visit either. If paid trials are not sent back from the server, Meta, TikTok and X only see clicks and landing page views. Each algorithm then does exactly what it is told: it finds people who click cheaply, not people who pay.</p>
+   <div class="tbl"><table>
+    <tr><th>Platform</th><th>Seen in the browser visit</th><th>What the algorithm can optimize for today</th></tr>
+    <tr><td>Meta</td><td class="red">No pixel loaded</td><td>Clicks and landing page views, unless server events exist</td></tr>
+    <tr><td>TikTok</td><td class="red">No pixel loaded</td><td>Clicks, unless the Events API is connected</td></tr>
+    <tr><td>X</td><td class="red">No pixel loaded</td><td>Clicks, unless the Conversions API is connected</td></tr>
+    <tr><td>Google Ads</td><td>Tag ID in page source, tag not running in the visit</td><td>Needs a check of the paid trial conversion action</td></tr>
+   </table></div>
+   <p class="why">First check in week one: confirm in each events manager whether a paid trial event arrives with value and the ad click ID. If server side events already exist, we check their match quality and deduplication instead.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag">High impact</span>
+   <h3>The price comes before the proof</h3>
+   <p>The sign-up page opens with four weekly plans, from $8.49 for the first week of Plus up to $49.99 for Ultra, and a countdown timer. Choosing a plan opens an email or Google account step, and payment follows. A visitor who came from a 10 second video has not yet seen <strong>a single job matched to them</strong>, and has not given a resume. That is a big ask from a cold click, and your post already points at the fix: a few questions before the price.</p>
+   <div class="cmp">
+    <div class="bad"><h4 class="red">Today</h4><ol><li>Ad click lands on plans</li><li>Pick one of 4 weekly plans</li><li>Email or Google account</li><li>Payment</li><li>Only then: profile, resume, first matches</li></ol></div>
+    <div class="good"><h4 class="green">Proposed</h4><ol><li>Ad click lands on a matching first question</li><li>3 to 4 quick questions and resume upload</li><li>"We found X open roles for you on employer sites today"</li><li>One low entry offer to send the first applications</li><li>Plans shown after the first applications are sent</li></ol></div>
+   </div>
+   <p class="why">The product already does the hard part in minutes: 4 minutes to tailor a resume and 2 minutes to apply, according to your own page. The flow should let the visitor feel that before the card form.</p>
+  </div>
+
+  <div class="card med">
+   <span class="tag m">Medium impact</span>
+   <h3>Three different first offers, and a weekly price that reads as expensive</h3>
+   <p>Your brief describes a $0.99 trial for 5 applications. The live site offers half off the first week instead, and an AI tool directory lists 5 free applications with no card. A visitor who saw one promise in an ad and meets another on the page is likely to leave. Weekly billing adds a second hurdle: <strong>$16.99 a week is about $74 a month</strong> for the entry plan, which a job seeker will work out quickly.</p>
+   <div class="tbl"><table>
+    <tr><th>Where</th><th>First offer shown</th><th>What the visitor pays first</th></tr>
+    <tr><td>Your brief</td><td>Trial of 5 applications</td><td>$0.99</td></tr>
+    <tr><td>hirescoot.com sign-up</td><td>Half off the first week</td><td>$8.49, then $16.99 a week</td></tr>
+    <tr><td>AI tool directory listing</td><td>5 free applications, no card</td><td>$0</td></tr>
+   </table></div>
+   <p class="why">One offer, said the same way in the ad, on the landing screen and at checkout, is the cheapest fix in this plan. Which offer wins is a test, not a guess (step 5 below).</p>
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <span class="sec-num">02</span>
+  <h2>The 30 day plan</h2>
+  <p class="intro">Your four deliverables, in the order that makes each one more reliable than the last: measure first, then diagnose, then redesign, then test.</p>
+
+  <div class="timeline">
+   <div class="tl-head"><span>Work stream</span><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div>
+   <div class="tl-row"><span class="lbl">Tracking check</span><div class="bar" style="grid-column:2/3"></div></div>
+   <div class="tl-row"><span class="lbl">Drop-off map</span><div class="bar" style="grid-column:2/4"></div></div>
+   <div class="tl-row"><span class="lbl">Ranked fix list</span><div class="bar" style="grid-column:3/4"></div></div>
+   <div class="tl-row"><span class="lbl">New sign-up flow</span><div class="bar" style="grid-column:3/5"></div></div>
+   <div class="tl-row"><span class="lbl">Test plan</span><div class="bar" style="grid-column:4/6"></div></div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="num">1</div><div><div class="week">Week 1</div><h3>Check what each ad platform is told</h3><p>Review the events Meta, TikTok, X and Google receive. Define one event chain for every source: landing view, sign-up started, account created, checkout started, paid trial, first renewal. Specify the server side events (Meta Conversions API, TikTok Events API, X Conversions API) with value and click ID, so your team can build them.</p><p class="r">Why: without a paid event, every platform keeps buying the cheapest clicks.</p></div></div>
+   <div class="step"><div class="num">2</div><div><div class="week">Weeks 1 to 2</div><h3>Map where visitors drop off, and why</h3><p>Join sign-ups and payments by day and by ad source with the platform exports, step by step. Watch and tag at least 100 visit recordings by source and by the screen where the visit ended: bounced on plans, opened the account step and left, reached checkout and left.</p><p class="r">Why: the numbers show where people leave, the recordings show why.</p></div></div>
+   <div class="step"><div class="num">3</div><div><div class="week">Week 2</div><h3>Ranked list of changes, with ad to page match</h3><p>Score each fix across offer, page, flow, tracking and message match by expected lift and build effort. Put your top ads next to the first screen they land on, and next to your competitors' flows from your research, platform by platform.</p><p class="r">Why: your team builds the biggest win first, not the loudest idea.</p></div></div>
+   <div class="step"><div class="num">4</div><div><div class="week">Weeks 2 to 3</div><h3>New sign-up flow spec, screen by screen</h3><p>Wireframes with the exact words and the order of steps, ready for your team to build.</p>
+    <div class="flow">
+     <div class="scr"><b>Screen 1</b>One question that repeats the ad: "What job are you looking for?"</div>
+     <div class="scr"><b>Screen 2</b>Location, work type, visa need. Three taps.</div>
+     <div class="scr"><b>Screen 3</b>Upload a resume, or build one with Agent Writer.</div>
+     <div class="scr"><b>Screen 4</b>Live matches count from employer sites, with 3 real roles shown.</div>
+     <div class="scr"><b>Screen 5</b>One entry offer to send the first applications, then plans.</div>
+    </div>
+    <p class="r">Why: the visitor invests a minute and sees their own matches before the price.</p></div></div>
+   <div class="step"><div class="num">5</div><div><div class="week">Weeks 3 to 4</div><h3>Test plan: what to test first, and for how long</h3><p>Test 1, the flow: questions first against plans first. Test 2, the entry offer: $0.99 for 5 applications against half off week one. Test 3, message match: one landing first screen per ad angle. Each test is judged on <strong>cost per paying customer</strong>, with first renewal as a guard so a cheap entry offer does not just attract people who never renew. Run each for at least two full weeks, with the number of paying customers per side set from your week 1 volumes.</p><p class="r">Why: one clear metric and a fixed stopping rule end arguments about results.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <span class="sec-num">03</span>
+  <h2>Comparable results</h2>
+  <p class="intro">Accounts where cheap traffic was not turning into paying customers, fixed by pointing measurement at the real outcome and repairing what happened after the click.</p>
+  <div class="res">
+   <div class="rc">
+    <div class="k">Cosmetic surgery clinic, USD</div>
+    <div class="big">+140%</div>
+    <div class="sub">confirmed bookings, 5 to 12</div>
+    <div class="cb"><div class="cl"><span>Before</span><span>5</span></div><div class="track"><div class="fill before" style="width:41.6%"></div></div></div>
+    <div class="cb"><div class="cl"><span>After</span><span>12</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="cb"><div class="cl"><span>Cost per conversion</span><span>$99.97 to $46.15</span></div></div>
+    <div class="lever">Lever: bidding moved from micro conversions to confirmed bookings, offline conversion uploads restored.</div>
+   </div>
+   <div class="rc">
+    <div class="k">London plastic surgery clinic</div>
+    <div class="big">0 to 18</div>
+    <div class="sub">Book Appointment conversions in one month</div>
+    <div class="cb"><div class="cl"><span>Cost per conversion before</span><span>£256.84</span></div><div class="track"><div class="fill before" style="width:100%"></div></div></div>
+    <div class="cb"><div class="cl"><span>After</span><span>£77.87</span></div><div class="track"><div class="fill" style="width:30.3%"></div></div></div>
+    <div class="cb"><div class="cl"><span>Spend</span><span>nearly flat</span></div></div>
+    <div class="lever">Lever: booking flow tracking launched, so enquiries that were never counted reached the bidding.</div>
+   </div>
+   <div class="rc">
+    <div class="k">UK laser clinic</div>
+    <div class="big">1.65%</div>
+    <div class="sub">conversion rate, up from 0.61%</div>
+    <div class="cb"><div class="cl"><span>Before</span><span>0.61%</span></div><div class="track"><div class="fill before" style="width:37%"></div></div></div>
+    <div class="cb"><div class="cl"><span>After</span><span>1.65%</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="cb"><div class="cl"><span>Impression share won</span><span>37.82% to 70.28%</span></div></div>
+    <div class="lever">Lever: campaign rebuilt around tighter high intent keywords, budget moved to the strongest location.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <span class="sec-num">04</span>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="nc"><div class="w">Step 1</div><h3>A 15 minute call</h3><p>We agree the scope, the deliverables and the metric: cost per paying customer by ad source.</p></div>
+   <div class="nc"><div class="w">Step 2</div><h3>NDA and read access</h3><p>Ad exports or read access for Meta, X, TikTok and Google, the visit recordings, sign-ups and payments by day and source, and your competitor research.</p></div>
+   <div class="nc"><div class="w">Step 3</div><h3>First week output</h3><p>Tracking check per platform and a first drop-off map by source, so the biggest leak is named in week one.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
