@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Enviz: 30 day Meta scaling plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#13202f;line-height:1.6;font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+strong{font-weight:700}
+.gold{color:#c8a24a}
+.hl{background:#f5ebcf;padding:0 4px;border-radius:3px;font-weight:700}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:6px solid #c8a24a;padding:28px 0 56px}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:#b9c6d6;padding-bottom:40px;border-bottom:1px solid #1d3a5c;margin-bottom:40px}
+.label{display:inline-block;color:#e3c77f;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+.hero h1{font-size:44px;line-height:1.1;margin-bottom:16px}
+.hero .lede{font-size:20px;max-width:760px;color:#dbe4ef}
+.hero .lede strong{color:#e3c77f}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:24px 0 36px;font-size:14px;color:#b9c6d6}
+.meta b{color:#fff;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:22px}
+.kpi .n{font-size:34px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dbe4ef;margin-top:8px}
+
+/* sections */
+section{padding:64px 0}
+.light{background:#e9eff6}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+.sec-num{color:#0f4c81;font-weight:800;font-size:15px;letter-spacing:.08em}
+.dark .sec-num{color:#e3c77f}
+h2{font-size:30px;line-height:1.2}
+.intro{max-width:780px;font-size:17px;margin-bottom:32px;color:#33475c}
+.dark .intro{color:#dbe4ef}
+
+/* finding cards */
+.cards{display:grid;gap:22px}
+.card{background:#fff;border-radius:10px;padding:26px;box-shadow:0 2px 10px rgba(11,31,54,.08);border-left:6px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.card h3{font-size:20px;line-height:1.3}
+.tag{flex-shrink:0;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}
+.tag.high{background:#0f4c81;color:#fff}
+.tag.medium{background:#c8a24a;color:#0b1f36}
+.card p{color:#33475c;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #e1e8f0;vertical-align:top}
+thead th{background:#0b1f36;color:#fff;font-weight:600}
+td.num{font-weight:700}
+.tbl-scroll{overflow-x:auto}
+.cmp th.bad{background:#b3261e}
+.cmp th.good{background:#1f6f43}
+.cmp td.bad{color:#b3261e}
+.cmp td.good{color:#1f6f43}
+.note{font-size:13px;color:#5b6d80;margin-top:10px}
+
+/* timeline */
+.timeline{background:#0b1f36;border-radius:12px;padding:28px;margin-bottom:34px;color:#fff}
+.tl-title{font-size:14px;color:#e3c77f;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+.tl-grid{display:grid;grid-template-columns:150px repeat(4,1fr);gap:10px 8px;align-items:center}
+.tl-head{font-size:13px;color:#b9c6d6;text-align:center}
+.tl-lab{grid-column:1;font-size:14px;color:#dbe4ef}
+.bar{height:18px;background:#c8a24a;border-radius:4px}
+
+/* steps */
+.steps{display:grid;gap:18px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#fff;border:1px solid #dbe4ef;border-radius:10px;padding:22px}
+.step .num{width:44px;height:44px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step .wk{font-size:12px;font-weight:700;color:#0f4c81;letter-spacing:.08em;text-transform:uppercase}
+.step p{color:#33475c}
+.step .why{margin-top:6px;font-size:15px;color:#1f6f43}
+
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{background:#12355b;border-radius:10px;padding:24px}
+.rcard .big{font-size:36px;font-weight:800;color:#e3c77f;line-height:1.1}
+.rcard .cap{font-size:14px;color:#dbe4ef;margin:8px 0 18px}
+.rrow{margin-bottom:12px}
+.rrow .rl{display:flex;justify-content:space-between;font-size:13px;color:#b9c6d6;margin-bottom:4px}
+.rtrack{background:#0b1f36;border-radius:4px;height:14px}
+.rbar{background:#c8a24a;height:14px;border-radius:4px}
+.rbar.dim{background:#6d7f93}
+.rcard .src{font-size:12px;color:#8fa3b8;margin-top:14px}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{background:#fff;border-top:5px solid #c8a24a;border-radius:10px;padding:24px;box-shadow:0 2px 10px rgba(11,31,54,.06)}
+.ncard .s{font-size:12px;font-weight:700;color:#0f4c81;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.ncard h3{font-size:18px;margin-bottom:8px}
+.ncard p{color:#33475c;font-size:15px}
+
+.cta{background:#c8a24a;color:#0b1f36;padding:52px 0;text-align:center}
+.cta h2{font-size:32px;margin-bottom:10px}
+.cta p{font-size:18px}
+footer{background:#0b1f36;color:#b9c6d6;padding:28px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+
+@media (max-width:820px){
+ .kpis,.res,.next{grid-template-columns:1fr}
+ .hero h1{font-size:34px}
+ h2{font-size:25px}
+ .tl-grid{grid-template-columns:96px repeat(4,1fr)}
+ .tl-lab{font-size:12px}
+}
+@media (max-width:420px){
+ .wrap{padding:0 16px}
+ .hero h1{font-size:30px}
+ .hero .lede{font-size:17px}
+ .step{grid-template-columns:1fr}
+ .card{padding:20px}
+ th,td{padding:8px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="topbar"><span>Meta Ads scaling plan</span><span>Prepared 21 December 2026</span></div>
+  <span class="label">30 day plan prepared for</span>
+  <h1>Enviz</h1>
+  <p class="lede">Keep growing Meta spend past A$110K a month while <strong>bringing cost per purchase back down</strong>, with a testing and scaling system your team can run.</p>
+  <div class="meta">
+   <span>Product: <b>floor plan to 3D walkthrough, from US$149</b></span>
+   <span>Markets: <b>US, Australia, UK, Canada</b></span>
+   <span>Channel: <b>Meta, Facebook and Instagram</b></span>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><div class="n">4.7x to 2.7x</div><div class="t">Blended return on Meta spend, September versus the last 30 days, from the numbers you shared</div></div>
+   <div class="kpi"><div class="n">~110</div><div class="t">Active ads in the Meta Ad Library for Enviz when we checked on 21 Dec</div></div>
+   <div class="kpi"><div class="n">28</div><div class="t">Of those ads had been live for less than one day</div></div>
+  </div>
+ </div>
+</header>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sec-head"><span class="sec-num">01</span><h2>What we found</h2></div>
+  <p class="intro">The product sells, the creator content works, and tracking is already in place. The problem is <span class="hl">how new spend is being added</span>: every extra dollar is buying less than the dollar before it, and the account launches ads faster than Meta can learn from them.</p>
+
+  <div class="cards">
+
+   <div class="card">
+    <div class="card-top"><h3>Spend is growing faster than sales, so each new dollar returns less</h3><span class="tag high">High impact</span></div>
+    <p>Spend rose about 6.5 times while sales rose about 3.75 times. The extra A$93K of spend brought in roughly A$220K of extra sales, so <strong>new spend is returning about 2.4x</strong>, well below the 4.7x of September. That is the cost per purchase climb you are seeing.</p>
+    <div class="tbl-scroll">
+    <table>
+     <thead><tr><th>Measure</th><th>September</th><th>Last 30 days</th><th>Change</th></tr></thead>
+     <tbody>
+      <tr><td>Meta spend</td><td class="num">A$17K</td><td class="num">A$110K+</td><td>about 6.5x</td></tr>
+      <tr><td>Online sales</td><td class="num">A$80K</td><td class="num">A$300K+</td><td>about 3.75x</td></tr>
+      <tr><td>Blended return</td><td class="num">4.7x</td><td class="num">2.7x</td><td>down 43%</td></tr>
+      <tr><td>Return on the extra spend</td><td>&nbsp;</td><td class="num">about 2.4x</td><td>marginal</td></tr>
+     </tbody>
+    </table>
+    </div>
+    <p class="note">Worked out from the figures in your brief. Your Ads Manager data will give the exact numbers by market.</p>
+   </div>
+
+   <div class="card">
+    <div class="card-top"><h3>Too many ads launched at once, and few are left to mature</h3><span class="tag high">High impact</span></div>
+    <p>Of the roughly 100 active ads we could read, <strong>72 started in November or December</strong>, 28 were less than a day old, and only one ran from before November. Launching in big batches splits the budget so thinly that few ads get enough purchases to exit learning, and proven winners keep getting replaced.</p>
+    <div class="tbl-scroll">
+    <table class="cmp">
+     <thead><tr><th class="bad">What the account is doing now</th><th class="good">What holds cost down at scale</th></tr></thead>
+     <tbody>
+      <tr><td class="bad">Large batches of new ads go live together</td><td class="good">A fixed testing budget with a set number of new ads each week</td></tr>
+      <tr><td class="bad">Winners and tests compete for the same budget</td><td class="good">Separate testing and scaling, so winners keep their spend</td></tr>
+      <tr><td class="bad">Ads get cut or replaced before the data is in</td><td class="good">Clear pass and cut rules based on cost per purchase</td></tr>
+      <tr><td class="bad">Overlapping audiences bid against each other</td><td class="good">Fewer, broader ad sets with budgets set per market</td></tr>
+     </tbody>
+    </table>
+    </div>
+   </div>
+
+   <div class="card med">
+    <div class="card-top"><h3>Your strongest selling points are missing from the ads</h3><span class="tag medium">Medium impact</span></div>
+    <p>The site sells hard on <strong>a one-time price from US$149, a same-day turnaround and a 7 day refund</strong>. None of the ad text we could read mentioned the price or the refund. The creator hooks that work, such as change costs and mistakes caught before the slab, carry most of the account but run on only a few creator handles.</p>
+    <div class="tbl-scroll">
+    <table>
+     <thead><tr><th>Check</th><th>What we saw</th></tr></thead>
+     <tbody>
+      <tr><td>Creator partnership ads</td><td class="num">About 22 ads from 12 creators</td></tr>
+      <tr><td>Ads from the Enviz page</td><td class="num">About 74 ads</td></tr>
+      <tr><td>Price or refund in ad text</td><td class="num">Not found in the ads we read</td></tr>
+      <tr><td>Meta pixel events</td><td>ViewContent, Lead, InitiateCheckout, Purchase, with event IDs for deduplication</td></tr>
+      <tr><td>Purchases Meta has tracked</td><td>1,300+ since September. Worth checking against your back-end order count</td></tr>
+     </tbody>
+    </table>
+    </div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap">
+  <div class="sec-head"><span class="sec-num">02</span><h2>The 30 day plan</h2></div>
+  <p class="intro">Fix the order of work: first the true cost per purchase, then the structure, then the creative, then scale. Your team makes the changes with a clear brief each week.</p>
+
+  <div class="timeline">
+   <div class="tl-title">Four weeks, four jobs</div>
+   <div class="tl-grid">
+    <div></div><div class="tl-head">Week 1</div><div class="tl-head">Week 2</div><div class="tl-head">Week 3</div><div class="tl-head">Week 4</div>
+    <div class="tl-lab">True cost per purchase</div><div class="bar" style="grid-column:2 / 3"></div>
+    <div class="tl-lab">Account structure</div><div class="bar" style="grid-column:3 / 4"></div>
+    <div class="tl-lab">Creative system</div><div class="bar" style="grid-column:3 / 5"></div>
+    <div class="tl-lab">Scale winners</div><div class="bar" style="grid-column:4 / 6"></div>
+   </div>
+  </div>
+
+  <div class="steps">
+   <div class="step"><div class="num">1</div><div>
+    <div class="wk">Week 1</div><h3>Get the real cost per purchase, by market</h3>
+    <p>Match Meta purchases against your order records, split by US, Australia, UK and Canada, and by new versus returning buyers. Then set a cost per purchase ceiling for each market.</p>
+    <p class="why">Why: you cannot scale profitably against a number you do not trust, and each market has a different ceiling.</p>
+   </div></div>
+   <div class="step"><div class="num">2</div><div>
+    <div class="wk">Week 2</div><h3>Separate testing from scaling</h3>
+    <p>Keep one small testing campaign and one scaling campaign. Merge the overlapping ad sets, give each market its own budget and review the cost caps.</p>
+    <p class="why">Why: proven ads stop losing budget to untested ones, and Meta gets enough purchases per ad set to learn.</p>
+   </div></div>
+   <div class="step"><div class="num">3</div><div>
+    <div class="wk">Weeks 2 and 3</div><h3>Turn the creator content into a briefing system</h3>
+    <p>Sort every live ad by angle and creator, keep the few angles that win, and cut the rest. Brief the next round of creators against those angles, with the price and the refund promise in the ad.</p>
+    <p class="why">Why: briefing new creators on angles that already convert is the cheapest way to make new winners.</p>
+   </div></div>
+   <div class="step"><div class="num">4</div><div>
+    <div class="wk">Weeks 3 and 4</div><h3>Scale winners with clear rules</h3>
+    <p>Move budget to an ad only once it beats the market ceiling, raise spend in steps, and agree in writing when an ad gets cut. A weekly one page report shows spend, purchases and cost per purchase by market.</p>
+    <p class="why">Why: steady, rule based increases keep cost per purchase flat while spend goes up.</p>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <div class="sec-head"><span class="sec-num">03</span><h2>Comparable results</h2></div>
+  <p class="intro">Results from accounts we have run. Each figure is a measured outcome, not a forecast.</p>
+  <div class="res">
+   <div class="rcard">
+    <div class="big">$15.5M</div>
+    <div class="cap">ad spend managed across 12 years in eCommerce, over 977 campaigns</div>
+    <div class="rrow"><div class="rl"><span>Verified revenue in 2022</span><span>$5.6M</span></div><div class="rtrack"><div class="rbar" style="width:36%"></div></div></div>
+    <div class="rrow"><div class="rl"><span>Total ad spend managed</span><span>$15.5M</span></div><div class="rtrack"><div class="rbar" style="width:100%"></div></div></div>
+    <div class="src">eCommerce portfolio, 2011 to 2023</div>
+   </div>
+   <div class="rcard">
+    <div class="big">9.2x</div>
+    <div class="cap">peak return on ad spend, medical aesthetics</div>
+    <div class="rrow"><div class="rl"><span>Peak return on ad spend</span><span>9.2x</span></div><div class="rtrack"><div class="rbar" style="width:100%"></div></div></div>
+    <div class="rrow"><div class="rl"><span>Conversion value generated</span><span>$20,897</span></div><div class="rtrack"><div class="rbar" style="width:60%"></div></div></div>
+    <div class="src">Medical aesthetics account</div>
+   </div>
+   <div class="rcard">
+    <div class="big">-70%</div>
+    <div class="cap">cost per conversion in one month, on nearly flat spend</div>
+    <div class="rrow"><div class="rl"><span>Before</span><span>£256.84</span></div><div class="rtrack"><div class="rbar dim" style="width:100%"></div></div></div>
+    <div class="rrow"><div class="rl"><span>After</span><span>£77.87</span></div><div class="rtrack"><div class="rbar" style="width:30%"></div></div></div>
+    <div class="src">London plastic surgery clinic, Google Ads, August 2026</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="light">
+ <div class="wrap">
+  <div class="sec-head"><span class="sec-num">04</span><h2>What happens next</h2></div>
+  <div class="next">
+   <div class="ncard"><div class="s">Step 1</div><h3>A short call</h3><p>We go through this plan against your real numbers and agree the cost per purchase ceiling for each market.</p></div>
+   <div class="ncard"><div class="s">Step 2</div><h3>Read-only access</h3><p>Ads Manager, Events Manager and an order export for the last 90 days. Nothing changes without your sign-off.</p></div>
+   <div class="ncard"><div class="s">Step 3</div><h3>First week</h3><p>You get the true cost per purchase by market, a list of ads to keep and cut, and the new account structure ready for your team to build.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Let's have a quick call</h2>
+  <p>Reply to my message with a time that suits you.</p>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div>
+</footer>
+
+</body>
+</html>
