@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>30 day Meta launch plan for Elavate</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#e9eff6;color:#1b2a3a;line-height:1.6;font-size:16px;overflow-wrap:break-word}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+h1{font-size:44px;line-height:1.12;color:#fff;margin:8px 0 16px}
+h2{font-size:29px;line-height:1.25;color:#0b1f36;margin-bottom:12px}
+h3{font-size:19px;line-height:1.35;color:#0b1f36;margin-bottom:8px}
+p+p{margin-top:10px}
+.num{color:#0f4c81;font-weight:700;font-size:14px;margin-bottom:6px}
+.lead{max-width:720px;margin-bottom:28px;font-size:17px}
+mark{background:#c8a24a;color:#0b1f36;padding:1px 6px;font-weight:600}
+.dark{background:#0b1f36;color:#d5dfea}
+.dark h2,.dark h3{color:#fff}.dark .num{color:#e3c77f}
+.white{background:#fff}
+.hero{background:#0b1f36;color:#d5dfea;border-bottom:5px solid #c8a24a;padding:26px 0 52px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;border-bottom:1px solid #12355b;padding-bottom:16px;margin-bottom:40px}
+.top b{color:#fff}
+.gold{color:#e3c77f}
+.label{color:#e3c77f;font-weight:600;font-size:15px}
+.out{font-size:21px;line-height:1.45;max-width:760px;color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:22px 0 30px;font-size:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kpi,.nc{background:#12355b;padding:22px;border-radius:6px}
+.kpi b{display:block;font-size:36px;line-height:1.1;color:#e3c77f;margin-bottom:6px}
+.kpi span{font-size:15px}
+.find{background:#fff;border-left:5px solid #0f4c81;box-shadow:0 2px 10px rgba(11,31,54,.09);padding:26px;border-radius:4px;margin-bottom:20px}
+.find.m{border-left-color:#c8a24a}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:#fff;background:#0f4c81;padding:2px 10px;border-radius:3px;margin-bottom:10px}
+.m .tag{background:#c8a24a;color:#0b1f36}
+.urls{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin-top:18px}
+.ul{display:flex;flex-wrap:wrap;gap:6px}
+.ul code{background:#e9eff6;padding:3px 8px;font-size:13px;border-radius:3px}
+.arrow{font-weight:700;color:#0f4c81;font-size:14px;text-align:center}
+.same{background:#0b1f36;color:#d5dfea;padding:16px;border-radius:4px;font-size:15px}
+.same b{color:#e3c77f}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.tw{margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{background:#0b1f36;color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:11px 12px;border-bottom:1px solid #d6e0ea;vertical-align:top}
+td code{font-size:13px}
+.bad{color:#b3261e;font-weight:600}.ok{color:#1f6f43;font-weight:600}
+.tl{background:#0b1f36;color:#d5dfea;border-radius:6px;padding:24px;margin-bottom:28px}
+.row{display:grid;grid-template-columns:210px repeat(4,1fr);gap:6px;align-items:center;margin-top:10px;font-size:15px}
+.row span:first-child{grid-column:1}
+.row.h{color:#e3c77f;font-weight:600;margin-top:0}
+.bar{grid-column:var(--a)/var(--b);background:#c8a24a;height:20px;border-radius:3px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #d6e0ea}
+.step:last-of-type{border-bottom:0}
+.step i{font-style:normal;background:#0f4c81;color:#fff;width:40px;height:40px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.why{color:#0f4c81;font-size:15px;margin-top:6px}
+.nc .big{font-size:30px;font-weight:700;color:#e3c77f;line-height:1.15;margin-bottom:6px}
+.nc p{font-size:15px}
+.ch{margin:16px 0}
+.ch div{display:grid;grid-template-columns:74px 1fr;gap:10px;align-items:center;font-size:14px;margin-bottom:8px}
+.ch s{text-decoration:none;display:block;height:16px;border-radius:2px;background:#c8a24a}
+.ch s.d{background:#6d87a3}
+.nx{background:#fff;border-top:4px solid #c8a24a;padding:22px;border-radius:4px}
+.cta{background:#c8a24a;color:#0b1f36;padding:42px 0;text-align:center}
+.cta h2{margin-bottom:6px}.cta p{font-size:18px}
+footer{background:#0b1f36;color:#d5dfea;padding:28px 0;font-size:15px}
+footer b{color:#fff}
+@media(max-width:760px){
+h1{font-size:33px}h2{font-size:24px}.out{font-size:18px}section{padding:44px 0}
+.g3,.urls{grid-template-columns:1fr}
+.row{grid-template-columns:repeat(4,1fr)}.row span:first-child{grid-column:1/-1}.row.h span:first-child{display:none}.bar{grid-column:var(--c)/var(--d)}
+.find{padding:20px 16px}.tl{padding:18px 14px}
+thead{display:none}tr{display:block;border-bottom:1px solid #d6e0ea;padding:10px 0}
+td{display:block;border:0;padding:3px 0}td[data-l]:before{content:attr(data-l) ": ";color:#0f4c81;font-weight:600}
+}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="w">
+<div class="top"><b>Usman Gull</b><span>22 December 2026</span></div>
+<div class="label">30 day plan prepared for</div>
+<h1>Elavate</h1>
+<p class="out">Every Thursday batch live on time, with <span class="gold">every link, budget and page checked before spend starts</span>.</p>
+<div class="meta"><span>Role: Meta ads launch</span><span>Markets: UK and US</span><span>Tool: Kitchn</span></div>
+<div class="g3">
+<div class="kpi"><b>14</b><span>live product URLs with the same page title and the same £49 price</span></div>
+<div class="kpi"><b>2</b><span>story pages live in two versions under the same slug</span></div>
+<div class="kpi"><b>2</b><span>flavours live at two different listed prices</span></div>
+</div>
+</div></header>
+
+<section><div class="w">
+<div class="num">01</div><h2>What we found</h2>
+<div class="lead"><p>You already decide what gets launched. Your public hiring page describes 100+ new ad concepts a month, with each concept live by the following Thursday. At that pace, <mark>the risk is a wrong link that looks right</mark>.</p>
+<p>We checked 40 of your live product and landing pages on 22 December. All 40 load correctly. That is the problem: a broken link gets noticed, a working link to the wrong page keeps spending.</p></div>
+
+<div class="find"><span class="tag">High impact</span>
+<h3>14 product pages that a link checker cannot tell apart</h3>
+<p>These look like test versions, which is normal for a brand testing at your volume. But one wrong digit sends a full ad set to the wrong test, and nothing shows an error.</p>
+<div class="urls"><div class="ul"><code>/collagen</code><code>/multi-collagen-7</code><code>-8</code><code>-9</code><code>-10</code><code>-11</code><code>-12</code><code>-13</code><code>-14</code><code>-15</code><code>-18</code><code>-19</code><code>-20</code><code>-21</code></div>
+<div class="arrow">all return</div>
+<div class="same"><b>Same page title</b><br><b>£49</b> one-time price<br><b>Page loads</b>, so no warning</div></div>
+</div>
+
+<div class="find"><span class="tag">High impact</span>
+<h3>Same slug, two live versions</h3>
+<p>Only the ending of the URL separates these pages. One pair is nearly word for word the same. The other opens on a completely different headline, so the video and the page could stop matching.</p>
+<div class="tw"><table><thead><tr><th>Page slug</th><th>Ending</th><th>Headline on the page</th></tr></thead><tbody>
+<tr><td><code>1700-steps-amalfi-coast</code></td><td data-l="Ending"><code>vstd-478</code></td><td>Anniversary trip rebooked twice</td></tr>
+<tr><td><code>1700-steps-amalfi-coast</code></td><td data-l="Ending"><code>vstd-cro-074</code></td><td>Same headline, nearly word for word</td></tr>
+<tr><td><code>why-women-over-40...</code></td><td data-l="Ending"><code>vstd-480</code></td><td class="ok">A cup of chocolate collagen every morning</td></tr>
+<tr><td><code>why-women-over-40...</code></td><td data-l="Ending"><code>vstd-cro-075</code></td><td class="bad">A photograph from July</td></tr>
+</tbody></table></div>
+</div>
+
+<div class="find m"><span class="tag">Medium impact</span>
+<h3>Two live prices for the same flavour</h3>
+<p>If the ad names a price, the page has to match it. Vanilla and Unflavoured each have two live pages at different listed prices.</p>
+<div class="tw"><table><thead><tr><th>Flavour</th><th>First page</th><th>Second page</th></tr></thead><tbody>
+<tr><td><b>Vanilla</b></td><td data-l="First page">£34.95</td><td data-l="Second page">£39</td></tr>
+<tr><td><b>Unflavoured</b></td><td data-l="First page">£34.95</td><td data-l="Second page">£39</td></tr>
+</tbody></table></div>
+</div>
+
+<p class="lead" style="margin:28px 0 0">Kitchn's own guide says its sheet flags a <b>missing</b> field. A filled field with the <b>wrong</b> value still needs a second check. That check is the job you are hiring for.</p>
+</div></section>
+
+<section class="white"><div class="w">
+<div class="num">02</div><h2>The 30 day plan</h2>
+<p class="lead">The aim is simple: by week four, <b>you hand over the files and get back a confirmed launch</b>.</p>
+<div class="tl">
+<div class="row h"><span></span><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div>
+<div class="row"><span>Learn your process</span><div class="bar" style="--a:2;--b:3;--c:1;--d:2"></div></div>
+<div class="row"><span>Link and offer map</span><div class="bar" style="--a:2;--b:4;--c:1;--d:3"></div></div>
+<div class="row"><span>Launch with your review</span><div class="bar" style="--a:3;--b:4;--c:2;--d:3"></div></div>
+<div class="row"><span>Launch independently</span><div class="bar" style="--a:4;--b:6;--c:3;--d:5"></div></div>
+<div class="row"><span>Error log and tidy-up</span><div class="bar" style="--a:3;--b:6;--c:2;--d:5"></div></div>
+</div>
+
+<div class="step"><i>1</i><div><h3>Turn your rules into one checklist</h3><p>Naming, budgets, audiences, exclusions, schedules and creator permissions, written down once and agreed with you.</p><p class="why">Why: a launch can only be checked against rules everyone has agreed.</p></div></div>
+<div class="step"><i>2</i><div><h3>Build an approved link and offer map</h3><p>Each live page gets a plain description: which story, which offer, which price, which market. Anything not on the map does not launch.</p><p class="why">Why: it removes the 14 lookalike URL risk at the source.</p></div></div>
+<div class="step"><i>3</i><div><h3>AI drafts the sheet, a person approves it</h3><p>AI matches each video to its ad set, page, copy, headline and link. Every row is then checked against the map before it goes live.</p><p class="why">Why: AI is fast at matching and confident when it is wrong.</p></div></div>
+<div class="step"><i>4</i><div><h3>Hold the row, not the launch</h3><p>A missing file, a creator permission that is not ready or an odd link gets flagged to you early. The clean ads still go out on time.</p><p class="why">Why: one bad file should not delay a full Thursday batch.</p></div></div>
+<div class="step"><i>5</i><div><h3>Confirm it is running, then log what was caught</h3><p>After launch, you get a short note: what is live, what is held and why. Repeat errors become a new rule on the checklist.</p><p class="why">Why: the same mistake should not cost you twice.</p></div></div>
+
+<div class="tw" style="margin-top:30px"><h3>What a launch day looks like</h3><table><thead><tr><th>Stage</th><th>What is checked</th><th>What you receive</th></tr></thead><tbody>
+<tr><td><b>Before Thursday</b></td><td data-l="Checked">Files, creator access, links</td><td data-l="You receive">A list of anything missing</td></tr>
+<tr><td><b>Thursday, UK evening</b></td><td data-l="Checked">Budget, audience, exclusions, page, copy, link, name</td><td data-l="You receive">A sheet ready to go live</td></tr>
+<tr><td><b>After launch</b></td><td data-l="Checked">Approval status, delivery, spend against budget</td><td data-l="You receive">A live and held summary</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="dark"><div class="w">
+<div class="num">03</div><h2>Comparable results</h2>
+<p class="lead">These come from Google Ads accounts. They are here for the same discipline your launches need: <b class="gold">volume handled carefully, and setup errors found</b>.</p>
+<div class="g3">
+<div class="nc"><div class="big">977 campaigns</div><h3>eCommerce, US</h3><div class="ch"><div><span>Spend</span><s style="width:100%"></s></div></div><p><b class="gold">$15.5M</b> ad spend managed across 977 total campaigns.</p></div>
+<div class="nc"><div class="big">0 to 18</div><h3>Plastic surgery clinic, UK</h3><div class="ch"><div><span>July: 0</span><s class="d" style="width:2%"></s></div><div><span>Aug: 18</span><s style="width:100%"></s></div></div><p>Booking conversions, after new tracking captured enquiries that were previously uncounted.</p></div>
+<div class="nc"><div class="big">$99.97 to $46.15</div><h3>Cosmetic surgery clinic</h3><div class="ch"><div><span>Before</span><s class="d" style="width:100%"></s></div><div><span>After</span><s style="width:46.2%"></s></div></div><p>Cost per conversion, after conversion actions were set up to match confirmed bookings.</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<div class="num">04</div><h2>What happens next</h2>
+<p class="lead">A small start, so you can judge the work before you rely on it.</p>
+<div class="g3">
+<div class="nx"><h3>1. Short call</h3><p>You walk through how a launch runs today and where it slips.</p></div>
+<div class="nx"><h3>2. Paid test task</h3><p>One real batch, built and checked, with a note on everything caught.</p></div>
+<div class="nx"><h3>3. First Thursday</h3><p>Launch with your review first, then independently once you are happy.</p></div>
+</div>
+</div></section>
+
+<div class="cta"><div class="w"><h2>Let's have a quick call</h2><p>Reply to my message with a time that suits you.</p></div></div>
+<footer><div class="w"><b>Usman Gull</b><br>Google Ads and SEO Specialist</div></footer>
+</body>
+</html>
