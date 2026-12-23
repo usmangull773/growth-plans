@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 Day Plan: Education Media Group, Student Lead Volume and Quality</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#e9eff6;color:#0b1f36;line-height:1.6;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+b,strong{font-weight:700}
+.gold{color:#c8a24a}
+.hl{background:#f6ecd0;padding:1px 5px;border-radius:3px;font-weight:700}
+
+/* hero */
+.hero{background:#0b1f36;color:#fff;border-bottom:5px solid #c8a24a;padding:22px 0 48px}
+.topbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#b9c6d6;padding-bottom:34px;border-bottom:1px solid #1d3a5c;margin-bottom:34px;flex-wrap:wrap;gap:8px}
+.topbar strong{color:#fff;letter-spacing:.5px}
+.label{color:#e3c77f;text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
+.hero h1{font-size:44px;line-height:1.15;margin:10px 0 14px}
+.hero h1 .ar{font-size:30px;color:#b9c6d6;display:block;margin-top:6px;font-weight:600}
+.hero .outcome{font-size:20px;max-width:780px;color:#dfe7f1}
+.hero .outcome b{color:#e3c77f}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin:22px 0 32px;font-size:14px;color:#b9c6d6}
+.meta span b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.kpi{background:#12355b;border-radius:10px;padding:20px}
+.kpi .n{font-size:38px;font-weight:800;color:#e3c77f;line-height:1.1}
+.kpi .t{font-size:14px;color:#dfe7f1;margin-top:6px}
+
+/* sections */
+section{padding:64px 0}
+.white{background:#fff}
+.dark{background:#0b1f36;color:#fff}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.num{font-size:15px;font-weight:800;color:#0f4c81;letter-spacing:1px}
+.dark .num{color:#e3c77f}
+h2{font-size:32px;line-height:1.2}
+.intro{font-size:18px;max-width:820px;margin:8px 0 30px;color:#2b3f57}
+.dark .intro{color:#cdd8e5}
+
+/* finding cards */
+.cards{display:grid;gap:22px}
+.card{background:#fff;border-radius:10px;padding:26px;box-shadow:0 2px 10px rgba(11,31,54,.08);border-left:6px solid #0f4c81}
+.card.med{border-left-color:#c8a24a}
+.card h3{font-size:21px;margin-bottom:8px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:3px 10px;border-radius:20px;color:#fff;background:#0f4c81}
+.tag.m{background:#c8a24a;color:#0b1f36}
+.card p{color:#2b3f57;margin-bottom:12px}
+.impact{font-size:15px;background:#e9eff6;border-radius:6px;padding:10px 14px;margin-top:14px}
+
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #dde5ee}
+thead th{background:#0b1f36;color:#fff;font-weight:700}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.cmp .col{border-radius:8px;padding:16px}
+.cmp .bad{background:#fbeceb;border:1px solid #e8b9b5}
+.cmp .good{background:#e8f3ec;border:1px solid #b5d6c1}
+.cmp h4{font-size:15px;margin-bottom:8px}
+.cmp .bad h4{color:#b3261e}
+.cmp .good h4{color:#1f6f43}
+.cmp ul{list-style:none}
+.cmp li{padding:5px 0;border-bottom:1px dashed rgba(11,31,54,.12);font-size:15px}
+.cmp li:last-child{border-bottom:0}
+.cmp li .ar{font-weight:600}
+.flow{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:6px;margin-top:10px}
+.flow .box{border-radius:8px;padding:14px;font-size:14px}
+.flow .from{background:#fbeceb;border:1px solid #e8b9b5}
+.flow .to{background:#e8f3ec;border:1px solid #b5d6c1}
+.flow .arrow{text-align:center;font-size:26px;color:#0f4c81;font-weight:800}
+.flow .box div{padding:4px 0}
+.flow .to div{border-bottom:1px solid #cfe4d6}
+.flow .to div:last-child{border-bottom:0}
+.red{color:#b3261e;font-weight:700}
+.green{color:#1f6f43;font-weight:700}
+
+/* timeline */
+.tl{background:#0b1f36;border-radius:12px;padding:26px;color:#fff;margin-bottom:34px}
+.tl h3{color:#e3c77f;font-size:16px;letter-spacing:1px;text-transform:uppercase;margin-bottom:16px}
+.tlg{display:grid;grid-template-columns:200px repeat(4,1fr);gap:8px 6px;align-items:center}
+.tlg .wk{font-size:13px;color:#b9c6d6;text-align:center;font-weight:700}
+.tlg .rl{grid-column:1;font-size:14px;color:#dfe7f1}
+.bar{background:#c8a24a;height:22px;border-radius:4px}
+.bar.soft{background:#e3c77f;opacity:.55}
+
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;background:#e9eff6;border-radius:10px;padding:20px}
+.step .sn{width:48px;height:48px;border-radius:50%;background:#0f4c81;color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.step h4{font-size:18px;margin-bottom:4px}
+.step .w{font-size:12px;font-weight:700;color:#0f4c81;letter-spacing:1px;text-transform:uppercase}
+.step p{color:#2b3f57;font-size:15px}
+.step .why{margin-top:6px;font-size:14px;color:#0b1f36}
+.step .why b{color:#0f4c81}
+
+/* results */
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:#12355b;border-radius:10px;padding:22px}
+.rc .who{font-size:13px;color:#b9c6d6;text-transform:uppercase;letter-spacing:1px}
+.rc .big{font-size:40px;font-weight:800;color:#e3c77f;line-height:1.1;margin:8px 0 4px}
+.rc .what{font-size:15px;color:#fff;margin-bottom:16px}
+.br{margin:8px 0}
+.br .l{font-size:13px;color:#cdd8e5;display:flex;justify-content:space-between}
+.br .track{background:#0b1f36;border-radius:4px;height:14px;margin-top:4px}
+.br .fill{background:#e3c77f;height:14px;border-radius:4px}
+.br .fill.before{background:#5d7594}
+.rc .lever{font-size:14px;color:#cdd8e5;margin-top:14px;border-top:1px solid #1d3a5c;padding-top:12px}
+.note{font-size:14px;color:#b9c6d6;margin-top:22px}
+
+/* next */
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc{background:#fff;border-radius:10px;padding:24px;border-top:5px solid #c8a24a;box-shadow:0 2px 10px rgba(11,31,54,.06)}
+.nc .k{font-size:13px;font-weight:700;color:#0f4c81;letter-spacing:1px;text-transform:uppercase}
+.nc h4{font-size:19px;margin:6px 0}
+.nc p{font-size:15px;color:#2b3f57}
+
+.cta{background:#c8a24a;padding:44px 0;text-align:center;color:#0b1f36}
+.cta h2{font-size:30px}
+.cta p{font-size:18px;margin-top:8px}
+footer{background:#0b1f36;color:#b9c6d6;padding:26px 0;text-align:center;font-size:14px}
+footer b{color:#fff}
+
+@media (max-width:820px){
+ .hero h1{font-size:32px}.hero h1 .ar{font-size:22px}
+ .kpis,.res,.next{grid-template-columns:1fr}
+ .cmp{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg)}
+ .tlg{grid-template-columns:110px repeat(4,1fr)}
+ .tlg .rl{font-size:12px}
+ h2{font-size:26px}
+ section{padding:48px 0}
+ table{font-size:13px}th,td{padding:8px}
+ .step{grid-template-columns:1fr}
+}
+
+.tw{overflow-x:auto}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+.mini div{background:#e9eff6;border-radius:8px;padding:14px;font-size:14px;color:#2b3f57}
+.mini b{display:block;font-size:24px;color:#0f4c81;line-height:1.2}
+.block{margin:0 0 34px}.block h3{font-size:21px;margin-bottom:4px}.block>p{color:#2b3f57;margin-bottom:8px}
+.mix{display:grid;grid-template-columns:50fr 12fr 8fr 30fr;gap:3px;margin:14px 0 6px}
+.mix div{height:34px;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+@media (max-width:820px){.mini{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="topbar"><strong>USMAN GULL</strong><span>Google Ads and SEO Specialist</span></div>
+ <div class="label">30 day plan prepared for</div>
+ <h1>Education Media Group</h1>
+ <p class="outcome">Deliver 6,000+ student leads a month at your target CPL, with Google and Meta bidding toward <b>students your partner universities can reach and enroll</b>.</p>
+ <div class="meta"><span><b>Market:</b> US higher education</span><span><b>Focus:</b> Google Ads 70%, Meta Ads 30%</span><span><b>Date:</b> 23 December 2026</span></div>
+ <div class="kpis">
+  <div class="kpi"><div class="n">6,000+</div><div class="t">leads a month in your brief, at target CPL</div></div>
+  <div class="kpi"><div class="n">200</div><div class="t">leads needed every day, weekends included, to stay on pace in a 30 day month</div></div>
+  <div class="kpi"><div class="n">Step 4 of 4</div><div class="t">where enrollment data feedback first appears in your published process</div></div>
+ </div>
+</div></header>
+
+<section><div class="wrap">
+ <div class="sh"><span class="num">01</span><h2>What we found</h2></div>
+ <p class="intro">Your brief asks for volume and for contact rates and enrollments. Those two goals pull against each other when <span class="hl">the ad platforms only see the form fill</span>. This review uses your brief and your public site. Your ad accounts come next.</p>
+ <div class="cards">
+
+  <div class="card"><h3>1. The result that matters happens after the lead leaves you <span class="tag">High impact</span></h3>
+   <p>You generate the lead, then the university calls, qualifies and enrolls. The answer to "was this a good lead" sits in the school's CRM. On your process page, enrollment data feedback is something the client provides in the final step. Until it reaches the ad accounts, <span class="hl">Smart Bidding treats a wrong number and a future student as the same win</span>.</p>
+   <div class="tw"><table><thead><tr><th>Signal</th><th>Who holds it</th><th>How it should be used</th></tr></thead><tbody>
+   <tr><td>Form submitted</td><td>You</td><td><span class="red">Count it, do not bid on it alone</span></td></tr>
+   <tr><td>Valid phone, right program and start date</td><td>You, at the form</td><td><span class="green">First quality signal, available the same day</span></td></tr>
+   <tr><td>Student contacted</td><td>University admissions</td><td><span class="green">Main bidding signal once volume allows</span></td></tr>
+   <tr><td>Application, enrollment</td><td>University CRM</td><td><span class="green">Decides budget by program and by school</span></td></tr>
+   </tbody></table></div>
+   <div class="impact"><b>Why it matters:</b> contact rate usually shows up in days and enrollment in weeks. Bidding needs the fast signal, and budget decisions need the slow one.</div>
+  </div>
+
+  <div class="card"><h3>2. At this volume, small quality leaks become expensive <span class="tag">High impact</span></h3>
+   <p>As an illustration, suppose universities reject one lead in ten. That is 600 leads a month to buy again. At the 2026 US search benchmark for education of $77.48 per lead, <span class="hl">replacing them would cost about $46,488 a month</span>.</p>
+   <div class="mini"><div><b>6,000</b>leads delivered in the month</div><div><b>600</b>lost at a 10% reject rate</div><div><b>$77.48</b>benchmark cost per lead</div><div><b>$46,488</b>to replace them</div></div>
+   <div class="impact"><b>Please note:</b> the 10% is an example and the benchmark is WordStream's median for Education and Instruction (April 2025 to March 2026). Your real CPL and reject rate replace both in week 1.</div>
+  </div>
+
+  <div class="card med"><h3>3. The formats that scale fastest also bring the weakest leads <span class="tag m">Medium impact</span></h3>
+   <p>PMax, Advantage+ and Instant Forms can fill a lead target quickly. With no filter, they find the people most willing to submit a form, and <span class="hl">those are often not the people ready to start a program</span>.</p>
+   <div class="cmp"><div class="col bad"><h4>Built for cheap volume</h4><ul><li>One tap form with prefilled contact details</li><li>Broad "online degree" and "free courses" traffic</li><li>PMax judged on form fills</li><li>One CPL target for every program</li></ul></div>
+   <div class="col good"><h4>Built for leads schools accept</h4><ul><li>Higher intent form with program, start date and education level</li><li>Program, location and career intent kept separate</li><li>PMax judged on validated leads</li><li>A CPL ceiling per program, set by contact rate</li></ul></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="white"><div class="wrap">
+ <div class="sh"><span class="num">02</span><h2>The 30 day plan</h2></div>
+ <p class="intro">Quality signals go in first, then structure, then scale. Current campaigns keep delivering while the changes roll in.</p>
+
+ <div class="tl"><h3>Workstreams by week</h3><div class="tlg">
+  <div></div><div class="wk">Week 1</div><div class="wk">Week 2</div><div class="wk">Week 3</div><div class="wk">Week 4</div>
+  <div class="rl">Audit and pacing</div><div class="bar" style="grid-column:2 / 3"></div>
+  <div class="rl">Lead quality tracking</div><div class="bar" style="grid-column:2 / 4"></div>
+  <div class="rl">Google restructure</div><div class="bar" style="grid-column:3 / 5"></div>
+  <div class="rl">Meta and creative tests</div><div class="bar" style="grid-column:3 / 6"></div>
+  <div class="rl">Scale and reporting</div><div class="bar" style="grid-column:5 / 6"></div>
+ </div></div>
+
+ <div class="block"><h3>Starting channel mix</h3><p>Your 70/30 split applied to 6,000 leads. This is a starting point, and it moves once your account data is in.</p>
+  <div class="mix"><div style="background:#0b1f36">50%</div><div style="background:#0f4c81">12%</div><div style="background:#5d7594">8%</div><div style="background:#c8a24a;color:#0b1f36">30%</div></div>
+  <div class="tw"><table><thead><tr><th>Channel</th><th>Leads a month</th><th>Job in the plan</th><th>Guardrail</th></tr></thead><tbody>
+  <tr><td><b>Google Search</b> (50%)</td><td>3,000</td><td>Students already searching for a program</td><td>Search terms reviewed weekly, budget by program</td></tr>
+  <tr><td><b>Performance Max</b> (12%)</td><td>720</td><td>Extra volume once quality signals are live</td><td>Brand traffic excluded, judged on validated leads</td></tr>
+  <tr><td><b>Demand Gen and YouTube</b> (8%)</td><td>480</td><td>Reach adult learners before they search</td><td>Capped until contact rate is proven</td></tr>
+  <tr><td><b>Meta</b> (30%)</td><td>1,800</td><td>Prospecting, retargeting and Instant Forms</td><td>Higher intent forms, quality checked by ad</td></tr>
+  </tbody></table></div></div>
+
+ <div class="steps">
+ <div class="step"><div class="sn">1</div><div><div class="w">Week 1</div><h4>Audit, baseline and a daily pacing sheet</h4><p>Review 90 days of spend, search terms, CPL and lead outcomes by program and by school. Set a daily target of 200 leads with a clear rule for when to raise, hold or cut spend.</p><p class="why"><b>Why:</b> a slow first week is hard to recover at this volume. Pacing problems need to surface in a day, not at month end.</p></div></div>
+ <div class="step"><div class="sn">2</div><div><div class="w">Weeks 1 to 2</div><h4>Agree what a good lead is, then send it back to the platforms</h4><p>Define a validated lead with your team and each university. Check GTM, GA4, Enhanced Conversions and Meta CAPI, then feed contacted, applied and enrolled stages back to both platforms. New Google imports are planned through Data Manager, which Google now uses for this. Consent wording on every form goes to your compliance team for approval.</p><p class="why"><b>Why:</b> this is the change that lets volume grow without quality falling.</p></div></div>
+ <div class="step"><div class="sn">3</div><div><div class="w">Weeks 2 to 3</div><h4>Restructure Google Ads by program and intent</h4><p>Separate campaigns for program, career and location searches, each with its own CPL ceiling. Negative keywords cover jobs, free courses, student login, financial aid status and K-12 searches.</p><p class="why"><b>Why:</b> a nursing inquiry and a general "online college" inquiry have different value, so they should not share a budget.</p></div></div>
+ <div class="step"><div class="sn">4</div><div><div class="w">Weeks 2 to 4</div><h4>Raise the bar on Meta, then test creative every week</h4><p>Move Instant Forms to higher intent with two or three qualifying questions. Test static, video and student style UGC around start dates, program length and career outcome. Run one landing page A/B test at a time.</p><p class="why"><b>Why:</b> the ad and the form can filter out poor fits before a school spends time calling them.</p></div></div>
+ <div class="step"><div class="sn">5</div><div><div class="w">Week 4</div><h4>Scale what schools accept, and show it in one report</h4><p>Shift budget toward programs with the lowest cost per contacted lead. Looker Studio shows leads, CPL, contact rate and enrollments by channel, program and school.</p><p class="why"><b>Why:</b> you can show each university what its leads turned into, which supports renewals and higher caps.</p></div></div>
+ </div>
+
+ <div class="block" style="margin:34px 0 0"><h3>What each lead is measured on</h3>
+  <div class="tw"><table><thead><tr><th>Metric</th><th>Checked</th><th>Decision it drives</th></tr></thead><tbody>
+  <tr><td>Leads against the 200 a day pace</td><td>Daily</td><td>Raise or hold budget</td></tr>
+  <tr><td>Cost per validated lead</td><td>Daily</td><td>Keep, fix or pause a campaign</td></tr>
+  <tr><td>Contact rate by campaign and ad</td><td>Weekly</td><td>Move budget between programs</td></tr>
+  <tr><td>Cost per application and enrollment</td><td>Monthly</td><td>Set next month's targets with each school</td></tr>
+  </tbody></table></div></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <div class="sh"><span class="num">03</span><h2>Comparable results</h2></div>
+ <p class="intro">These accounts are in healthcare and eCommerce, not education. They cover the same three needs in your brief: feeding real outcomes back, lead volume, and large budgets.</p>
+ <div class="res">
+  <div class="rc"><div class="who">Cosmetic surgery clinic, Google Ads</div><div class="big">+140%</div><div class="what">confirmed bookings, 5 to 12, on level ad spend</div><div class="br"><div class="l"><span>Cost per conversion before</span><span>$99.97</span></div><div class="track"><div class="fill before" style="width:100%"></div></div></div><div class="br"><div class="l"><span>After</span><span>$46.15</span></div><div class="track"><div class="fill" style="width:46%"></div></div></div><div class="lever">Lever: offline conversion uploads re-established, so bidding optimized toward confirmed bookings.</div></div>
+  <div class="rc"><div class="who">US behavioral health provider, Google Ads</div><div class="big">488</div><div class="what">conversions in 30 days on $2,684 of spend</div><div class="br"><div class="l"><span>Account 1</span><span>413</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="br"><div class="l"><span>Account 2</span><span>44</span></div><div class="track"><div class="fill" style="width:11%"></div></div></div><div class="br"><div class="l"><span>Account 3</span><span>31</span></div><div class="track"><div class="fill" style="width:8%"></div></div></div><div class="lever">Lever: GTM and GA4 tracking for calls, lead forms and quote requests built before any spend went live.</div></div>
+  <div class="rc"><div class="who">US eCommerce brand, Google Ads</div><div class="big">$15.5M</div><div class="what">ad spend managed across 977 campaigns, 2011 to 2023</div><div class="br"><div class="l"><span>Search spend</span><span>$7.45M</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="br"><div class="l"><span>Display spend</span><span>$7.38M</span></div><div class="track"><div class="fill" style="width:99%"></div></div></div><div class="lever">Lever: Analytics and Ads data cross-checked to see what each channel really contributed.</div></div>
+ </div>
+ <p class="note">Figures are from client accounts. Client names are kept private.</p>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sh"><span class="num">04</span><h2>What happens next</h2></div>
+ <p class="intro">Three steps to get started.</p>
+ <div class="next">
+  <div class="nc"><div class="k">Step 1</div><h4>15 minute call</h4><p>Target CPL by program, current monthly volume, and how universities accept or reject leads today.</p></div>
+  <div class="nc"><div class="k">Step 2</div><h4>Read only access</h4><p>Google Ads, Meta, GA4 and Tag Manager, plus 90 days of leads with any outcome data you have.</p></div>
+  <div class="nc"><div class="k">Step 3</div><h4>First week report</h4><p>Spend and CPL by program, tracking gaps, a validated lead definition for sign off, and the pacing sheet.</p></div>
+ </div>
+</div></section>
+
+<div class="cta"><div class="wrap"><h2>Let's have a quick call</h2><p>Reply to my message with a time that suits you.</p></div></div>
+<footer><div class="wrap"><b>Usman Gull</b>, Google Ads and SEO Specialist</div></footer>
+</body>
+</html>
